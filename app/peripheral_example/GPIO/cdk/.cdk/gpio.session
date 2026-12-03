@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Session Name="D:\CP800X_SDK+tool+document_V1.0.7\CP800X_SDK_20260704\CP800X_SDK_20260704\SDK\SDK_CP800X_V1_1_1_20260704\SDK_CP800X_V1_1_1_20260704\app\peripheral_example\GPIO\cdk\gpio.cdkws">
+  <int Value="3" Name="m_selectedTab"/>
+  <wxString Value="D:\CP800X_SDK+tool+document_V1.0.7\CP800X_SDK_20260704\CP800X_SDK_20260704\SDK\SDK_CP800X_V1_1_1_20260704\SDK_CP800X_V1_1_1_20260704\app\peripheral_example\GPIO\cdk\gpio.cdkws" Name="m_workspaceName"/>
+  <TabInfoArray Name="TabInfoArray">
+    <TabInfo>
+      <wxString Value="D:\CP800X_SDK+tool+document_V1.0.7\CP800X_SDK_20260704\CP800X_SDK_20260704\SDK\SDK_CP800X_V1_1_1_20260704\SDK_CP800X_V1_1_1_20260704\app\peripheral_example\GPIO\main.c" Name="FileName"/>
+      <wxString Value="gpio" Name="ProjectName"/>
+      <int Value="3" Name="FirstVisibleLine"/>
+      <int Value="25" Name="CurrentLine"/>
+      <wxArrayString Name="Bookmarks"/>
+      <IntVector Name="CollapsedFolds"/>
+    </TabInfo>
+    <TabInfo>
+      <wxString Value="D:\CP800X_SDK+tool+document_V1.0.7\CP800X_SDK_20260704\CP800X_SDK_20260704\SDK\SDK_CP800X_V1_1_1_20260704\SDK_CP800X_V1_1_1_20260704\app\peripheral_example\GPIO\app\app_main.c" Name="FileName"/>
+      <wxString Value="gpio" Name="ProjectName"/>
+      <int Value="70" Name="FirstVisibleLine"/>
+      <int Value="78" Name="CurrentLine"/>
+      <wxArrayString Name="Bookmarks"/>
+      <IntVector Name="CollapsedFolds"/>
+    </TabInfo>
+    <TabInfo>
+      <wxString Value="D:\CP800X_SDK+tool+document_V1.0.7\CP800X_SDK_20260704\CP800X_SDK_20260704\SDK\SDK_CP800X_V1_1_1_20260704\SDK_CP800X_V1_1_1_20260704\components\driver\driver_gpio.h" Name="FileName"/>
+      <wxString Value="gpio" Name="ProjectName"/>
+      <int Value="54" Name="FirstVisibleLine"/>
+      <int Value="62" Name="CurrentLine"/>
+      <wxArrayString Name="Bookmarks"/>
+      <IntVector Name="CollapsedFolds"/>
+    </TabInfo>
+    <TabInfo>
+      <wxString Value="D:\CP800X_SDK+tool+document_V1.0.7\CP800X_SDK_20260704\CP800X_SDK_20260704\SDK\SDK_CP800X_V1_1_1_20260704\SDK_CP800X_V1_1_1_20260704\components\driver\driver_gpio.c" Name="FileName"/>
+      <wxString Value="gpio" Name="ProjectName"/>
+      <int Value="150" Name="FirstVisibleLine"/>
+      <int Value="159" Name="CurrentLine"/>
+      <wxArrayString Name="Bookmarks"/>
+      <IntVector Name="CollapsedFolds"/>
+    </TabInfo>
+  </TabInfoArray>
+  <SerializedObject Name="m_breakpoints">
+    <long Value="0" Name="Count"/>
+  </SerializedObject>
+</Session>

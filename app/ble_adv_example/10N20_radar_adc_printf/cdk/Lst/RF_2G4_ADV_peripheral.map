@@ -1,0 +1,2759 @@
+Archive member included to satisfy reference by file (symbol)
+
+../../../../components/libraries\libstartlib.a(E902_context_switch.o)
+                              (--whole-archive)
+../../../../components/libraries\libstartlib.a(E902_crt0.o)
+                              (--whole-archive)
+../../../../components/libraries\libstartlib.a(E902_startup.o)
+                              (--whole-archive)
+../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+                              (--whole-archive)
+../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+                              (--whole-archive)
+../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                              (--whole-archive)
+../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                              (--whole-archive)
+../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                              (--whole-archive)
+../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                              (--whole-archive)
+../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+                              (--whole-archive)
+../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+                              (--whole-archive)
+../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                              (--whole-archive)
+../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+                              (--whole-archive)
+D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+                              Obj/dev_radar.o (__ashrdi3)
+D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+                              Obj/10N20_radar_adc_printf_app_2g4.o (memcpy)
+D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+                              Obj/10N20_radar_adc_printf_app_2g4.o (memset)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 Obj/10N20_radar_adc_printf_main.o
+ .data          0x00000000        0x0 Obj/10N20_radar_adc_printf_main.o
+ .bss           0x00000000        0x0 Obj/10N20_radar_adc_printf_main.o
+ .text          0x00000000        0x0 Obj/10N20_radar_adc_printf_app_isr.o
+ .data          0x00000000        0x0 Obj/10N20_radar_adc_printf_app_isr.o
+ .bss           0x00000000        0x0 Obj/10N20_radar_adc_printf_app_isr.o
+ .text.Interrupt7_Handler
+                0x00000000        0x4 Obj/10N20_radar_adc_printf_app_isr.o
+ .text          0x00000000        0x0 Obj/10N20_radar_adc_printf_app_2g4.o
+ .data          0x00000000        0x0 Obj/10N20_radar_adc_printf_app_2g4.o
+ .bss           0x00000000        0x0 Obj/10N20_radar_adc_printf_app_2g4.o
+ .rodata.rf_private_2g4_rx_test.str1.4
+                0x00000000        0x9 Obj/10N20_radar_adc_printf_app_2g4.o
+ .text.rf_private_2g4_rx_test
+                0x00000000      0x100 Obj/10N20_radar_adc_printf_app_2g4.o
+ .text.rf_2g4_send_bugger
+                0x00000000       0x22 Obj/10N20_radar_adc_printf_app_2g4.o
+ .text.rf_2g4_recv_data
+                0x00000000       0x10 Obj/10N20_radar_adc_printf_app_2g4.o
+ .text.is_data_id_exist
+                0x00000000       0x10 Obj/10N20_radar_adc_printf_app_2g4.o
+ .text.clean_expired_data_id
+                0x00000000       0x96 Obj/10N20_radar_adc_printf_app_2g4.o
+ .text.rf_2g4_process
+                0x00000000       0x18 Obj/10N20_radar_adc_printf_app_2g4.o
+ .data.adv_tx_data_len
+                0x00000000        0x1 Obj/10N20_radar_adc_printf_app_2g4.o
+ .rodata        0x00000000        0x9 Obj/10N20_radar_adc_printf_app_2g4.o
+ .text          0x00000000        0x0 Obj/10N20_radar_adc_printf_event.o
+ .data          0x00000000        0x0 Obj/10N20_radar_adc_printf_event.o
+ .bss           0x00000000        0x0 Obj/10N20_radar_adc_printf_event.o
+ .text          0x00000000        0x0 Obj/10N20_radar_adc_printf_logic.o
+ .data          0x00000000        0x0 Obj/10N20_radar_adc_printf_logic.o
+ .bss           0x00000000        0x0 Obj/10N20_radar_adc_printf_logic.o
+ .text.ir_handle
+                0x00000000        0x2 Obj/10N20_radar_adc_printf_logic.o
+ .text.radar_handle
+                0x00000000       0x14 Obj/10N20_radar_adc_printf_logic.o
+ .text          0x00000000        0x0 Obj/10N20_radar_adc_printf_param.o
+ .data          0x00000000        0x0 Obj/10N20_radar_adc_printf_param.o
+ .bss           0x00000000        0x0 Obj/10N20_radar_adc_printf_param.o
+ .rodata.params_printf.str1.4
+                0x00000000       0xfc Obj/10N20_radar_adc_printf_param.o
+ .text.params_printf
+                0x00000000       0xc2 Obj/10N20_radar_adc_printf_param.o
+ .text.param_set_radar_enable
+                0x00000000       0x1a Obj/10N20_radar_adc_printf_param.o
+ .text.param_set_dim_delay
+                0x00000000       0x14 Obj/10N20_radar_adc_printf_param.o
+ .text.param_get_radar_enable
+                0x00000000        0xa Obj/10N20_radar_adc_printf_param.o
+ .text.param_get_delay
+                0x00000000        0xc Obj/10N20_radar_adc_printf_param.o
+ .text.param_get_dim_delay
+                0x00000000        0xc Obj/10N20_radar_adc_printf_param.o
+ .text          0x00000000        0x0 Obj/dev_iic.o
+ .data          0x00000000        0x0 Obj/dev_iic.o
+ .bss           0x00000000        0x0 Obj/dev_iic.o
+ .text          0x00000000        0x0 Obj/ir_receiver.o
+ .data          0x00000000        0x0 Obj/ir_receiver.o
+ .bss           0x00000000        0x0 Obj/ir_receiver.o
+ .text.ir_refresh_app_event_flag
+                0x00000000       0x2e Obj/ir_receiver.o
+ .text.ir_command_handler
+                0x00000000       0x40 Obj/ir_receiver.o
+ .text.ir_app_run
+                0x00000000       0x40 Obj/ir_receiver.o
+ .text          0x00000000        0x0 Obj/dev_light.o
+ .data          0x00000000        0x0 Obj/dev_light.o
+ .bss           0x00000000        0x0 Obj/dev_light.o
+ .text          0x00000000        0x0 Obj/dev_ls.o
+ .data          0x00000000        0x0 Obj/dev_ls.o
+ .bss           0x00000000        0x0 Obj/dev_ls.o
+ .text          0x00000000        0x0 Obj/dev_radar.o
+ .data          0x00000000        0x0 Obj/dev_radar.o
+ .bss           0x00000000        0x0 Obj/dev_radar.o
+ .text.df1_iir_init
+                0x00000000       0x2c Obj/dev_radar.o
+ .text.dev_set_radar_sensitivity
+                0x00000000        0xa Obj/dev_radar.o
+ .text.dev_get_radar_adc_count
+                0x00000000        0xe Obj/dev_radar.o
+ .text.dev_get_radar_timer_status
+                0x00000000        0xa Obj/dev_radar.o
+ .bss.state018  0x00000000       0x20 Obj/dev_radar.o
+ .data.coeffs018
+                0x00000000       0x28 Obj/dev_radar.o
+ .bss.th_iir_old
+                0x00000000        0x4 Obj/dev_radar.o
+ .bss.df1_inst018
+                0x00000000       0x10 Obj/dev_radar.o
+ .bss.radar_adc_buf
+                0x00000000       0x10 Obj/dev_radar.o
+ .text          0x00000000        0x0 Obj/dev_wdt.o
+ .data          0x00000000        0x0 Obj/dev_wdt.o
+ .bss           0x00000000        0x0 Obj/dev_wdt.o
+ .text          0x00000000        0x0 Obj/driver_driver_clkcal.o
+ .data          0x00000000        0x0 Obj/driver_driver_clkcal.o
+ .bss           0x00000000        0x0 Obj/driver_driver_clkcal.o
+ .text.clkcal_reset
+                0x00000000       0x40 Obj/driver_driver_clkcal.o
+ .text.clkcal_init
+                0x00000000       0x3c Obj/driver_driver_clkcal.o
+ .text.clkcal_deinit
+                0x00000000       0x14 Obj/driver_driver_clkcal.o
+ .text.clkcal_enable
+                0x00000000       0x14 Obj/driver_driver_clkcal.o
+ .text.clkcal_calpol
+                0x00000000       0x34 Obj/driver_driver_clkcal.o
+ .text.clkcal_rc24m_calibration
+                0x00000000       0xd0 Obj/driver_driver_clkcal.o
+ .text.clkcal_rc32k_calibration
+                0x00000000       0xd0 Obj/driver_driver_clkcal.o
+ .text.clkcal_calint
+                0x00000000       0x24 Obj/driver_driver_clkcal.o
+ .text          0x00000000        0x0 Obj/driver_driver_flash.o
+ .data          0x00000000        0x0 Obj/driver_driver_flash.o
+ .bss           0x00000000        0x0 Obj/driver_driver_flash.o
+ .text          0x00000000        0x0 Obj/driver_driver_gpadc.o
+ .data          0x00000000        0x0 Obj/driver_driver_gpadc.o
+ .bss           0x00000000        0x0 Obj/driver_driver_gpadc.o
+ .ram_code_section
+                0x00000000      0x236 Obj/driver_driver_gpadc.o
+ .text.gpadc_cmd
+                0x00000000       0x22 Obj/driver_driver_gpadc.o
+ .text.gpadc_deInit
+                0x00000000       0x4c Obj/driver_driver_gpadc.o
+ .text.ADC_SoftwareStartConvCmd
+                0x00000000        0xc Obj/driver_driver_gpadc.o
+ .text.gpadc_GetConversionValue
+                0x00000000        0xc Obj/driver_driver_gpadc.o
+ .text.gpadc_tampSensorCmd
+                0x00000000        0xe Obj/driver_driver_gpadc.o
+ .text.gpadc_ClearFlag
+                0x00000000       0x12 Obj/driver_driver_gpadc.o
+ .text.gpadc_itConfig
+                0x00000000       0x1a Obj/driver_driver_gpadc.o
+ .text.gpadc_GetITStatus
+                0x00000000       0x10 Obj/driver_driver_gpadc.o
+ .text.gpadc_clear_ITPendingBit
+                0x00000000        0xa Obj/driver_driver_gpadc.o
+ .text.gpadc_get_samplevoltage
+                0x00000000      0x13e Obj/driver_driver_gpadc.o
+ .text.gpadc_get_sampleBAT
+                0x00000000       0xc4 Obj/driver_driver_gpadc.o
+ .text.gpadc_GetRin
+                0x00000000        0xa Obj/driver_driver_gpadc.o
+ .text          0x00000000        0x0 Obj/driver_driver_gpio.o
+ .data          0x00000000        0x0 Obj/driver_driver_gpio.o
+ .bss           0x00000000        0x0 Obj/driver_driver_gpio.o
+ .text.gpio_set_func_ex
+                0x00000000       0x3e Obj/driver_driver_gpio.o
+ .text.gpio_set_driver_strenth
+                0x00000000       0x52 Obj/driver_driver_gpio.o
+ .text.gpio_write
+                0x00000000       0x1a Obj/driver_driver_gpio.o
+ .text.gpio_read
+                0x00000000        0x8 Obj/driver_driver_gpio.o
+ .text.config_wakeup_gpio
+                0x00000000       0x64 Obj/driver_driver_gpio.o
+ .text          0x00000000        0x0 Obj/driver_driver_iic.o
+ .data          0x00000000        0x0 Obj/driver_driver_iic.o
+ .bss           0x00000000        0x0 Obj/driver_driver_iic.o
+ .text.iic_init
+                0x00000000      0x118 Obj/driver_driver_iic.o
+ .text.iic_int_mask
+                0x00000000        0xa Obj/driver_driver_iic.o
+ .text.iic_int_status
+                0x00000000        0xa Obj/driver_driver_iic.o
+ .text.iic_raw_int_status
+                0x00000000        0xa Obj/driver_driver_iic.o
+ .text.iic_int_clear
+                0x00000000        0xa Obj/driver_driver_iic.o
+ .text.I2C_send
+                0x00000000       0x26 Obj/driver_driver_iic.o
+ .text.I2C_recv
+                0x00000000       0x9c Obj/driver_driver_iic.o
+ .text.I2C_write
+                0x00000000       0x36 Obj/driver_driver_iic.o
+ .text.I2C_read
+                0x00000000       0x34 Obj/driver_driver_iic.o
+ .debug_info    0x00000000     0x10c9 Obj/driver_driver_iic.o
+ .debug_abbrev  0x00000000      0x281 Obj/driver_driver_iic.o
+ .debug_loclists
+                0x00000000      0x1b0 Obj/driver_driver_iic.o
+ .debug_aranges
+                0x00000000       0x60 Obj/driver_driver_iic.o
+ .debug_rnglists
+                0x00000000       0x81 Obj/driver_driver_iic.o
+ .debug_line    0x00000000      0x76d Obj/driver_driver_iic.o
+ .debug_str     0x00000000      0xb6e Obj/driver_driver_iic.o
+ .debug_line_str
+                0x00000000      0x215 Obj/driver_driver_iic.o
+ .comment       0x00000000       0x46 Obj/driver_driver_iic.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_iic.o
+ .debug_frame   0x00000000       0xcc Obj/driver_driver_iic.o
+ .riscv.attributes
+                0x00000000       0x64 Obj/driver_driver_iic.o
+ .text          0x00000000        0x0 Obj/driver_driver_ledc.o
+ .data          0x00000000        0x0 Obj/driver_driver_ledc.o
+ .bss           0x00000000        0x0 Obj/driver_driver_ledc.o
+ .text.ledc_init
+                0x00000000      0x130 Obj/driver_driver_ledc.o
+ .text.ledc_dma_set
+                0x00000000       0x36 Obj/driver_driver_ledc.o
+ .text.ledc_dma_table_set
+                0x00000000       0x54 Obj/driver_driver_ledc.o
+ .text.ledc_dma_en
+                0x00000000       0x14 Obj/driver_driver_ledc.o
+ .text.ledc_start
+                0x00000000       0x18 Obj/driver_driver_ledc.o
+ .text.ledc_stop
+                0x00000000       0x18 Obj/driver_driver_ledc.o
+ .text.ledc_int_config
+                0x00000000       0x5a Obj/driver_driver_ledc.o
+ .text.ledc_int_status
+                0x00000000       0x24 Obj/driver_driver_ledc.o
+ .text.ledc_int_clear
+                0x00000000       0x24 Obj/driver_driver_ledc.o
+ .text.ledc_set_dat
+                0x00000000        0xe Obj/driver_driver_ledc.o
+ .text.ledc_set_ctl
+                0x00000000       0x1e Obj/driver_driver_ledc.o
+ .text.ledc_set_sdat
+                0x00000000       0x12 Obj/driver_driver_ledc.o
+ .text.ledc_set_mdat
+                0x00000000       0x1a Obj/driver_driver_ledc.o
+ .text.ledc_dma_buffer_set
+                0x00000000       0x4c Obj/driver_driver_ledc.o
+ .text.ledc_data_repeat_func
+                0x00000000       0x20 Obj/driver_driver_ledc.o
+ .text.ledc_data_gradual_chg_func
+                0x00000000       0x24 Obj/driver_driver_ledc.o
+ .text.ledc_data_waterflow_func
+                0x00000000       0x72 Obj/driver_driver_ledc.o
+ .bss.dma_buf_cmd
+                0x00000000       0x20 Obj/driver_driver_ledc.o
+ .bss.tbl_array
+                0x00000000       0x40 Obj/driver_driver_ledc.o
+ .debug_info    0x00000000     0x278b Obj/driver_driver_ledc.o
+ .debug_abbrev  0x00000000      0x4b2 Obj/driver_driver_ledc.o
+ .debug_loclists
+                0x00000000      0x95b Obj/driver_driver_ledc.o
+ .debug_aranges
+                0x00000000       0xa0 Obj/driver_driver_ledc.o
+ .debug_rnglists
+                0x00000000      0x15b Obj/driver_driver_ledc.o
+ .debug_line    0x00000000      0xdf8 Obj/driver_driver_ledc.o
+ .debug_str     0x00000000     0x1cd9 Obj/driver_driver_ledc.o
+ .debug_line_str
+                0x00000000      0x22b Obj/driver_driver_ledc.o
+ .comment       0x00000000       0x46 Obj/driver_driver_ledc.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_ledc.o
+ .debug_frame   0x00000000      0x14c Obj/driver_driver_ledc.o
+ .riscv.attributes
+                0x00000000       0x64 Obj/driver_driver_ledc.o
+ .text          0x00000000        0x0 Obj/driver_driver_spim.o
+ .data          0x00000000        0x0 Obj/driver_driver_spim.o
+ .bss           0x00000000        0x0 Obj/driver_driver_spim.o
+ .text.spim_deinit
+                0x00000000       0x20 Obj/driver_driver_spim.o
+ .text.spim_init
+                0x00000000       0xa8 Obj/driver_driver_spim.o
+ .text.spim_enable
+                0x00000000       0x18 Obj/driver_driver_spim.o
+ .text.spim_disable
+                0x00000000       0x14 Obj/driver_driver_spim.o
+ .text.spim_struct_init
+                0x00000000       0x28 Obj/driver_driver_spim.o
+ .text.spim_recvive_length_set
+                0x00000000       0x10 Obj/driver_driver_spim.o
+ .text.spim_transmode
+                0x00000000       0x14 Obj/driver_driver_spim.o
+ .text.spim_datasize_config
+                0x00000000       0x10 Obj/driver_driver_spim.o
+ .text.spim_send_data
+                0x00000000        0xe Obj/driver_driver_spim.o
+ .text.spim_receive_data
+                0x00000000        0xa Obj/driver_driver_spim.o
+ .text.spim_int_mask
+                0x00000000        0xa Obj/driver_driver_spim.o
+ .text.spim_get_status
+                0x00000000        0xa Obj/driver_driver_spim.o
+ .text.spim_get_intstatus
+                0x00000000        0xa Obj/driver_driver_spim.o
+ .text.spim_int_clear
+                0x00000000        0xa Obj/driver_driver_spim.o
+ .debug_info    0x00000000     0x18de Obj/driver_driver_spim.o
+ .debug_abbrev  0x00000000      0x217 Obj/driver_driver_spim.o
+ .debug_loclists
+                0x00000000       0x77 Obj/driver_driver_spim.o
+ .debug_aranges
+                0x00000000       0x88 Obj/driver_driver_spim.o
+ .debug_rnglists
+                0x00000000       0x62 Obj/driver_driver_spim.o
+ .debug_line    0x00000000      0x4f2 Obj/driver_driver_spim.o
+ .debug_str     0x00000000      0xf83 Obj/driver_driver_spim.o
+ .debug_line_str
+                0x00000000      0x20b Obj/driver_driver_spim.o
+ .comment       0x00000000       0x46 Obj/driver_driver_spim.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_spim.o
+ .debug_frame   0x00000000       0xf0 Obj/driver_driver_spim.o
+ .riscv.attributes
+                0x00000000       0x64 Obj/driver_driver_spim.o
+ .text          0x00000000        0x0 Obj/driver_driver_spis.o
+ .data          0x00000000        0x0 Obj/driver_driver_spis.o
+ .bss           0x00000000        0x0 Obj/driver_driver_spis.o
+ .text.spis_deinit
+                0x00000000       0x24 Obj/driver_driver_spis.o
+ .text.spis_struct_init
+                0x00000000       0x24 Obj/driver_driver_spis.o
+ .text.spis_init
+                0x00000000       0xaa Obj/driver_driver_spis.o
+ .text.spis_enable
+                0x00000000       0x12 Obj/driver_driver_spis.o
+ .text.spis_disable
+                0x00000000       0x10 Obj/driver_driver_spis.o
+ .text.spis_transmode
+                0x00000000       0x14 Obj/driver_driver_spis.o
+ .text.spis_datasize_config
+                0x00000000       0x10 Obj/driver_driver_spis.o
+ .text.spis_send_data
+                0x00000000        0xa Obj/driver_driver_spis.o
+ .text.spis_receive_data
+                0x00000000        0xa Obj/driver_driver_spis.o
+ .text.spis_int_mask
+                0x00000000        0xa Obj/driver_driver_spis.o
+ .text.spis_get_status
+                0x00000000        0xa Obj/driver_driver_spis.o
+ .text.spis_get_intstatus
+                0x00000000        0xa Obj/driver_driver_spis.o
+ .text.spis_int_clear
+                0x00000000        0xa Obj/driver_driver_spis.o
+ .debug_info    0x00000000     0x17de Obj/driver_driver_spis.o
+ .debug_abbrev  0x00000000      0x217 Obj/driver_driver_spis.o
+ .debug_loclists
+                0x00000000       0x3e Obj/driver_driver_spis.o
+ .debug_aranges
+                0x00000000       0x80 Obj/driver_driver_spis.o
+ .debug_rnglists
+                0x00000000       0x5c Obj/driver_driver_spis.o
+ .debug_line    0x00000000      0x460 Obj/driver_driver_spis.o
+ .debug_str     0x00000000      0xf33 Obj/driver_driver_spis.o
+ .debug_line_str
+                0x00000000      0x20b Obj/driver_driver_spis.o
+ .comment       0x00000000       0x46 Obj/driver_driver_spis.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_spis.o
+ .debug_frame   0x00000000       0xe0 Obj/driver_driver_spis.o
+ .riscv.attributes
+                0x00000000       0x64 Obj/driver_driver_spis.o
+ .text          0x00000000        0x0 Obj/driver_driver_sys.o
+ .data          0x00000000        0x0 Obj/driver_driver_sys.o
+ .bss           0x00000000        0x0 Obj/driver_driver_sys.o
+ .text.set_sys_clk
+                0x00000000       0x52 Obj/driver_driver_sys.o
+ .rodata.set_sys_clk
+                0x00000000       0x14 Obj/driver_driver_sys.o
+ .text.get_sys_clk
+                0x00000000       0x26 Obj/driver_driver_sys.o
+ .text.get_sys_clk_freq
+                0x00000000       0x4c Obj/driver_driver_sys.o
+ .text.get_reset_flag
+                0x00000000        0xa Obj/driver_driver_sys.o
+ .text.clear_reset_flag
+                0x00000000        0xe Obj/driver_driver_sys.o
+ .text.sys_soft_reset
+                0x00000000        0xa Obj/driver_driver_sys.o
+ .text.sys_set_xtal_ctune
+                0x00000000       0x1e Obj/driver_driver_sys.o
+ .text.sys_get_xtal_ctune
+                0x00000000       0x10 Obj/driver_driver_sys.o
+ .text.sys_set_xtal_ibc
+                0x00000000       0x1c Obj/driver_driver_sys.o
+ .text.sys_set_ioldo_enable
+                0x00000000       0x34 Obj/driver_driver_sys.o
+ .text.sys_set_ioldo_disable
+                0x00000000       0x34 Obj/driver_driver_sys.o
+ .text.sys_set_ioldo_bypass
+                0x00000000       0x12 Obj/driver_driver_sys.o
+ .text.sys_set_ioldo_process
+                0x00000000       0x10 Obj/driver_driver_sys.o
+ .text.sys_set_gpio_5V0_enable
+                0x00000000       0x12 Obj/driver_driver_sys.o
+ .text.sys_set_gpio_5V0_disable
+                0x00000000       0x10 Obj/driver_driver_sys.o
+ .text.sys_set_gpio_5V0_power_sel
+                0x00000000       0x16 Obj/driver_driver_sys.o
+ .text.sys_set_gpio_5V0_avdd33aon_sel
+                0x00000000       0x16 Obj/driver_driver_sys.o
+ .text.sys_set_buck_en
+                0x00000000       0x14 Obj/driver_driver_sys.o
+ .rodata.CSWTCH.4
+                0x00000000        0xc Obj/driver_driver_sys.o
+ .debug_info    0x00000000     0x2274 Obj/driver_driver_sys.o
+ .debug_abbrev  0x00000000      0x27e Obj/driver_driver_sys.o
+ .debug_loclists
+                0x00000000      0x1a6 Obj/driver_driver_sys.o
+ .debug_aranges
+                0x00000000       0xa8 Obj/driver_driver_sys.o
+ .debug_rnglists
+                0x00000000       0x79 Obj/driver_driver_sys.o
+ .debug_line    0x00000000      0x5d1 Obj/driver_driver_sys.o
+ .debug_str     0x00000000     0x1654 Obj/driver_driver_sys.o
+ .debug_line_str
+                0x00000000      0x207 Obj/driver_driver_sys.o
+ .comment       0x00000000       0x46 Obj/driver_driver_sys.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_sys.o
+ .debug_frame   0x00000000      0x130 Obj/driver_driver_sys.o
+ .riscv.attributes
+                0x00000000       0x64 Obj/driver_driver_sys.o
+ .text          0x00000000        0x0 Obj/driver_driver_timer.o
+ .data          0x00000000        0x0 Obj/driver_driver_timer.o
+ .bss           0x00000000        0x0 Obj/driver_driver_timer.o
+ .text.timer_get_it_status
+                0x00000000       0x10 Obj/driver_driver_timer.o
+ .text.timer_int_clear
+                0x00000000        0xa Obj/driver_driver_timer.o
+ .text.timer_divider_config
+                0x00000000       0x1e Obj/driver_driver_timer.o
+ .text.timer_start
+                0x00000000       0x20 Obj/driver_driver_timer.o
+ .text.timer_stop
+                0x00000000        0x8 Obj/driver_driver_timer.o
+ .text.pwm_n_duty_set
+                0x00000000       0x72 Obj/driver_driver_timer.o
+ .text.pwm_duty_get
+                0x00000000       0x18 Obj/driver_driver_timer.o
+ .text.pwm_n_duty_get
+                0x00000000       0x18 Obj/driver_driver_timer.o
+ .text          0x00000000        0x0 Obj/driver_driver_uart.o
+ .data          0x00000000        0x0 Obj/driver_driver_uart.o
+ .bss           0x00000000        0x0 Obj/driver_driver_uart.o
+ .text.uart_clk_config
+                0x00000000       0x18 Obj/driver_driver_uart.o
+ .text.uart_wait_not_busy
+                0x00000000       0x18 Obj/driver_driver_uart.o
+ .text.uart_int_enable
+                0x00000000       0x2a Obj/driver_driver_uart.o
+ .text.uart_putchar
+                0x00000000       0x22 Obj/driver_driver_uart.o
+ .text.uart_getchar
+                0x00000000        0xa Obj/driver_driver_uart.o
+ .text.uart_get_status
+                0x00000000        0xa Obj/driver_driver_uart.o
+ .text.uart_get_state
+                0x00000000        0x6 Obj/driver_driver_uart.o
+ .text.uart_set_port
+                0x00000000       0x52 Obj/driver_driver_uart.o
+ .text          0x00000000        0x0 Obj/driver_driver_wdt.o
+ .data          0x00000000        0x0 Obj/driver_driver_wdt.o
+ .bss           0x00000000        0x0 Obj/driver_driver_wdt.o
+ .text.wdt_get_counter_value
+                0x00000000        0xe Obj/driver_driver_wdt.o
+ .text.wdt_get_passed_ms
+                0x00000000       0x20 Obj/driver_driver_wdt.o
+ .text.wdt_get_reset_record
+                0x00000000        0xe Obj/driver_driver_wdt.o
+ .text.wdt_clr_reset_record
+                0x00000000       0x12 Obj/driver_driver_wdt.o
+ .text.wdt_clr_int_status
+                0x00000000       0x12 Obj/driver_driver_wdt.o
+ .text          0x00000000        0x0 Obj/misc_log_dbg.o
+ .data          0x00000000        0x0 Obj/misc_log_dbg.o
+ .bss           0x00000000        0x0 Obj/misc_log_dbg.o
+ .text.strlen   0x00000000       0x14 Obj/misc_log_dbg.o
+ .rodata.puts.str1.4
+                0x00000000        0x2 Obj/misc_log_dbg.o
+ .text.puts     0x00000000       0x3c Obj/misc_log_dbg.o
+ .text          0x00000000        0x0 Obj/hal_clock_hal_clock.o
+ .data          0x00000000        0x0 Obj/hal_clock_hal_clock.o
+ .bss           0x00000000        0x0 Obj/hal_clock_hal_clock.o
+ .text          0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_context_switch.o)
+ .data          0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_context_switch.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_context_switch.o)
+ .context_switch
+                0x00000000       0x82 ../../../../components/libraries\libstartlib.a(E902_context_switch.o)
+ .riscv.attributes
+                0x00000000       0x5f ../../../../components/libraries\libstartlib.a(E902_context_switch.o)
+ .text          0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+ .data          0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+ .text          0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .data          0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .text.PMU_OnChip_Init
+                0x00000000        0x2 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .text.rand     0x00000000       0x26 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .text.srand    0x00000000        0xa ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .data.next     0x00000000        0x4 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .text          0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .data          0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .text          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .data          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_delayus
+                0x00000000       0x2a ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_delayms
+                0x00000000       0x22 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_reset
+                0x00000000       0x46 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_init
+                0x00000000       0x4e ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_deinit
+                0x00000000       0x1e ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_enable
+                0x00000000       0x24 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_calpol
+                0x00000000       0x38 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_calint
+                0x00000000       0x26 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_rc24m_calibration
+                0x00000000      0x136 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_rc32k_calibration
+                0x00000000       0xf8 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_info    0x00000000     0x1f84 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_abbrev  0x00000000      0x25e ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_loc     0x00000000      0x74d ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_aranges
+                0x00000000       0x68 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_ranges  0x00000000       0x58 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_line    0x00000000      0xa07 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_str     0x00000000     0x105a ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .comment       0x00000000       0x46 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_frame   0x00000000      0x110 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .riscv.attributes
+                0x00000000       0x32 ../../../../components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .data          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_Init_Desc
+                0x00000000       0x56 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_set_msb_first
+                0x00000000       0x1e ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_get_whitening_buff
+                0x00000000       0x6e ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_UpdateDesc_RxCommon
+                0x00000000       0x20 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetPreambleLen
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAccessCode
+                0x00000000       0x5c ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAccessCodeLen
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetWhiteEn
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetWhiteInit
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetCrcEn
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetCrcEn
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetCrcLen
+                0x00000000       0x1a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetCrcInit
+                0x00000000       0x10 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetCrcPoly
+                0x00000000       0x1a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAutoLenSize
+                0x00000000       0x1a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAutoMaxAllowRxBits
+                0x00000000       0x14 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetChannel
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetRxTimeout
+                0x00000000       0x14 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetPhyMode
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAutoHeaderSign
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetAutoHeaderSign
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetTxData
+                0x00000000       0x36 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_get_fifo
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetFifoLength
+                0x00000000       0x10 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetFifoLength
+                0x00000000       0x14 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetFifoOffset
+                0x00000000       0x16 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetFifoOffset
+                0x00000000       0x14 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_get_param
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_send
+                0x00000000       0x52 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_receive
+                0x00000000       0x4c ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_PrintInfo
+                0x00000000        0x2 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_wait_idle
+                0x00000000       0x32 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetVPOAK
+                0x00000000       0x12 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_rf_get_sync_ok
+                0x00000000        0xc ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_rf_get_crc_error
+                0x00000000        0xc ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_GIO_Control
+                0x00000000       0x28 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_GIO_Control_Desc
+                0x00000000       0x4a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_GIO_Init_Desc
+                0x00000000       0x58 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_GIO_Init
+                0x00000000       0x34 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_DescInit_CodedRecal
+                0x00000000       0x2c ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_StartDma
+                0x00000000        0xc ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_StopDma
+                0x00000000       0x1a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.omw_rf_get_rssi
+                0x00000000       0x36 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss.rf_common_desc_rxon
+                0x00000000       0x30 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss.rf_common_desc_txon
+                0x00000000       0x30 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss.rf_common_desc_white_crc_rx
+                0x00000000       0x30 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss.rf_common_desc_white_crc_tx
+                0x00000000       0x30 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data.rf_common_desc_empty
+                0x00000000        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data.rf_common_desc_err_timestamp
+                0x00000000       0x10 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data.rf_common_desc_mdm_txon
+                0x00000000        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data.rf_common_desc_pll_delay
+                0x00000000        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .data          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_set_tx_pwr_lvl_cgm
+                0x00000000       0x22 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_set_high_perf
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_wb_sat_th
+                0x00000000        0xa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_start_carrier_mode_with_bandwidth
+                0x00000000       0x86 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_start_carrier_mode
+                0x00000000       0x2e ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_xtal_stup_tm
+                0x00000000       0x1a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_stop_carrier_mode
+                0x00000000       0x1a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_xtal_ctune
+                0x00000000       0x42 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_xtal_ctune_fine
+                0x00000000       0x30 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_xtal_gm
+                0x00000000       0x2c ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_dynamic_agc_mode
+                0x00000000        0x2 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .data.rf_desc_carrier_tx_off
+                0x00000000       0x10 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .data.rf_desc_carrier_tx_on
+                0x00000000       0x20 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .rodata.RF_PWR_LVL_MAP_1_OFSET
+                0x00000000        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .data          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .text.omw_clkcal_poll_corner
+                0x00000000       0x9c ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .text.get_corner_offset
+                0x00000000       0x78 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .text.omw_rf_cal_apply_all
+                0x00000000        0x2 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .text          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .data          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text.start_adc_cap
+                0x00000000       0x7a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text.get_dc_info_iq
+                0x00000000      0x100 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text.rf_dcoc_calib_iq_bq
+                0x00000000      0x118 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text.omw_rf_dcoc_cal
+                0x00000000       0xdc ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .data.rf_desc_dcoc_calib_rx_off
+                0x00000000       0x18 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .data.rf_desc_dcoc_calib_rx_on
+                0x00000000       0x38 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_info    0x00000000      0x877 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_abbrev  0x00000000      0x35c ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_loc     0x00000000      0x624 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_aranges
+                0x00000000       0x38 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_ranges  0x00000000       0x88 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_line    0x00000000      0x936 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_str     0x00000000      0x58b ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .comment       0x00000000       0x46 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_frame   0x00000000       0x98 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .riscv.attributes
+                0x00000000       0x32 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .data          0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .ram_code_section
+                0x00000000      0x2c6 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss.g_save_buf
+                0x00000000        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss.has_flash
+                0x00000000        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss.has_otp   0x00000000        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss.slp_tm_rtc_cyls
+                0x00000000        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .data.cr_regs_addr_list
+                0x00000000       0x58 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .data.gpio_vdd_pin1
+                0x00000000        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .data.gpio_vdd_pin2
+                0x00000000        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_info    0x00000000     0x289e ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_abbrev  0x00000000      0x344 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_loc     0x00000000       0xd8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_aranges
+                0x00000000       0x40 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_ranges  0x00000000       0x30 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_line    0x00000000      0x678 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_str     0x00000000     0x177c ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .comment       0x00000000       0x46 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_frame   0x00000000       0x78 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .riscv.attributes
+                0x00000000       0x32 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .text          0x00000000        0x0 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .data          0x00000000        0x0 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_private_2g4_tx_data_prim
+                0x00000000       0xaa ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.adv_idx_trans_phy_idx
+                0x00000000        0x8 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.adv_channel_idx_to_channel_num
+                0x00000000       0x4a ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_private_2g4_rx_data_prim
+                0x00000000       0xb6 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_private2g4_rx_start
+                0x00000000       0x34 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_txrx_is_idle
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_tx_data
+                0x00000000       0xb8 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_tx_data_switch_chl
+                0x00000000       0x82 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_rx_data
+                0x00000000       0xf2 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_rx_start
+                0x00000000       0x34 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_rx_handler
+                0x00000000        0x2 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_sync_ok
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_crc_error
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_set_dynamic_agc_mode
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_rssi
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_2g4_fifo
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_2g4_param
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_set_rx_timeout_val
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_init
+                0x00000000      0x132 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_start_carrier_mode
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_start_carrier_mode_with_bandwidth
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_stop_carrier_mode
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .bss.rf_last_power
+                0x00000000        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .data.adv_channel_idx
+                0x00000000        0x2 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .data.rx_data_ptr
+                0x00000000        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .data.whiten_chl
+                0x00000000        0x1 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text          0x00000000        0x0 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .data          0x00000000        0x0 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss           0x00000000        0x0 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.t1001_sleep_restore_uart_reg_info
+                0x00000000       0x70 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .ram_code_section
+                0x00000000      0x12e ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.tmp_gpio_set_func
+                0x00000000       0x2e ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.t1001_cfg_wakeup_gpio
+                0x00000000       0x58 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.T1001_InternalSleep
+                0x00000000      0x132 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.force_sleep_wakeup_check
+                0x00000000        0x2 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.omw_sleep_clr_wkup_rec
+                0x00000000       0x36 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.enter_sleep_mode
+                0x00000000       0xe2 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.config_sleep_duation
+                0x00000000       0x12 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.sleep_wakeup_handler
+                0x00000000        0x6 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.enter_sleep_mode_with_wakeup_callback
+                0x00000000      0x122 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.g_save_buf
+                0x00000000        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.sleep_wakeup_callback
+                0x00000000        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.sleep_wakeup_reason
+                0x00000000        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.uart0_save_buf
+                0x00000000        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.unused_gpio_mask_when_sleep
+                0x00000000        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .data.otp_init
+                0x00000000        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .data.uart_addr_idx_list
+                0x00000000        0x8 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .rodata.addr_list
+                0x00000000       0x40 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_info    0x00000000      0x2c2 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_abbrev  0x00000000      0x147 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_aranges
+                0x00000000       0x90 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_ranges  0x00000000       0xc8 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_line    0x00000000      0x926 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_str     0x00000000      0x377 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .comment       0x00000000       0x46 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_frame   0x00000000      0x184 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .riscv.attributes
+                0x00000000       0x36 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .data          0x00000000        0x0 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+ .bss           0x00000000        0x0 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+ .data          0x00000000        0x0 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+ .bss           0x00000000        0x0 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+ .data          0x00000000        0x0 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+ .bss           0x00000000        0x0 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x10000000         0x00040000         xr
+RAM              0x20000000         0x00004000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD Obj/10N20_radar_adc_printf_main.o
+LOAD Obj/10N20_radar_adc_printf_app_isr.o
+LOAD Obj/10N20_radar_adc_printf_app_2g4.o
+LOAD Obj/10N20_radar_adc_printf_event.o
+LOAD Obj/10N20_radar_adc_printf_logic.o
+LOAD Obj/10N20_radar_adc_printf_param.o
+LOAD Obj/dev_iic.o
+LOAD Obj/ir_receiver.o
+LOAD Obj/dev_light.o
+LOAD Obj/dev_ls.o
+LOAD Obj/dev_radar.o
+LOAD Obj/dev_wdt.o
+LOAD Obj/driver_driver_clkcal.o
+LOAD Obj/driver_driver_flash.o
+LOAD Obj/driver_driver_gpadc.o
+LOAD Obj/driver_driver_gpio.o
+LOAD Obj/driver_driver_iic.o
+LOAD Obj/driver_driver_ledc.o
+LOAD Obj/driver_driver_spim.o
+LOAD Obj/driver_driver_spis.o
+LOAD Obj/driver_driver_sys.o
+LOAD Obj/driver_driver_timer.o
+LOAD Obj/driver_driver_uart.o
+LOAD Obj/driver_driver_wdt.o
+LOAD Obj/misc_log_dbg.o
+LOAD Obj/hal_clock_hal_clock.o
+LOAD ../../../../components/libraries\libstartlib.a
+LOAD ../../../../components/libraries/24g\lib2g4_base.a
+LOAD ../../../../components/libraries/24g\librf2g4.a
+LOAD D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a
+LOAD D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a
+LOAD D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a
+START GROUP
+LOAD D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a
+LOAD D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a
+LOAD D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libgloss_nano.a
+END GROUP
+                0x10000000                        __ROM_BASE = 0x10000000
+                0x00040000                        __ROM_SIZE = 0x40000
+                0x20000000                        __RAM_BASE = 0x20000000
+                0x00004000                        __RAM_SIZE = 0x4000
+                0x00000300                        __STACK_SIZE = 0x300
+                0x00000000                        __HEAP_SIZE = 0x0
+
+.text           0x10000000     0x4d68
+ *crt0*.o(.text .text.*)
+ .text.init     0x10000000       0xb4 ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+                0x10000000                reset_handler
+                0x10000080                trap_handler
+ *(EXCLUDE_FILE(*t1001_flash.o) .text*)
+ .text.app_init
+                0x100000b4       0x40 Obj/10N20_radar_adc_printf_main.o
+                0x100000b4                app_init
+ .text.startup.main
+                0x100000f4       0x70 Obj/10N20_radar_adc_printf_main.o
+                0x100000f4                main
+ .text.UART1_Handler
+                0x10000164        0x4 Obj/10N20_radar_adc_printf_app_isr.o
+                0x10000164                UART1_Handler
+ .text.WDT_Handler
+                0x10000168        0x4 Obj/10N20_radar_adc_printf_app_isr.o
+                0x10000168                WDT_Handler
+ .text.TIMER0_Handler
+                0x1000016c       0x3a Obj/10N20_radar_adc_printf_app_isr.o
+                0x1000016c                TIMER0_Handler
+ .text.TIMER1_Handler
+                0x100001a6       0x62 Obj/10N20_radar_adc_printf_app_isr.o
+                0x100001a6                TIMER1_Handler
+ .text.TIMER2_Handler
+                0x10000208       0x40 Obj/10N20_radar_adc_printf_app_isr.o
+                0x10000208                TIMER2_Handler
+ .text.TIMER3_Handler
+                0x10000248        0x4 Obj/10N20_radar_adc_printf_app_isr.o
+                0x10000248                TIMER3_Handler
+ .text.TIMER4_Handler
+                0x1000024c        0x4 Obj/10N20_radar_adc_printf_app_isr.o
+                0x1000024c                TIMER4_Handler
+ .text.TIMER5_Handler
+                0x10000250        0x4 Obj/10N20_radar_adc_printf_app_isr.o
+                0x10000250                TIMER5_Handler
+ .text.TIMER6_Handler
+                0x10000254        0x4 Obj/10N20_radar_adc_printf_app_isr.o
+                0x10000254                TIMER6_Handler
+ .text.TIMER7_Handler
+                0x10000258        0x4 Obj/10N20_radar_adc_printf_app_isr.o
+                0x10000258                TIMER7_Handler
+ .text.queue_pop_oldest
+                0x1000025c       0x38 Obj/10N20_radar_adc_printf_app_2g4.o
+ .text.app_rf_2g4_init
+                0x10000294       0x5c Obj/10N20_radar_adc_printf_app_2g4.o
+                0x10000294                app_rf_2g4_init
+ .text.rf_2g4_send_data
+                0x100002f0       0x18 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x100002f0                rf_2g4_send_data
+ .text.add_data_id
+                0x10000308       0xa2 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x10000308                add_data_id
+ .text.rf_2g4_reward_data
+                0x100003aa       0x76 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x100003aa                rf_2g4_reward_data
+ .text.create_unique_id
+                0x10000420       0x28 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x10000420                create_unique_id
+ .text.rf_2g4_creatAndSend_data
+                0x10000448       0x3e Obj/10N20_radar_adc_printf_app_2g4.o
+                0x10000448                rf_2g4_creatAndSend_data
+ .text.rf_2g4_send_ir
+                0x10000486       0x6c Obj/10N20_radar_adc_printf_app_2g4.o
+                0x10000486                rf_2g4_send_ir
+ .text.event_init
+                0x100004f2       0x1c Obj/10N20_radar_adc_printf_event.o
+                0x100004f2                event_init
+ .text.event_send
+                0x1000050e       0x2a Obj/10N20_radar_adc_printf_event.o
+                0x1000050e                event_send
+ .text.event_available
+                0x10000538       0x18 Obj/10N20_radar_adc_printf_event.o
+                0x10000538                event_available
+ .text.event_get
+                0x10000550       0x3e Obj/10N20_radar_adc_printf_event.o
+                0x10000550                event_get
+ .text.ir_process
+                0x1000058e        0x4 Obj/10N20_radar_adc_printf_logic.o
+                0x1000058e                ir_process
+ .text.radar_light_on
+                0x10000592       0x20 Obj/10N20_radar_adc_printf_logic.o
+                0x10000592                radar_light_on
+ .text.radar_event_condition
+                0x100005b2       0x56 Obj/10N20_radar_adc_printf_logic.o
+                0x100005b2                radar_event_condition
+ .text.eliminate_dithering_run
+                0x10000608       0x7e Obj/10N20_radar_adc_printf_logic.o
+                0x10000608                eliminate_dithering_run
+ .text.ir_event_handle
+                0x10000686      0x258 Obj/10N20_radar_adc_printf_logic.o
+                0x10000686                ir_event_handle
+ .text.app_process_events
+                0x100008de      0x118 Obj/10N20_radar_adc_printf_logic.o
+                0x100008de                app_process_events
+ .text.record_start_time
+                0x100009f6       0x1e Obj/10N20_radar_adc_printf_logic.o
+                0x100009f6                record_start_time
+ .text.light_into_dim
+                0x10000a14       0x30 Obj/10N20_radar_adc_printf_logic.o
+                0x10000a14                light_into_dim
+ .text.light_process
+                0x10000a44      0x146 Obj/10N20_radar_adc_printf_logic.o
+                0x10000a44                light_process
+ .text.param_load
+                0x10000b8a       0x18 Obj/10N20_radar_adc_printf_param.o
+                0x10000b8a                param_load
+ .text.param_save
+                0x10000ba2       0x42 Obj/10N20_radar_adc_printf_param.o
+                0x10000ba2                param_save
+ .text.param_default
+                0x10000be4       0x2e Obj/10N20_radar_adc_printf_param.o
+                0x10000be4                param_default
+ .text.param_init
+                0x10000c12       0x40 Obj/10N20_radar_adc_printf_param.o
+                0x10000c12                param_init
+ .text.param_set_mode
+                0x10000c52        0xe Obj/10N20_radar_adc_printf_param.o
+                0x10000c52                param_set_mode
+ .text.param_set_light_threshold
+                0x10000c60        0xe Obj/10N20_radar_adc_printf_param.o
+                0x10000c60                param_set_light_threshold
+ .text.param_set_radar_sensitivity
+                0x10000c6e        0xe Obj/10N20_radar_adc_printf_param.o
+                0x10000c6e                param_set_radar_sensitivity
+ .text.param_set_delay
+                0x10000c7c        0xe Obj/10N20_radar_adc_printf_param.o
+                0x10000c7c                param_set_delay
+ .text.param_set_duty
+                0x10000c8a       0x16 Obj/10N20_radar_adc_printf_param.o
+                0x10000c8a                param_set_duty
+ .text.param_set_dim_duty
+                0x10000ca0       0x16 Obj/10N20_radar_adc_printf_param.o
+                0x10000ca0                param_set_dim_duty
+ .text.param_set_group
+                0x10000cb6        0xe Obj/10N20_radar_adc_printf_param.o
+                0x10000cb6                param_set_group
+ .text.param_set_on_duty
+                0x10000cc4        0xe Obj/10N20_radar_adc_printf_param.o
+                0x10000cc4                param_set_on_duty
+ .text.param_get_mode
+                0x10000cd2        0xa Obj/10N20_radar_adc_printf_param.o
+                0x10000cd2                param_get_mode
+ .text.param_get_light_threshold
+                0x10000cdc        0xa Obj/10N20_radar_adc_printf_param.o
+                0x10000cdc                param_get_light_threshold
+ .text.param_get_radar_sensitivity
+                0x10000ce6        0xc Obj/10N20_radar_adc_printf_param.o
+                0x10000ce6                param_get_radar_sensitivity
+ .text.param_get_duty
+                0x10000cf2        0xa Obj/10N20_radar_adc_printf_param.o
+                0x10000cf2                param_get_duty
+ .text.param_get_dim_duty
+                0x10000cfc        0xa Obj/10N20_radar_adc_printf_param.o
+                0x10000cfc                param_get_dim_duty
+ .text.param_get_group
+                0x10000d06        0xa Obj/10N20_radar_adc_printf_param.o
+                0x10000d06                param_get_group
+ .text.param_get_on_duty
+                0x10000d10        0xa Obj/10N20_radar_adc_printf_param.o
+                0x10000d10                param_get_on_duty
+ .text.scl_release_high
+                0x10000d1a       0x10 Obj/dev_iic.o
+ .text.sda_release_high
+                0x10000d2a       0x10 Obj/dev_iic.o
+ .text.sda_output_low
+                0x10000d3a        0xe Obj/dev_iic.o
+ .text.scl_output_low
+                0x10000d48        0xe Obj/dev_iic.o
+ .text.dev_sim_i2c_init
+                0x10000d56       0x2e Obj/dev_iic.o
+                0x10000d56                dev_sim_i2c_init
+ .text.sim_i2c_start
+                0x10000d84       0x38 Obj/dev_iic.o
+                0x10000d84                sim_i2c_start
+ .text.sim_i2c_stop
+                0x10000dbc       0x2c Obj/dev_iic.o
+                0x10000dbc                sim_i2c_stop
+ .text.sim_i2c_write_byte
+                0x10000de8       0x90 Obj/dev_iic.o
+                0x10000de8                sim_i2c_write_byte
+ .text.sim_i2c_read_byte
+                0x10000e78       0x9a Obj/dev_iic.o
+                0x10000e78                sim_i2c_read_byte
+ .text.dev_sim_i2c_write_reg
+                0x10000f12       0x5c Obj/dev_iic.o
+                0x10000f12                dev_sim_i2c_write_reg
+ .text.dev_sim_i2c_read_reg
+                0x10000f6e       0x68 Obj/dev_iic.o
+                0x10000f6e                dev_sim_i2c_read_reg
+ .text.ir_callback
+                0x10000fd6       0x6e Obj/ir_receiver.o
+ .text.ir_receiver_driver_init
+                0x10001044       0x1c Obj/ir_receiver.o
+                0x10001044                ir_receiver_driver_init
+ .text.ir_receiver_init
+                0x10001060       0x9c Obj/ir_receiver.o
+                0x10001060                ir_receiver_init
+ .text.ir_Intr_Handler
+                0x100010fc      0x196 Obj/ir_receiver.o
+                0x100010fc                ir_Intr_Handler
+ .text.ir_init  0x10001292        0xc Obj/ir_receiver.o
+                0x10001292                ir_init
+ .text.ir_key_scan
+                0x1000129e       0x64 Obj/ir_receiver.o
+                0x1000129e                ir_key_scan
+ .text.get_ir_key_statu
+                0x10001302        0xa Obj/ir_receiver.o
+                0x10001302                get_ir_key_statu
+ .text.dev_light_init
+                0x1000130c       0x20 Obj/dev_light.o
+                0x1000130c                dev_light_init
+ .text.dev_set_light_on_full
+                0x1000132c       0x44 Obj/dev_light.o
+                0x1000132c                dev_set_light_on_full
+ .text.dev_set_light_on_trg
+                0x10001370       0x40 Obj/dev_light.o
+                0x10001370                dev_set_light_on_trg
+ .text.dev_set_light_on_dim
+                0x100013b0       0x3e Obj/dev_light.o
+                0x100013b0                dev_set_light_on_dim
+ .text.dev_set_light_off
+                0x100013ee       0x22 Obj/dev_light.o
+                0x100013ee                dev_set_light_off
+ .text.dev_get_light_status
+                0x10001410        0xa Obj/dev_light.o
+                0x10001410                dev_get_light_status
+ .text.dev_light_ficker_dim
+                0x1000141a       0x96 Obj/dev_light.o
+                0x1000141a                dev_light_ficker_dim
+ .text.dev_light_ficker_start
+                0x100014b0       0x46 Obj/dev_light.o
+                0x100014b0                dev_light_ficker_start
+ .text.light_avg_filter
+                0x100014f6       0x32 Obj/dev_ls.o
+ .text.dev_ls_init
+                0x10001528        0x6 Obj/dev_ls.o
+                0x10001528                dev_ls_init
+ .text.dev_get_ls_status
+                0x1000152e        0xa Obj/dev_ls.o
+                0x1000152e                dev_get_ls_status
+ .text.light_sample_filter
+                0x10001538       0x8e Obj/dev_ls.o
+                0x10001538                light_sample_filter
+ .text.dev_ls_detect
+                0x100015c6       0x3a Obj/dev_ls.o
+                0x100015c6                dev_ls_detect
+ .text.df1_iir_filter
+                0x10001600       0xdc Obj/dev_radar.o
+                0x10001600                df1_iir_filter
+ .text.dev_set_radar_data_update
+                0x100016dc       0x2a Obj/dev_radar.o
+                0x100016dc                dev_set_radar_data_update
+ .text.AT10L4LDB_RANDOM_VCO_SET
+                0x10001706       0xa0 Obj/dev_radar.o
+                0x10001706                AT10L4LDB_RANDOM_VCO_SET
+ .text.AT10L4LDB_InItial
+                0x100017a6       0xc6 Obj/dev_radar.o
+                0x100017a6                AT10L4LDB_InItial
+ .text.dev_radar_timer_stop
+                0x1000186c       0x22 Obj/dev_radar.o
+                0x1000186c                dev_radar_timer_stop
+ .text.dev_radar_timer_start
+                0x1000188e       0x34 Obj/dev_radar.o
+                0x1000188e                dev_radar_timer_start
+ .text.radar_adc_fifo_enqueue
+                0x100018c2       0x34 Obj/dev_radar.o
+                0x100018c2                radar_adc_fifo_enqueue
+ .text.set_radar_flag_true
+                0x100018f6       0x6e Obj/dev_radar.o
+                0x100018f6                set_radar_flag_true
+ .text.radar_adc_fifo_dequeue
+                0x10001964       0x36 Obj/dev_radar.o
+                0x10001964                radar_adc_fifo_dequeue
+ .text.dev_radar_process
+                0x1000199a      0x274 Obj/dev_radar.o
+                0x1000199a                dev_radar_process
+ .text.radar_adc_fifo_reset
+                0x10001c0e       0x22 Obj/dev_radar.o
+                0x10001c0e                radar_adc_fifo_reset
+ .text.dev_radar_init
+                0x10001c30      0x11a Obj/dev_radar.o
+                0x10001c30                dev_radar_init
+ .text.dev_set_radar_th_iir
+                0x10001d4a       0x16 Obj/dev_radar.o
+                0x10001d4a                dev_set_radar_th_iir
+ .text.dev_wdt_feed
+                0x10001d60        0xa Obj/dev_wdt.o
+                0x10001d60                dev_wdt_feed
+ .text.dev_wdt_init
+                0x10001d6a       0x34 Obj/dev_wdt.o
+                0x10001d6a                dev_wdt_init
+ .text.clkcal_delayus
+                0x10001d9e       0x24 Obj/driver_driver_clkcal.o
+                0x10001d9e                clkcal_delayus
+ .text.clkcal_delayms
+                0x10001dc2       0x1e Obj/driver_driver_clkcal.o
+                0x10001dc2                clkcal_delayms
+ .text.flash_write_enable
+                0x10001de0       0x12 Obj/driver_driver_flash.o
+ .text.flash_wp_set.constprop.0
+                0x10001df2       0x26 Obj/driver_driver_flash.o
+ .text.gpadc_InternalSearchBATVoltageOffset
+                0x10001e18       0x58 Obj/driver_driver_gpadc.o
+ .text.gpadc_cmd.part.0
+                0x10001e70       0x1a Obj/driver_driver_gpadc.o
+ .text.ADC_SoftwareStartConvCmd.part.0
+                0x10001e8a       0x10 Obj/driver_driver_gpadc.o
+ .text.gpadc_InternalCalibrationOneRange.constprop.0.isra.0
+                0x10001e9a       0x44 Obj/driver_driver_gpadc.o
+ .text.gpadc_init
+                0x10001ede      0x12a Obj/driver_driver_gpadc.o
+                0x10001ede                gpadc_init
+ .text.gpadc_structInit
+                0x10002008       0x30 Obj/driver_driver_gpadc.o
+                0x10002008                gpadc_structInit
+ .text.GPADC_GetConversionVoltage
+                0x10002038      0x208 Obj/driver_driver_gpadc.o
+                0x10002038                GPADC_GetConversionVoltage
+ .text.gpadc_changeChannel
+                0x10002240       0x48 Obj/driver_driver_gpadc.o
+                0x10002240                gpadc_changeChannel
+ .text.gpadc_get_status
+                0x10002288        0xe Obj/driver_driver_gpadc.o
+                0x10002288                gpadc_get_status
+ .text.gpadc_WaitWorkDone
+                0x10002296       0x2e Obj/driver_driver_gpadc.o
+                0x10002296                gpadc_WaitWorkDone
+ .text.gpadc_start_calibration
+                0x100022c4      0x1a6 Obj/driver_driver_gpadc.o
+                0x100022c4                gpadc_start_calibration
+ .text.gpadc_get_sample
+                0x1000246a      0x16e Obj/driver_driver_gpadc.o
+                0x1000246a                gpadc_get_sample
+ .text.gpadc_LDOInit
+                0x100025d8       0x2a Obj/driver_driver_gpadc.o
+                0x100025d8                gpadc_LDOInit
+ .text.gpadc_channel_Init
+                0x10002602       0x36 Obj/driver_driver_gpadc.o
+                0x10002602                gpadc_channel_Init
+ .text.gpio_set_func
+                0x10002638       0x16 Obj/driver_driver_gpio.o
+                0x10002638                gpio_set_func
+ .text.gpio_set_output
+                0x1000264e       0x4e Obj/driver_driver_gpio.o
+                0x1000264e                gpio_set_output
+ .text.gpio_set_input
+                0x1000269c       0x42 Obj/driver_driver_gpio.o
+                0x1000269c                gpio_set_input
+ .text.gpio_read_bits
+                0x100026de        0xe Obj/driver_driver_gpio.o
+                0x100026de                gpio_read_bits
+ .text.gpio_interrupt_config
+                0x100026ec       0x58 Obj/driver_driver_gpio.o
+                0x100026ec                gpio_interrupt_config
+ .text.gpio_get_int_status
+                0x10002744        0xc Obj/driver_driver_gpio.o
+                0x10002744                gpio_get_int_status
+ .text.gpio_int_clear
+                0x10002750       0x16 Obj/driver_driver_gpio.o
+                0x10002750                gpio_int_clear
+ .text.timer_enable
+                0x10002766       0x18 Obj/driver_driver_timer.o
+                0x10002766                timer_enable
+ .text.timer_disable
+                0x1000277e       0x16 Obj/driver_driver_timer.o
+                0x1000277e                timer_disable
+ .text.timer_int_enable
+                0x10002794       0x16 Obj/driver_driver_timer.o
+                0x10002794                timer_int_enable
+ .text.timer_int_disable
+                0x100027aa       0x18 Obj/driver_driver_timer.o
+                0x100027aa                timer_int_disable
+ .text.timer_param_init
+                0x100027c2       0xca Obj/driver_driver_timer.o
+                0x100027c2                timer_param_init
+ .text.timer_param_default
+                0x1000288c       0x16 Obj/driver_driver_timer.o
+                0x1000288c                timer_param_default
+ .text.timerx_int_clear
+                0x100028a2       0x14 Obj/driver_driver_timer.o
+                0x100028a2                timerx_int_clear
+ .text.timer_init
+                0x100028b6       0xd0 Obj/driver_driver_timer.o
+                0x100028b6                timer_init
+ .text.pwm_reverse_set
+                0x10002986       0x22 Obj/driver_driver_timer.o
+                0x10002986                pwm_reverse_set
+ .text.pwm_dead_time_set
+                0x100029a8       0x6c Obj/driver_driver_timer.o
+                0x100029a8                pwm_dead_time_set
+ .text.pwm_init
+                0x10002a14       0xa4 Obj/driver_driver_timer.o
+                0x10002a14                pwm_init
+ .text.pwm_duty_set
+                0x10002ab8       0x72 Obj/driver_driver_timer.o
+                0x10002ab8                pwm_duty_set
+ .text.get_uart_clk
+                0x10002b2a       0x24 Obj/driver_driver_uart.o
+                0x10002b2a                get_uart_clk
+ .text.uart_set_baudrate
+                0x10002b4e       0x56 Obj/driver_driver_uart.o
+                0x10002b4e                uart_set_baudrate
+ .text.uart_init
+                0x10002ba4       0xfc Obj/driver_driver_uart.o
+                0x10002ba4                uart_init
+ .text.uart_send
+                0x10002ca0       0x1e Obj/driver_driver_uart.o
+                0x10002ca0                uart_send
+ .text.wdt_feed
+                0x10002cbe       0x28 Obj/driver_driver_wdt.o
+                0x10002cbe                wdt_feed
+ .text.wdt_enble
+                0x10002ce6       0x22 Obj/driver_driver_wdt.o
+                0x10002ce6                wdt_enble
+ .text.wdt_set_mode
+                0x10002d08       0x28 Obj/driver_driver_wdt.o
+                0x10002d08                wdt_set_mode
+ .text.wdt_init
+                0x10002d30       0x20 Obj/driver_driver_wdt.o
+                0x10002d30                wdt_init
+ .text.print_string_to_buf
+                0x10002d50       0x34 Obj/misc_log_dbg.o
+ .text.dbg_print_string_raw
+                0x10002d84      0x258 Obj/misc_log_dbg.o
+                0x10002d84                dbg_print_string_raw
+ .text.log_dbg_init
+                0x10002fdc       0x28 Obj/misc_log_dbg.o
+                0x10002fdc                log_dbg_init
+ .text.log_printf
+                0x10003004       0x1a Obj/misc_log_dbg.o
+                0x10003004                log_printf
+ .text.hal_clock_get_system_tick
+                0x1000301e        0xa Obj/hal_clock_hal_clock.o
+                0x1000301e                hal_clock_get_system_tick
+ .text.hal_clock_time_exceed
+                0x10003028       0x4a Obj/hal_clock_hal_clock.o
+                0x10003028                hal_clock_time_exceed
+ .text.hal_clock_time_run
+                0x10003072       0x30 Obj/hal_clock_hal_clock.o
+                0x10003072                hal_clock_time_run
+ .text.Default_Handler
+                0x100030a2        0xe ../../../../components/libraries\libstartlib.a(E902_startup.o)
+                0x100030a2                SPIM1_Handler
+                0x100030a2                CLKCAL_Handler
+                0x100030a2                I2C0_Handler
+                0x100030a2                SysTick_Handler
+                0x100030a2                QDEC_Handler
+                0x100030a2                RTC_Handler
+                0x100030a2                SPIM0_Handler
+                0x100030a2                LEDC_Handler
+                0x100030a2                SPIS0_Handler
+                0x100030a2                CAPTURE_Handler
+                0x100030a2                USB_Handler
+                0x100030a2                Interrupt4_Handler
+                0x100030a2                Default_Handler
+                0x100030a2                Interrupt23_Handler
+                0x100030a2                GPADC_Handler
+                0x100030a2                ExtIrq_Handler
+                0x100030a2                KEYSCAN_Handler
+                0x100030a2                SDMA_Handler
+                0x100030a2                SoftIrq_Handler
+                0x100030a2                Interrupt13_Handler
+                0x100030a2                UART0_Handler
+                0x100030a2                Interrupt1_Handler
+                0x100030a2                RADIO_TICK_Handler
+                0x100030a2                AES_Handler
+ .text.clic_init
+                0x100030b0       0x38 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+                0x100030b0                clic_init
+ .text.t1100_rom_init
+                0x100030e8        0x2 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+                0x100030e8                t1100_rom_init
+ .text.ram_init
+                0x100030ea       0x94 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+                0x100030ea                ram_init
+ .text.sys_entry
+                0x1000317e       0xba ../../../../components/libraries\libstartlib.a(E902_startup.o)
+                0x1000317e                sys_entry
+ .text.otp_load_cfg
+                0x10003238      0x3e0 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+                0x10003238                otp_load_cfg
+ .text.otp_apply_cfg
+                0x10003618       0x86 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+                0x10003618                otp_apply_cfg
+ .text.cal_autolen_pkt_desc_offset
+                0x1000369e       0x50 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x1000369e                cal_autolen_pkt_desc_offset
+ .text.RF_2G4_DescInit_Mode
+                0x100036ee       0xc8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x100036ee                RF_2G4_DescInit_Mode
+ .text.RF_2G4_UpdateDesc_TxCommon
+                0x100037b6       0x42 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x100037b6                RF_2G4_UpdateDesc_TxCommon
+ .text.RF_2G4_UpdateDesc_TxPkt
+                0x100037f8      0x13c ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x100037f8                RF_2G4_UpdateDesc_TxPkt
+ .text.reverse8
+                0x10003934       0x2e ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x10003934                reverse8
+ .text.omw_svc_2g4_set_phy_divisor
+                0x10003962       0x78 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x10003962                omw_svc_2g4_set_phy_divisor
+ .text.RF_2G4_PrepareStart
+                0x100039da      0x114 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x100039da                RF_2G4_PrepareStart
+ .text.RF_2G4_UpdateDesc_RxPkt
+                0x10003aee      0x146 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x10003aee                RF_2G4_UpdateDesc_RxPkt
+ .text.omw_svc_2g4_init
+                0x10003c34       0x38 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x10003c34                omw_svc_2g4_init
+ .text.omw_rf_init
+                0x10003c6c       0x92 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x10003c6c                omw_rf_init
+ .text.rf_get_ad_pll_counter
+                0x10003cfe       0x44 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_gpadc_busy
+                0x10003d42       0xaa ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10003d42                omw_set_gpadc_busy
+ .text.omw_rf_set_tx_pwr_lvl
+                0x10003dec       0xf6 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10003dec                omw_rf_set_tx_pwr_lvl
+ .text.PMU_OnChip_Init
+                0x10003ee2       0x4e ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10003ee2                PMU_OnChip_Init
+ .text.Radio_OnChip_Set_Freq_Sw
+                0x10003f30       0x30 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10003f30                Radio_OnChip_Set_Freq_Sw
+ .text.RF_OnChip_Init
+                0x10003f60      0x3a6 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10003f60                RF_OnChip_Init
+ .text.disable_gpadc
+                0x10004306       0x1e ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x10004306                disable_gpadc
+ .text.get_vtrim
+                0x10004324       0x2a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x10004324                get_vtrim
+ .text.omw_rf_cal
+                0x1000434e      0x166 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x1000434e                omw_rf_cal
+ .text.rf_private_2g4_channel_width
+                0x100044b4       0x22 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100044b4                rf_private_2g4_channel_width
+ .text.rf_private_2g4_white_init
+                0x100044d6       0xb4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100044d6                rf_private_2g4_white_init
+ .text.rf_private_2g4_tx_data
+                0x1000458a       0xcc ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x1000458a                rf_private_2g4_tx_data
+ .text.rf_2g4_set_idle
+                0x10004656       0x1a ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10004656                rf_2g4_set_idle
+ .text.rf_private_2g4_rx_data
+                0x10004670       0xf6 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10004670                rf_private_2g4_rx_data
+ .text.rf_2g4_set_tx_power
+                0x10004766       0x2a ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10004766                rf_2g4_set_tx_power
+ .text.is_gpadc_ilde
+                0x10004790       0x10 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10004790                is_gpadc_ilde
+ .text.set_gpadc_idle
+                0x100047a0       0x10 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100047a0                set_gpadc_idle
+ .text.omw_svc_2g4_en_whiten_tx
+                0x100047b0        0x2 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100047b0                omw_svc_2g4_en_whiten_tx
+ .text.omw_svc_2g4_en_whiten_rx
+                0x100047b2        0x2 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100047b2                omw_svc_2g4_en_whiten_rx
+ .text.rf_private_2g4_init
+                0x100047b4       0xa8 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100047b4                rf_private_2g4_init
+ .text          0x1000485c       0x2a D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+                0x1000485c                __ashrdi3
+ *fill*         0x10004886        0x2 
+ .text          0x10004888       0x16 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+                0x10004888                memcpy
+ *fill*         0x1000489e        0x2 
+ .text          0x100048a0       0x12 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+                0x100048a0                memset
+ *(.init)
+ *(.fini)
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+ *(.rodata*)
+ *fill*         0x100048b2        0x2 
+ .rodata.main.str1.4
+                0x100048b4      0x186 Obj/10N20_radar_adc_printf_main.o
+                                 0x2e (size before relaxing)
+ .rodata.event_init.str1.4
+                0x10004a3a        0xc Obj/10N20_radar_adc_printf_event.o
+ .rodata.ir_event_handle.str1.4
+                0x10004a3a        0xb Obj/10N20_radar_adc_printf_logic.o
+ *fill*         0x10004a3a        0x2 
+ .rodata.ir_event_handle
+                0x10004a3c       0x80 Obj/10N20_radar_adc_printf_logic.o
+ .rodata.app_process_events.str1.4
+                0x10004abc       0x20 Obj/10N20_radar_adc_printf_logic.o
+ .rodata.app_process_events
+                0x10004abc       0x14 Obj/10N20_radar_adc_printf_logic.o
+ .rodata.light_process
+                0x10004ad0       0x14 Obj/10N20_radar_adc_printf_logic.o
+ .rodata.dev_sim_i2c_write_reg.str1.4
+                0x10004ae4       0x3d Obj/dev_iic.o
+ .rodata.dev_sim_i2c_read_reg.str1.4
+                0x10004ae4       0x45 Obj/dev_iic.o
+ .rodata.ir_receiver_init.str1.4
+                0x10004ae4       0x12 Obj/ir_receiver.o
+ .rodata.dev_light_init.str1.4
+                0x10004ae4       0x10 Obj/dev_light.o
+ .rodata.dev_set_radar_data_update.str1.4
+                0x10004ae4        0xd Obj/dev_radar.o
+ .rodata.set_radar_flag_true.str1.4
+                0x10004ae4        0xe Obj/dev_radar.o
+ .rodata.dev_radar_init.str1.4
+                0x10004ae4       0x10 Obj/dev_radar.o
+ .rodata.dev_wdt_init.str1.4
+                0x10004ae4        0xe Obj/dev_wdt.o
+ .rodata        0x10004ae4        0xc Obj/dev_wdt.o
+ .rodata.gpadc_voltoffset
+                0x10004af0      0x1ef Obj/driver_driver_gpadc.o
+                0x10004af0                gpadc_voltoffset
+ *fill*         0x10004cdf        0x1 
+ .rodata.gpadc_batvoltoffset
+                0x10004ce0        0xf Obj/driver_driver_gpadc.o
+                0x10004ce0                gpadc_batvoltoffset
+ .rodata.dbg_print_string_raw.str1.4
+                0x10004cef       0x32 Obj/misc_log_dbg.o
+ *fill*         0x10004cef        0x1 
+ .rodata.dbg_print_string_raw
+                0x10004cf0       0x60 Obj/misc_log_dbg.o
+ .rodata.freq_ratios
+                0x10004d50        0xb ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x10004d5b        0x1 
+ .rodata.rssi_thresholds
+                0x10004d5c        0xc ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x10004d5c                rssi_thresholds
+ *(.eh_frame*)
+                0x10004d68                        __exidx_end = .
+
+.rela.dyn       0x10004d68        0x0
+ .rela.text.init
+                0x10004d68        0x0 Obj/10N20_radar_adc_printf_main.o
+ .rela.text.ram_init
+                0x10004d68        0x0 Obj/10N20_radar_adc_printf_main.o
+ .rela.data.__VECTOR_TABLE
+                0x10004d68        0x0 Obj/10N20_radar_adc_printf_main.o
+
+.copy.table     0x10004d68        0xc
+                0x10004d68                        . = ALIGN (0x4)
+                0x10004d68                        __copy_table_start__ = .
+                0x10004d68        0x4 LONG 0x10004d7c __etext
+                0x10004d6c        0x4 LONG 0x20000000 __data_start__
+                0x10004d70        0x4 LONG 0x69a ((__data_end__ - __data_start__) / 0x4)
+                0x10004d74                        __copy_table_end__ = .
+
+.zero.table     0x10004d74        0x8
+                0x10004d74                        . = ALIGN (0x4)
+                0x10004d74                        __zero_table_start__ = .
+                0x10004d74        0x4 LONG 0x20001a68 __bss_start__
+                0x10004d78        0x4 LONG 0x1ae ((__bss_end__ - __bss_start__) / 0x4)
+                0x10004d7c                        __zero_table_end__ = .
+                0x10004d7c                        __etext = ALIGN (0x4)
+
+.data           0x20000000     0x1a68 load address 0x10004d7c
+                0x20000000                        __data_start__ = .
+ *(.data.__VECTOR_TABLE)
+ .data.__VECTOR_TABLE
+                0x20000000       0xc0 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+                0x20000000                __VECTOR_TABLE
+ *(vtable)
+ *(.data)
+ *(.data.*)
+ .data.rf_cfg   0x200000c0       0x4b Obj/10N20_radar_adc_printf_app_2g4.o
+                0x200000c0                rf_cfg
+ *fill*         0x2000010b        0x1 
+ .data.adv_tx_bugger_buf
+                0x2000010c       0x27 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x2000010c                adv_tx_bugger_buf
+ *fill*         0x20000133        0x1 
+ .data.adv_tx_data_buf
+                0x20000134       0x27 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x20000134                adv_tx_data_buf
+ *fill*         0x2000015b        0x1 
+ .data.my_light_pwm
+                0x2000015c       0x18 Obj/dev_light.o
+                0x2000015c                my_light_pwm
+ .data.coeffs090
+                0x20000174       0x3c Obj/dev_radar.o
+                0x20000174                coeffs090
+ .data.coeffs050
+                0x200001b0       0x3c Obj/dev_radar.o
+                0x200001b0                coeffs050
+ .data.sum0_num
+                0x200001ec        0x4 Obj/dev_radar.o
+                0x200001ec                sum0_num
+ .data.sum1_num
+                0x200001f0        0x4 Obj/dev_radar.o
+                0x200001f0                sum1_num
+ .data.is_rx    0x200001f4        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x200001f5        0x3 
+ .data.reversed_access
+                0x200001f8        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x200001f8                reversed_access
+ .data.rf_2g4_call_desc_list_rx
+                0x200001fc       0x18 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x200001fc                rf_2g4_call_desc_list_rx
+ .data.rf_2g4_call_desc_list_tx
+                0x20000214       0x18 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20000214                rf_2g4_call_desc_list_tx
+ .data.rf_2g4_common_desc_pll_delay
+                0x2000022c        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .data.rf_call_desc_list_rx_process
+                0x20000234       0x50 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000234                rf_call_desc_list_rx_process
+ .data.rf_call_desc_list_tx_process
+                0x20000284       0x70 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000284                rf_call_desc_list_tx_process
+ .data.rf_common_desc_coded_recal
+                0x200002f4       0x10 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x200002f4                rf_common_desc_coded_recal
+ .data.rf_common_desc_mdm_off
+                0x20000304        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000304                rf_common_desc_mdm_off
+ .data.rf_common_desc_mdm_rxon
+                0x2000030c        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x2000030c                rf_common_desc_mdm_rxon
+ .data.rf_common_desc_mdm_txoff
+                0x20000314        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000314                rf_common_desc_mdm_txoff
+ .data.rf_common_desc_resetmdm
+                0x2000031c        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x2000031c                rf_common_desc_resetmdm
+ .data.rf_common_desc_rf_off
+                0x20000324        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000324                rf_common_desc_rf_off
+ .data.rf_common_desc_rf_rxon
+                0x2000032c        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x2000032c                rf_common_desc_rf_rxon
+ .data.rf_common_desc_rf_tx_dac_off
+                0x20000334       0x10 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000334                rf_common_desc_rf_tx_dac_off
+ .data.rf_common_desc_rf_tx_dac_on
+                0x20000344        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000344                rf_common_desc_rf_tx_dac_on
+ .data.rf_common_desc_rf_tx_pa_off
+                0x2000034c        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x2000034c                rf_common_desc_rf_tx_pa_off
+ .data.rf_common_desc_rf_tx_pa_on
+                0x20000354        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000354                rf_common_desc_rf_tx_pa_on
+ .data.rf_common_desc_setfreq
+                0x2000035c       0x18 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x2000035c                rf_common_desc_setfreq
+ .data.rf_common_desc_tx_carrier
+                0x20000374        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000374                rf_common_desc_tx_carrier
+ .data.rf_common_desc_tx_end_delay
+                0x2000037c        0x8 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x2000037c                rf_common_desc_tx_end_delay
+ .data.g_lp     0x20000384        0x3 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000384                g_lp
+ *fill*         0x20000387        0x1 
+ .data.rf_common_desc_mdm_txon_ext
+                0x20000388       0x18 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000388                rf_common_desc_mdm_txon_ext
+ .data.rf_common_desc_pll_on_3
+                0x200003a0       0x50 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200003a0                rf_common_desc_pll_on_3
+ .data.rf_common_desc_rfpll_off
+                0x200003f0       0x38 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200003f0                rf_common_desc_rfpll_off
+ .data.rf_common_desc_rfrx_off
+                0x20000428       0x20 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000428                rf_common_desc_rfrx_off
+ .data.rf_common_desc_rfrx_on
+                0x20000448       0x20 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000448                rf_common_desc_rfrx_on
+ .data.rf_common_desc_rftx_off
+                0x20000468       0x10 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000468                rf_common_desc_rftx_off
+ .data.rf_common_desc_rftx_on
+                0x20000478       0x10 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000478                rf_common_desc_rftx_on
+ .data.rf_common_desc_rx_setfreq
+                0x20000488       0x90 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000488                rf_common_desc_rx_setfreq
+ .data.rf_common_desc_tx_setfreq
+                0x20000518       0x98 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000518                rf_common_desc_tx_setfreq
+ .data.rf_pwr_lvl_map_0
+                0x200005b0       0x4a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200005b0                rf_pwr_lvl_map_0
+ *fill*         0x200005fa        0x2 
+ .data.rf_pwr_lvl_map_1
+                0x200005fc        0x6 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200005fc                rf_pwr_lvl_map_1
+ .data.rf_wb_sat_th
+                0x20000602        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ *fill*         0x20000603        0x1 
+ .data.rf_2g4_rx_data_length
+                0x20000604        0x2 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x20000604                rf_2g4_rx_data_length
+                0x20000608                        . = ALIGN (0x4)
+ *fill*         0x20000606        0x2 
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+                0x20000608                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+                [!provide]                        PROVIDE (__init_array_end = .)
+                0x20000608                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+ *(.jcr*)
+ *(.ram_code_section .ram_code_section.*)
+ .ram_code_section
+                0x20000608       0x8a Obj/10N20_radar_adc_printf_app_isr.o
+                0x20000608                RADIO_DMA_Handler
+                0x20000640                GPIO_Handler
+ .ram_code_section
+                0x20000692       0x4a Obj/10N20_radar_adc_printf_app_2g4.o
+                0x20000692                rf_2g4_rx_handler
+ .ram_code_section
+                0x200006dc      0x6e2 Obj/driver_driver_flash.o
+                0x2000083c                flash_read_status
+                0x20000850                flash_lock
+                0x20000896                flash_unlock
+                0x200008d8                flash_lock_memory_region
+                0x20000928                flash_sector_erase
+                0x20000962                flash_block_erase
+                0x2000099c                flash_block64k_erase
+                0x200009d6                flash_chip_erase
+                0x20000a08                flash_page_erase
+                0x20000a42                flash_page_program
+                0x20000bc4                flash_erase_base
+                0x20000bfc                flash_erase
+                0x20000c02                flash_read
+                0x20000c0a                flash_write
+                0x20000c0c                flash_overwrite
+                0x20000d24                flash_get_uid
+                0x20000d50                flash_get_device_address
+                0x20000d7c                flash_get_device_addr
+ .ram_code_section
+                0x20000dbe       0x98 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+                0x20000dbe                poweron_unused_gpio_mask_parse_and_set
+                0x20000e22                delay_us
+                0x20000e42                delay_ms
+ .ram_code_section
+                0x20000e56      0x578 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20000e56                omw_svc_2g4_update_rx_to
+                0x20000e6c                omw_svc_2g4_set_access_word
+                0x20000f1c                omw_svc_2g4_get_sync_time
+                0x20000f24                omw_svc_2g4_get_pend_time
+                0x20000f2c                omw_svc_24g_is_txrx_idle
+                0x20000f3a                omw_svc_24g_sync_end
+                0x20000f3c                RF_2G4_RADIO_Handler
+                0x20001142                omw_svc_2g4_rx_data
+                0x200011d4                omw_svc_2g4_tx_data
+                0x20001270                omw_svc_2g4_set_idle
+                0x200012b0                RADIO_DescInit_Freq
+ .ram_code_section
+                0x200013ce        0xe ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x200013ce                RADIO_CommonDescInit_SetFreq
+ .ram_code_section
+                0x200013dc      0x55a ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20001512                _rf_kvco_read_y
+                0x20001562                trigger_gpadc_temp_sampling
+                0x200015ae                start_await_dma
+                0x200015da                calc_hp_offset_at_curr_temp
+                0x200016c8                RF_OnChip_Cfg_KVCO_Cal_val
+                0x2000183c                RF_OnChip_Corner_Cal_Cfg
+                0x20001848                RF_OnChip_DCOC_Cal_Bw_Cfg
+                0x2000185e                RF_OnChip_DCOC_Cal_Cfg
+                0x2000186a                RF_OnChip_RC_Cal_Cfg
+                0x2000186c                RF_OnChip_KVCO_Cal_Cfg
+                0x2000186e                RF_OnChip_Base_Init
+                0x20001928                RF_OnChip_Cali_Cfg
+ .ram_code_section
+                0x20001936       0x82 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x20001936                omw_rf_cal_apply_core
+ .ram_code_section
+                0x200019b8       0xae ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200019b8                omw_svc_24g_tx_end
+                0x200019cc                omw_svc_24g_rx_end
+ *(.context_switch .context_switch.*)
+                0x20001a68                        . = ALIGN (0x4)
+ *fill*         0x20001a66        0x2 
+                0x20001a68                        __data_end__ = .
+
+.bss            0x20001a68      0x6b8
+                0x20001a68                        . = ALIGN (0x4)
+                0x20001a68                        __bss_start__ = .
+ *(.bss)
+ *(.bss.*)
+ .bss.ls_adc_flag
+                0x20001a68        0x1 Obj/10N20_radar_adc_printf_app_isr.o
+                0x20001a68                ls_adc_flag
+ *fill*         0x20001a69        0x3 
+ .bss.adv_rx_data_buf
+                0x20001a6c       0x27 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x20001a6c                adv_rx_data_buf
+ *fill*         0x20001a93        0x1 
+ .bss.id_map    0x20001a94      0x100 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x20001a94                id_map
+ .bss.q_cnt     0x20001b94        0x1 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x20001b94                q_cnt
+ .bss.q_tail    0x20001b95        0x1 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x20001b95                q_tail
+ .bss.q_head    0x20001b96        0x1 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x20001b96                q_head
+ *fill*         0x20001b97        0x1 
+ .bss.data_history
+                0x20001b98       0xf0 Obj/10N20_radar_adc_printf_app_2g4.o
+                0x20001b98                data_history
+ .bss.read_idx  0x20001c88        0x1 Obj/10N20_radar_adc_printf_event.o
+                0x20001c88                read_idx
+ .bss.write_idx
+                0x20001c89        0x1 Obj/10N20_radar_adc_printf_event.o
+                0x20001c89                write_idx
+ *fill*         0x20001c8a        0x2 
+ .bss.event_queue
+                0x20001c8c       0xa0 Obj/10N20_radar_adc_printf_event.o
+                0x20001c8c                event_queue
+ .bss.random_count
+                0x20001d2c        0x1 Obj/10N20_radar_adc_printf_logic.o
+                0x20001d2c                random_count
+ *fill*         0x20001d2d        0x3 
+ .bss.tick_send_2g4
+                0x20001d30        0x4 Obj/10N20_radar_adc_printf_logic.o
+                0x20001d30                tick_send_2g4
+ .bss.light_off_lock
+                0x20001d34        0x1 Obj/10N20_radar_adc_printf_logic.o
+ .bss.light_dim_lock
+                0x20001d35        0x1 Obj/10N20_radar_adc_printf_logic.o
+ *fill*         0x20001d36        0x2 
+ .bss.trg_on_tick_time
+                0x20001d38        0x4 Obj/10N20_radar_adc_printf_logic.o
+ .bss.send_times_2g4
+                0x20001d3c        0x1 Obj/10N20_radar_adc_printf_logic.o
+                0x20001d3c                send_times_2g4
+ .bss.send_flag_2g4
+                0x20001d3d        0x1 Obj/10N20_radar_adc_printf_logic.o
+                0x20001d3d                send_flag_2g4
+ .bss.is_already
+                0x20001d3e        0x1 Obj/10N20_radar_adc_printf_logic.o
+                0x20001d3e                is_already
+ *fill*         0x20001d3f        0x1 
+ .bss.start_tick_time
+                0x20001d40        0x4 Obj/10N20_radar_adc_printf_logic.o
+                0x20001d40                start_tick_time
+ .bss.magic_word
+                0x20001d44        0x4 Obj/10N20_radar_adc_printf_param.o
+                0x20001d44                magic_word
+ .bss.app_param
+                0x20001d48       0x14 Obj/10N20_radar_adc_printf_param.o
+                0x20001d48                app_param
+ .bss.s_sda_mask
+                0x20001d5c        0x4 Obj/dev_iic.o
+ .bss.s_scl_mask
+                0x20001d60        0x4 Obj/dev_iic.o
+ .bss.ir_app_consumed_seq
+                0x20001d64        0x4 Obj/ir_receiver.o
+ .bss.ir_app_event_seq
+                0x20001d68        0x4 Obj/ir_receiver.o
+ .bss.ir_app_pending_repeat_flag
+                0x20001d6c        0x1 Obj/ir_receiver.o
+ .bss.ir_app_pending_cmd
+                0x20001d6d        0x1 Obj/ir_receiver.o
+ .bss.ir_repeat_flag
+                0x20001d6e        0x1 Obj/ir_receiver.o
+                0x20001d6e                ir_repeat_flag
+ .bss.ir_rx_cmd
+                0x20001d6f        0x1 Obj/ir_receiver.o
+                0x20001d6f                ir_rx_cmd
+ .bss.ir_rx_end_flag
+                0x20001d70        0x1 Obj/ir_receiver.o
+                0x20001d70                ir_rx_end_flag
+ *fill*         0x20001d71        0x3 
+ .bss.ir_lead_callback
+                0x20001d74        0x4 Obj/ir_receiver.o
+                0x20001d74                ir_lead_callback
+ .bss.ir_data_callback
+                0x20001d78        0x4 Obj/ir_receiver.o
+                0x20001d78                ir_data_callback
+ .bss.ir_valid_cmd
+                0x20001d7c        0x1 Obj/ir_receiver.o
+                0x20001d7c                ir_valid_cmd
+ .bss.ir_last_cmd
+                0x20001d7d        0x1 Obj/ir_receiver.o
+                0x20001d7d                ir_last_cmd
+ *fill*         0x20001d7e        0x2 
+ .bss.ir_last_time
+                0x20001d80        0x4 Obj/ir_receiver.o
+                0x20001d80                ir_last_time
+ .bss.ir_state  0x20001d84        0x1 Obj/ir_receiver.o
+                0x20001d84                ir_state
+ .bss.ir_bits   0x20001d85        0x1 Obj/ir_receiver.o
+                0x20001d85                ir_bits
+ *fill*         0x20001d86        0x2 
+ .bss.ir_data   0x20001d88        0x4 Obj/ir_receiver.o
+                0x20001d88                ir_data
+ .bss.myPressStatus
+                0x20001d8c       0x10 Obj/ir_receiver.o
+                0x20001d8c                myPressStatus
+ .bss.blink     0x20001d9c        0xc Obj/dev_light.o
+ .bss.light_status
+                0x20001da8        0x4 Obj/dev_light.o
+                0x20001da8                light_status
+ .bss.light_avg_idx
+                0x20001dac        0x1 Obj/dev_ls.o
+ *fill*         0x20001dad        0x3 
+ .bss.light_avg_buf
+                0x20001db0       0x10 Obj/dev_ls.o
+ .bss.light_err_cnt
+                0x20001dc0        0x1 Obj/dev_ls.o
+ *fill*         0x20001dc1        0x3 
+ .bss.light_last_valid
+                0x20001dc4        0x4 Obj/dev_ls.o
+ .bss.current_status
+                0x20001dc8        0x4 Obj/dev_ls.o
+ .bss.adc_count
+                0x20001dcc        0x2 Obj/dev_radar.o
+                0x20001dcc                adc_count
+ *fill*         0x20001dce        0x2 
+ .bss.state090  0x20001dd0       0x30 Obj/dev_radar.o
+                0x20001dd0                state090
+ .bss.state050  0x20001e00       0x30 Obj/dev_radar.o
+                0x20001e00                state050
+ .bss.th_iir    0x20001e30        0x4 Obj/dev_radar.o
+                0x20001e30                th_iir
+ .bss.output    0x20001e34        0x4 Obj/dev_radar.o
+                0x20001e34                output
+ .bss.input     0x20001e38        0x4 Obj/dev_radar.o
+                0x20001e38                input
+ .bss.df1_inst050
+                0x20001e3c       0x10 Obj/dev_radar.o
+                0x20001e3c                df1_inst050
+ .bss.df1_inst090
+                0x20001e4c       0x10 Obj/dev_radar.o
+                0x20001e4c                df1_inst090
+ .bss.time      0x20001e5c        0x2 Obj/dev_radar.o
+                0x20001e5c                time
+ *fill*         0x20001e5e        0x2 
+ .bss.all_sum1  0x20001e60        0x4 Obj/dev_radar.o
+                0x20001e60                all_sum1
+ .bss.sum10     0x20001e64        0x4 Obj/dev_radar.o
+                0x20001e64                sum10
+ .bss.max_delta
+                0x20001e68        0x4 Obj/dev_radar.o
+                0x20001e68                max_delta
+ .bss.sum1_counter
+                0x20001e6c        0x4 Obj/dev_radar.o
+                0x20001e6c                sum1_counter
+ .bss.if_adc12b
+                0x20001e70        0x2 Obj/dev_radar.o
+                0x20001e70                if_adc12b
+ *fill*         0x20001e72        0x2 
+ .bss.radar_adc_out_sum1
+                0x20001e74        0x4 Obj/dev_radar.o
+                0x20001e74                radar_adc_out_sum1
+ .bss.radar_adc_out_sum0
+                0x20001e78        0x4 Obj/dev_radar.o
+                0x20001e78                radar_adc_out_sum0
+ .bss.radar_adc_out_sum
+                0x20001e7c        0x4 Obj/dev_radar.o
+                0x20001e7c                radar_adc_out_sum
+ .bss.radar_adc_average
+                0x20001e80        0x4 Obj/dev_radar.o
+                0x20001e80                radar_adc_average
+ .bss.radar_adc_out_sum22
+                0x20001e84        0x4 Obj/dev_radar.o
+                0x20001e84                radar_adc_out_sum22
+ .bss.radar_adc_out_sum21
+                0x20001e88        0x4 Obj/dev_radar.o
+                0x20001e88                radar_adc_out_sum21
+ .bss.radar_adc_out_sum20
+                0x20001e8c        0x4 Obj/dev_radar.o
+                0x20001e8c                radar_adc_out_sum20
+ .bss.radar_adc_out
+                0x20001e90        0x4 Obj/dev_radar.o
+                0x20001e90                radar_adc_out
+ .bss.radar_timer_stop_tick
+                0x20001e94        0x4 Obj/dev_radar.o
+ .bss.radar_timer_status
+                0x20001e98        0x1 Obj/dev_radar.o
+ .bss.radar_fifo_rd_idx
+                0x20001e99        0x1 Obj/dev_radar.o
+ .bss.radar_fifo_wr_idx
+                0x20001e9a        0x1 Obj/dev_radar.o
+ *fill*         0x20001e9b        0x1 
+ .bss.radar_adc_list
+                0x20001e9c       0x40 Obj/dev_radar.o
+                0x20001e9c                radar_adc_list
+ .bss.wdalignbuf
+                0x20001edc       0x20 Obj/driver_driver_flash.o
+                0x20001edc                wdalignbuf
+ .bss.g_gpadc_vbat
+                0x20001efc        0x2 Obj/driver_driver_gpadc.o
+                0x20001efc                g_gpadc_vbat
+ *fill*         0x20001efe        0x2 
+ .bss.g_gpadc_vbat_b
+                0x20001f00        0x4 Obj/driver_driver_gpadc.o
+                0x20001f00                g_gpadc_vbat_b
+ .bss.g_gpadc_vbat_a
+                0x20001f04        0x4 Obj/driver_driver_gpadc.o
+                0x20001f04                g_gpadc_vbat_a
+ .bss.g_gpadc_div4_b
+                0x20001f08        0x4 Obj/driver_driver_gpadc.o
+                0x20001f08                g_gpadc_div4_b
+ .bss.g_gpadc_div4_a
+                0x20001f0c        0x4 Obj/driver_driver_gpadc.o
+                0x20001f0c                g_gpadc_div4_a
+ .bss.g_gpadc_div3_b
+                0x20001f10        0x4 Obj/driver_driver_gpadc.o
+                0x20001f10                g_gpadc_div3_b
+ .bss.g_gpadc_div3_a
+                0x20001f14        0x4 Obj/driver_driver_gpadc.o
+                0x20001f14                g_gpadc_div3_a
+ .bss.g_gpadc_div2_b
+                0x20001f18        0x4 Obj/driver_driver_gpadc.o
+                0x20001f18                g_gpadc_div2_b
+ .bss.g_gpadc_div2_a
+                0x20001f1c        0x4 Obj/driver_driver_gpadc.o
+                0x20001f1c                g_gpadc_div2_a
+ .bss.g_gpadc_div1_b
+                0x20001f20        0x4 Obj/driver_driver_gpadc.o
+                0x20001f20                g_gpadc_div1_b
+ .bss.g_gpadc_div1_a
+                0x20001f24        0x4 Obj/driver_driver_gpadc.o
+                0x20001f24                g_gpadc_div1_a
+ .bss.g_gpadc_stat
+                0x20001f28        0x1 Obj/driver_driver_gpadc.o
+                0x20001f28                g_gpadc_stat
+ *fill*         0x20001f29        0x1 
+ .bss.wdt_period
+                0x20001f2a        0x2 Obj/driver_driver_wdt.o
+ .bss.pre_tick.0
+                0x20001f2c        0x4 Obj/hal_clock_hal_clock.o
+ .bss._u32_tick
+                0x20001f30        0x4 Obj/hal_clock_hal_clock.o
+                0x20001f30                _u32_tick
+ .bss.g_otp_cfg
+                0x20001f34       0x48 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+                0x20001f34                g_otp_cfg
+ .bss.autolen_pkt_desc_offset
+                0x20001f7c        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20001f7c                autolen_pkt_desc_offset
+ .bss.is_sync   0x20001f7d        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x20001f7e        0x2 
+ .bss.rf_2g4_fifo
+                0x20001f80        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20001f80                rf_2g4_fifo
+ .bss.rf_2g4_mgr
+                0x20001f84       0x3b ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20001f84                rf_2g4_mgr
+ *fill*         0x20001fbf        0x1 
+ .bss.rf_2g4_preamble
+                0x20001fc0       0x10 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .bss.rf_2g4_rx_pkt_desc
+                0x20001fd0       0x40 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20001fd0                rf_2g4_rx_pkt_desc
+ .bss.rf_2g4_thld
+                0x20002010        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20002010                rf_2g4_thld
+ .bss.rf_2g4_trans_len
+                0x20002014        0x2 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x20002016        0x2 
+ .bss.rf_2g4_tx_pkt_desc
+                0x20002018       0x40 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20002018                rf_2g4_tx_pkt_desc
+ .bss.rf_2g4_wait_ack
+                0x20002058        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x20002059        0x3 
+ .bss.rf_stop_desc
+                0x2000205c        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x2000205c                rf_stop_desc
+ .bss.rssi      0x20002060        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20002060                rssi
+ .bss.rx_gain   0x20002064        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20002064                rx_gain
+ .bss.rf_common_desc_modem_rx
+                0x20002068       0x18 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20002068                rf_common_desc_modem_rx
+ .bss.rf_common_desc_modem_tx
+                0x20002080       0x18 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20002080                rf_common_desc_modem_tx
+ .bss.rf_tx_carrier
+                0x20002098        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ *fill*         0x20002099        0x3 
+ .bss.aon_tick.0
+                0x2000209c        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .bss.bk_0x40080104
+                0x200020a0        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200020a0                bk_0x40080104
+ .bss.bk_0x42002004
+                0x200020a4        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200020a4                bk_0x42002004
+ .bss.bk_0x42002008
+                0x200020a8        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200020a8                bk_0x42002008
+ .bss.cur_bw    0x200020ac        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200020ac                cur_bw
+ *fill*         0x200020ad        0x3 
+ .bss.g_hp      0x200020b0        0x9 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200020b0                g_hp
+ *fill*         0x200020b9        0x3 
+ .bss.g_hp_offset
+                0x200020bc        0x4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200020bc                g_hp_offset
+ .bss.is_add_rf_aon_adda_vc
+                0x200020c0        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .bss.is_high_perf
+                0x200020c1        0x1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200020c1                is_high_perf
+ *fill*         0x200020c2        0x2 
+ .bss.g_rf_cfg  0x200020c4       0x20 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x200020c4                g_rf_cfg
+ .bss.current_2g_4chl
+                0x200020e4        0x1 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200020e4                current_2g_4chl
+ .bss.current_tx_rx_switch_flag
+                0x200020e5        0x1 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200020e5                current_tx_rx_switch_flag
+ *fill*         0x200020e6        0x2 
+ .bss.ptr_rx_data
+                0x200020e8        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200020e8                ptr_rx_data
+ .bss.rf_2g4_para
+                0x200020ec        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200020ec                rf_2g4_para
+ .bss.rf_2g4_rx_data_buf
+                0x200020f0       0x27 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200020f0                rf_2g4_rx_data_buf
+ *fill*         0x20002117        0x1 
+ .bss.rf_current_power
+                0x20002118        0x4 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x20002118                rf_current_power
+ .bss.rx_restart_flag
+                0x2000211c        0x1 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x2000211c                rx_restart_flag
+ .bss.tx_restart_flag
+                0x2000211d        0x1 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x2000211d                tx_restart_flag
+ .bss.tx_rx_cfg_mode
+                0x2000211e        0x1 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x2000211e                tx_rx_cfg_mode
+ *(COMMON)
+                0x20002120                        . = ALIGN (0x4)
+ *fill*         0x2000211f        0x1 
+                0x20002120                        __bss_end__ = .
+
+.heap           0x20002120        0x0
+                0x20002120                        . = ALIGN (0x8)
+ *fill*         0x20002120        0x0 
+                0x20002120                        __end__ = .
+                [!provide]                        PROVIDE (end = .)
+                0x20002120                        . = (. + __HEAP_SIZE)
+                0x20002120                        . = ALIGN (0x8)
+                0x20002120                        __HeapLimit = .
+
+.stack          0x20003d00      0x300
+                0x20003d00                        . = ALIGN (0x8)
+                0x20003d00                        __StackLimit = .
+                0x20004000                        . = (. + __STACK_SIZE)
+ *fill*         0x20003d00      0x300 
+                0x20004000                        . = ALIGN (0x8)
+                0x20004000                        __StackTop = .
+                [!provide]                        PROVIDE (__stack = __StackTop)
+                0x00000001                        ASSERT ((__StackLimit >= __HeapLimit), region RAM overflowed with stack)
+OUTPUT(Obj/RF_2G4_ADV_peripheral.elf elf32-littleriscv)
+
+.debug_info     0x00000000    0x24a21
+ .debug_info    0x00000000      0x306 Obj/10N20_radar_adc_printf_main.o
+ .debug_info    0x00000306      0x4e0 Obj/10N20_radar_adc_printf_app_isr.o
+ .debug_info    0x000007e6      0xcff Obj/10N20_radar_adc_printf_app_2g4.o
+ .debug_info    0x000014e5      0x376 Obj/10N20_radar_adc_printf_event.o
+ .debug_info    0x0000185b      0xbdb Obj/10N20_radar_adc_printf_logic.o
+ .debug_info    0x00002436      0x8b9 Obj/10N20_radar_adc_printf_param.o
+ .debug_info    0x00002cef      0x955 Obj/dev_iic.o
+ .debug_info    0x00003644      0xa81 Obj/ir_receiver.o
+ .debug_info    0x000040c5      0x818 Obj/dev_light.o
+ .debug_info    0x000048dd      0x5ea Obj/dev_ls.o
+ .debug_info    0x00004ec7     0x1367 Obj/dev_radar.o
+ .debug_info    0x0000622e      0x20d Obj/dev_wdt.o
+ .debug_info    0x0000643b     0x2428 Obj/driver_driver_clkcal.o
+ .debug_info    0x00008863     0x165f Obj/driver_driver_flash.o
+ .debug_info    0x00009ec2     0x19a6 Obj/driver_driver_gpadc.o
+ .debug_info    0x0000b868     0x1f04 Obj/driver_driver_gpio.o
+ .debug_info    0x0000d76c     0x2277 Obj/driver_driver_timer.o
+ .debug_info    0x0000f9e3     0x1ef8 Obj/driver_driver_uart.o
+ .debug_info    0x000118db     0x2418 Obj/driver_driver_wdt.o
+ .debug_info    0x00013cf3      0xef1 Obj/misc_log_dbg.o
+ .debug_info    0x00014be4      0x329 Obj/hal_clock_hal_clock.o
+ .debug_info    0x00014f0d       0x35 ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+ .debug_info    0x00014f42      0xd6d ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .debug_info    0x00015caf      0xa71 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_info    0x00016720     0x3483 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_info    0x00019ba3     0x32f2 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_info    0x0001ce95     0x565f ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_info    0x000224f4     0x1efe ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_info    0x000243f2      0x479 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .debug_info    0x0002486b      0x1b6 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.debug_abbrev   0x00000000     0x4fce
+ .debug_abbrev  0x00000000      0x10d Obj/10N20_radar_adc_printf_main.o
+ .debug_abbrev  0x0000010d      0x163 Obj/10N20_radar_adc_printf_app_isr.o
+ .debug_abbrev  0x00000270      0x3f8 Obj/10N20_radar_adc_printf_app_2g4.o
+ .debug_abbrev  0x00000668      0x17e Obj/10N20_radar_adc_printf_event.o
+ .debug_abbrev  0x000007e6      0x27a Obj/10N20_radar_adc_printf_logic.o
+ .debug_abbrev  0x00000a60      0x195 Obj/10N20_radar_adc_printf_param.o
+ .debug_abbrev  0x00000bf5      0x1f7 Obj/dev_iic.o
+ .debug_abbrev  0x00000dec      0x3d6 Obj/ir_receiver.o
+ .debug_abbrev  0x000011c2      0x20b Obj/dev_light.o
+ .debug_abbrev  0x000013cd      0x237 Obj/dev_ls.o
+ .debug_abbrev  0x00001604      0x421 Obj/dev_radar.o
+ .debug_abbrev  0x00001a25      0x114 Obj/dev_wdt.o
+ .debug_abbrev  0x00001b39      0x2d0 Obj/driver_driver_clkcal.o
+ .debug_abbrev  0x00001e09      0x3c4 Obj/driver_driver_flash.o
+ .debug_abbrev  0x000021cd      0x524 Obj/driver_driver_gpadc.o
+ .debug_abbrev  0x000026f1      0x35c Obj/driver_driver_gpio.o
+ .debug_abbrev  0x00002a4d      0x3de Obj/driver_driver_timer.o
+ .debug_abbrev  0x00002e2b      0x3be Obj/driver_driver_uart.o
+ .debug_abbrev  0x000031e9      0x30e Obj/driver_driver_wdt.o
+ .debug_abbrev  0x000034f7      0x232 Obj/misc_log_dbg.o
+ .debug_abbrev  0x00003729      0x11c Obj/hal_clock_hal_clock.o
+ .debug_abbrev  0x00003845       0x21 ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+ .debug_abbrev  0x00003866      0x363 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .debug_abbrev  0x00003bc9      0x15c ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_abbrev  0x00003d25      0x42b ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_abbrev  0x00004150      0x38e ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_abbrev  0x000044de      0x4cb ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_abbrev  0x000049a9      0x3dd ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_abbrev  0x00004d86      0x13c ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .debug_abbrev  0x00004ec2      0x10c D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.debug_aranges  0x00000000      0xf60
+ .debug_aranges
+                0x00000000       0x28 Obj/10N20_radar_adc_printf_main.o
+ .debug_aranges
+                0x00000028       0x80 Obj/10N20_radar_adc_printf_app_isr.o
+ .debug_aranges
+                0x000000a8       0x90 Obj/10N20_radar_adc_printf_app_2g4.o
+ .debug_aranges
+                0x00000138       0x38 Obj/10N20_radar_adc_printf_event.o
+ .debug_aranges
+                0x00000170       0x70 Obj/10N20_radar_adc_printf_logic.o
+ .debug_aranges
+                0x000001e0       0xe0 Obj/10N20_radar_adc_printf_param.o
+ .debug_aranges
+                0x000002c0       0x70 Obj/dev_iic.o
+ .debug_aranges
+                0x00000330       0x68 Obj/ir_receiver.o
+ .debug_aranges
+                0x00000398       0x58 Obj/dev_light.o
+ .debug_aranges
+                0x000003f0       0x40 Obj/dev_ls.o
+ .debug_aranges
+                0x00000430       0xa0 Obj/dev_radar.o
+ .debug_aranges
+                0x000004d0       0x28 Obj/dev_wdt.o
+ .debug_aranges
+                0x000004f8       0x68 Obj/driver_driver_clkcal.o
+ .debug_aranges
+                0x00000560       0xe0 Obj/driver_driver_flash.o
+ .debug_aranges
+                0x00000640       0xf8 Obj/driver_driver_gpadc.o
+ .debug_aranges
+                0x00000738       0x78 Obj/driver_driver_gpio.o
+ .debug_aranges
+                0x000007b0       0xb8 Obj/driver_driver_timer.o
+ .debug_aranges
+                0x00000868       0x78 Obj/driver_driver_uart.o
+ .debug_aranges
+                0x000008e0       0x60 Obj/driver_driver_wdt.o
+ .debug_aranges
+                0x00000940       0x48 Obj/misc_log_dbg.o
+ .debug_aranges
+                0x00000988       0x30 Obj/hal_clock_hal_clock.o
+ .debug_aranges
+                0x000009b8       0x20 ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+ .debug_aranges
+                0x000009d8       0x70 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .debug_aranges
+                0x00000a48       0x28 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_aranges
+                0x00000a70      0x1e0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_aranges
+                0x00000c50       0x68 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_aranges
+                0x00000cb8      0x108 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_aranges
+                0x00000dc0       0x50 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_aranges
+                0x00000e10      0x130 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .debug_aranges
+                0x00000f40       0x20 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.debug_rnglists
+                0x00000000      0xab9
+ .debug_rnglists
+                0x00000000       0x1a Obj/10N20_radar_adc_printf_main.o
+ .debug_rnglists
+                0x0000001a       0x5b Obj/10N20_radar_adc_printf_app_isr.o
+ .debug_rnglists
+                0x00000075       0xab Obj/10N20_radar_adc_printf_app_2g4.o
+ .debug_rnglists
+                0x00000120       0x25 Obj/10N20_radar_adc_printf_event.o
+ .debug_rnglists
+                0x00000145       0x53 Obj/10N20_radar_adc_printf_logic.o
+ .debug_rnglists
+                0x00000198       0xa4 Obj/10N20_radar_adc_printf_param.o
+ .debug_rnglists
+                0x0000023c       0x53 Obj/dev_iic.o
+ .debug_rnglists
+                0x0000028f       0x93 Obj/ir_receiver.o
+ .debug_rnglists
+                0x00000322       0x5c Obj/dev_light.o
+ .debug_rnglists
+                0x0000037e       0x48 Obj/dev_ls.o
+ .debug_rnglists
+                0x000003c6       0xaf Obj/dev_radar.o
+ .debug_rnglists
+                0x00000475       0x19 Obj/dev_wdt.o
+ .debug_rnglists
+                0x0000048e       0x4b Obj/driver_driver_clkcal.o
+ .debug_rnglists
+                0x000004d9      0x170 Obj/driver_driver_flash.o
+ .debug_rnglists
+                0x00000649      0x159 Obj/driver_driver_gpadc.o
+ .debug_rnglists
+                0x000007a2       0x7c Obj/driver_driver_gpio.o
+ .debug_rnglists
+                0x0000081e       0xc7 Obj/driver_driver_timer.o
+ .debug_rnglists
+                0x000008e5       0x80 Obj/driver_driver_uart.o
+ .debug_rnglists
+                0x00000965       0x4f Obj/driver_driver_wdt.o
+ .debug_rnglists
+                0x000009b4       0x3e Obj/misc_log_dbg.o
+ .debug_rnglists
+                0x000009f2       0x2b Obj/hal_clock_hal_clock.o
+ .debug_rnglists
+                0x00000a1d       0x81 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .debug_rnglists
+                0x00000a9e       0x1b ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+
+.debug_line     0x00000000    0x13020
+ .debug_line    0x00000000      0x1bf Obj/10N20_radar_adc_printf_main.o
+ .debug_line    0x000001bf      0x2a6 Obj/10N20_radar_adc_printf_app_isr.o
+ .debug_line    0x00000465      0xab1 Obj/10N20_radar_adc_printf_app_2g4.o
+ .debug_line    0x00000f16      0x1d8 Obj/10N20_radar_adc_printf_event.o
+ .debug_line    0x000010ee      0xe39 Obj/10N20_radar_adc_printf_logic.o
+ .debug_line    0x00001f27      0x75c Obj/10N20_radar_adc_printf_param.o
+ .debug_line    0x00002683      0x6f4 Obj/dev_iic.o
+ .debug_line    0x00002d77      0xb20 Obj/ir_receiver.o
+ .debug_line    0x00003897      0x579 Obj/dev_light.o
+ .debug_line    0x00003e10      0x431 Obj/dev_ls.o
+ .debug_line    0x00004241     0x1376 Obj/dev_radar.o
+ .debug_line    0x000055b7       0xe7 Obj/dev_wdt.o
+ .debug_line    0x0000569e      0x94c Obj/driver_driver_clkcal.o
+ .debug_line    0x00005fea     0x1956 Obj/driver_driver_flash.o
+ .debug_line    0x00007940     0x2423 Obj/driver_driver_gpadc.o
+ .debug_line    0x00009d63      0x7b5 Obj/driver_driver_gpio.o
+ .debug_line    0x0000a518      0xf75 Obj/driver_driver_timer.o
+ .debug_line    0x0000b48d      0x775 Obj/driver_driver_uart.o
+ .debug_line    0x0000bc02      0x30a Obj/driver_driver_wdt.o
+ .debug_line    0x0000bf0c      0x908 Obj/misc_log_dbg.o
+ .debug_line    0x0000c814      0x196 Obj/hal_clock_hal_clock.o
+ .debug_line    0x0000c9aa       0xf7 ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+ .debug_line    0x0000caa1      0x72d ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .debug_line    0x0000d1ce      0x5bb ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_line    0x0000d789     0x1fdd ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_line    0x0000f766      0x6b4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_line    0x0000fe1a     0x1bd1 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_line    0x000119eb      0x827 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_line    0x00012212      0xcfb ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .debug_line    0x00012f0d      0x113 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.debug_str      0x00000000     0xb791
+ .debug_str     0x00000000     0xb791 Obj/10N20_radar_adc_printf_main.o
+                                0x2cb (size before relaxing)
+ .debug_str     0x0000b791      0xc41 Obj/10N20_radar_adc_printf_app_isr.o
+ .debug_str     0x0000b791      0xf25 Obj/10N20_radar_adc_printf_app_2g4.o
+ .debug_str     0x0000b791      0xa07 Obj/10N20_radar_adc_printf_event.o
+ .debug_str     0x0000b791      0xfaa Obj/10N20_radar_adc_printf_logic.o
+ .debug_str     0x0000b791      0xc5c Obj/10N20_radar_adc_printf_param.o
+ .debug_str     0x0000b791      0xc82 Obj/dev_iic.o
+ .debug_str     0x0000b791      0xf12 Obj/ir_receiver.o
+ .debug_str     0x0000b791      0xee5 Obj/dev_light.o
+ .debug_str     0x0000b791      0xc7f Obj/dev_ls.o
+ .debug_str     0x0000b791     0x10f8 Obj/dev_radar.o
+ .debug_str     0x0000b791      0x22a Obj/dev_wdt.o
+ .debug_str     0x0000b791     0x1584 Obj/driver_driver_clkcal.o
+ .debug_str     0x0000b791      0xfab Obj/driver_driver_flash.o
+ .debug_str     0x0000b791     0x13b5 Obj/driver_driver_gpadc.o
+ .debug_str     0x0000b791     0x14ec Obj/driver_driver_gpio.o
+ .debug_str     0x0000b791     0x1be5 Obj/driver_driver_timer.o
+ .debug_str     0x0000b791     0x12c5 Obj/driver_driver_uart.o
+ .debug_str     0x0000b791     0x1de6 Obj/driver_driver_wdt.o
+ .debug_str     0x0000b791     0x1a4d Obj/misc_log_dbg.o
+ .debug_str     0x0000b791      0xa1c Obj/hal_clock_hal_clock.o
+ .debug_str     0x0000b791       0x93 ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+ .debug_str     0x0000b791      0xf21 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .debug_str     0x0000b791      0xb67 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_str     0x0000b791     0x199b ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_str     0x0000b791     0x1c43 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_str     0x0000b791     0x2e60 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_str     0x0000b791      0xf59 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_str     0x0000b791      0x4d5 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .debug_str     0x0000b791      0x21a D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.debug_line_str
+                0x00000000      0x89a
+ .debug_line_str
+                0x00000000      0x89a Obj/10N20_radar_adc_printf_main.o
+                                0x292 (size before relaxing)
+ .debug_line_str
+                0x0000089a      0x21a Obj/10N20_radar_adc_printf_app_isr.o
+ .debug_line_str
+                0x0000089a      0x2be Obj/10N20_radar_adc_printf_app_2g4.o
+ .debug_line_str
+                0x0000089a      0x1e1 Obj/10N20_radar_adc_printf_event.o
+ .debug_line_str
+                0x0000089a      0x25a Obj/10N20_radar_adc_printf_logic.o
+ .debug_line_str
+                0x0000089a      0x20e Obj/10N20_radar_adc_printf_param.o
+ .debug_line_str
+                0x0000089a      0x1ff Obj/dev_iic.o
+ .debug_line_str
+                0x0000089a      0x24e Obj/ir_receiver.o
+ .debug_line_str
+                0x0000089a      0x21d Obj/dev_light.o
+ .debug_line_str
+                0x0000089a      0x1f6 Obj/dev_ls.o
+ .debug_line_str
+                0x0000089a      0x2de Obj/dev_radar.o
+ .debug_line_str
+                0x0000089a      0x209 Obj/dev_wdt.o
+ .debug_line_str
+                0x0000089a      0x203 Obj/driver_driver_clkcal.o
+ .debug_line_str
+                0x0000089a      0x278 Obj/driver_driver_flash.o
+ .debug_line_str
+                0x0000089a      0x215 Obj/driver_driver_gpadc.o
+ .debug_line_str
+                0x0000089a      0x21d Obj/driver_driver_gpio.o
+ .debug_line_str
+                0x0000089a      0x22f Obj/driver_driver_timer.o
+ .debug_line_str
+                0x0000089a      0x22b Obj/driver_driver_uart.o
+ .debug_line_str
+                0x0000089a      0x20d Obj/driver_driver_wdt.o
+ .debug_line_str
+                0x0000089a      0x2c3 Obj/misc_log_dbg.o
+ .debug_line_str
+                0x0000089a      0x1ef Obj/hal_clock_hal_clock.o
+ .debug_line_str
+                0x0000089a      0x27b ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .debug_line_str
+                0x0000089a      0x201 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_line_str
+                0x0000089a      0x190 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.comment        0x00000000       0xd8
+ .comment       0x00000000       0xd8 Obj/10N20_radar_adc_printf_main.o
+                                 0x46 (size before relaxing)
+ .comment       0x000000d8       0x46 Obj/10N20_radar_adc_printf_app_isr.o
+ .comment       0x000000d8       0x46 Obj/10N20_radar_adc_printf_app_2g4.o
+ .comment       0x000000d8       0x46 Obj/10N20_radar_adc_printf_event.o
+ .comment       0x000000d8       0x46 Obj/10N20_radar_adc_printf_logic.o
+ .comment       0x000000d8       0x46 Obj/10N20_radar_adc_printf_param.o
+ .comment       0x000000d8       0x46 Obj/dev_iic.o
+ .comment       0x000000d8       0x46 Obj/ir_receiver.o
+ .comment       0x000000d8       0x46 Obj/dev_light.o
+ .comment       0x000000d8       0x46 Obj/dev_ls.o
+ .comment       0x000000d8       0x46 Obj/dev_radar.o
+ .comment       0x000000d8       0x46 Obj/dev_wdt.o
+ .comment       0x000000d8       0x46 Obj/driver_driver_clkcal.o
+ .comment       0x000000d8       0x46 Obj/driver_driver_flash.o
+ .comment       0x000000d8       0x46 Obj/driver_driver_gpadc.o
+ .comment       0x000000d8       0x46 Obj/driver_driver_gpio.o
+ .comment       0x000000d8       0x46 Obj/driver_driver_timer.o
+ .comment       0x000000d8       0x46 Obj/driver_driver_uart.o
+ .comment       0x000000d8       0x46 Obj/driver_driver_wdt.o
+ .comment       0x000000d8       0x46 Obj/misc_log_dbg.o
+ .comment       0x000000d8       0x46 Obj/hal_clock_hal_clock.o
+ .comment       0x000000d8       0x4f ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .comment       0x000000d8       0x4f ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .comment       0x000000d8       0x46 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .comment       0x000000d8       0x46 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .comment       0x000000d8       0x46 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .comment       0x000000d8       0x46 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .comment       0x000000d8       0x46 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .comment       0x000000d8       0x46 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 Obj/10N20_radar_adc_printf_main.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/10N20_radar_adc_printf_app_isr.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/10N20_radar_adc_printf_app_2g4.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/10N20_radar_adc_printf_event.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/10N20_radar_adc_printf_logic.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/10N20_radar_adc_printf_param.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/dev_iic.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/ir_receiver.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/dev_light.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/dev_ls.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/dev_radar.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/dev_wdt.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_clkcal.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_flash.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_gpadc.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_gpio.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_timer.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_uart.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/driver_driver_wdt.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/misc_log_dbg.o
+ .note.GNU-stack
+                0x00000000        0x0 Obj/hal_clock_hal_clock.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .note.GNU-stack
+                0x00000000        0x0 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .note.GNU-stack
+                0x00000000        0x0 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.riscv.attributes
+                0x00000000       0x68
+ .riscv.attributes
+                0x00000000       0x64 Obj/10N20_radar_adc_printf_main.o
+ .riscv.attributes
+                0x00000064       0x68 Obj/10N20_radar_adc_printf_app_isr.o
+ .riscv.attributes
+                0x000000cc       0x64 Obj/10N20_radar_adc_printf_app_2g4.o
+ .riscv.attributes
+                0x00000130       0x64 Obj/10N20_radar_adc_printf_event.o
+ .riscv.attributes
+                0x00000194       0x64 Obj/10N20_radar_adc_printf_logic.o
+ .riscv.attributes
+                0x000001f8       0x64 Obj/10N20_radar_adc_printf_param.o
+ .riscv.attributes
+                0x0000025c       0x64 Obj/dev_iic.o
+ .riscv.attributes
+                0x000002c0       0x64 Obj/ir_receiver.o
+ .riscv.attributes
+                0x00000324       0x64 Obj/dev_light.o
+ .riscv.attributes
+                0x00000388       0x64 Obj/dev_ls.o
+ .riscv.attributes
+                0x000003ec       0x64 Obj/dev_radar.o
+ .riscv.attributes
+                0x00000450       0x64 Obj/dev_wdt.o
+ .riscv.attributes
+                0x000004b4       0x64 Obj/driver_driver_clkcal.o
+ .riscv.attributes
+                0x00000518       0x68 Obj/driver_driver_flash.o
+ .riscv.attributes
+                0x00000580       0x64 Obj/driver_driver_gpadc.o
+ .riscv.attributes
+                0x000005e4       0x64 Obj/driver_driver_gpio.o
+ .riscv.attributes
+                0x00000648       0x64 Obj/driver_driver_timer.o
+ .riscv.attributes
+                0x000006ac       0x64 Obj/driver_driver_uart.o
+ .riscv.attributes
+                0x00000710       0x64 Obj/driver_driver_wdt.o
+ .riscv.attributes
+                0x00000774       0x64 Obj/misc_log_dbg.o
+ .riscv.attributes
+                0x000007d8       0x64 Obj/hal_clock_hal_clock.o
+ .riscv.attributes
+                0x0000083c       0x5f ../../../../components/libraries\libstartlib.a(E902_crt0.o)
+ .riscv.attributes
+                0x0000089b       0x61 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .riscv.attributes
+                0x000008fc       0x5d ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .riscv.attributes
+                0x00000959       0x36 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .riscv.attributes
+                0x0000098f       0x32 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .riscv.attributes
+                0x000009c1       0x32 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .riscv.attributes
+                0x000009f3       0x32 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .riscv.attributes
+                0x00000a25       0x36 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .riscv.attributes
+                0x00000a5b       0x36 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+ .riscv.attributes
+                0x00000a91       0x34 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+ .riscv.attributes
+                0x00000ac5       0x34 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+
+.debug_frame    0x00000000     0x2834
+ .debug_frame   0x00000000       0x44 Obj/10N20_radar_adc_printf_main.o
+ .debug_frame   0x00000044      0x1d4 Obj/10N20_radar_adc_printf_app_isr.o
+ .debug_frame   0x00000218      0x1a4 Obj/10N20_radar_adc_printf_app_2g4.o
+ .debug_frame   0x000003bc       0x60 Obj/10N20_radar_adc_printf_event.o
+ .debug_frame   0x0000041c      0x16c Obj/10N20_radar_adc_printf_logic.o
+ .debug_frame   0x00000588      0x1dc Obj/10N20_radar_adc_printf_param.o
+ .debug_frame   0x00000764      0x144 Obj/dev_iic.o
+ .debug_frame   0x000008a8      0x128 Obj/ir_receiver.o
+ .debug_frame   0x000009d0       0xf8 Obj/dev_light.o
+ .debug_frame   0x00000ac8       0x94 Obj/dev_ls.o
+ .debug_frame   0x00000b5c      0x1e0 Obj/dev_radar.o
+ .debug_frame   0x00000d3c       0x3c Obj/dev_wdt.o
+ .debug_frame   0x00000d78      0x108 Obj/driver_driver_clkcal.o
+ .debug_frame   0x00000e80      0x2f8 Obj/driver_driver_flash.o
+ .debug_frame   0x00001178      0x2b4 Obj/driver_driver_gpadc.o
+ .debug_frame   0x0000142c      0x12c Obj/driver_driver_gpio.o
+ .debug_frame   0x00001558      0x1a0 Obj/driver_driver_timer.o
+ .debug_frame   0x000016f8      0x114 Obj/driver_driver_uart.o
+ .debug_frame   0x0000180c       0xb0 Obj/driver_driver_wdt.o
+ .debug_frame   0x000018bc       0xac Obj/misc_log_dbg.o
+ .debug_frame   0x00001968       0x40 Obj/hal_clock_hal_clock.o
+ .debug_frame   0x000019a8      0x100 ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .debug_frame   0x00001aa8       0x30 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_frame   0x00001ad8      0x4e0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_frame   0x00001fb8       0xe0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_frame   0x00002098      0x2c4 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_frame   0x0000235c       0xc0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_frame   0x0000241c      0x3f8 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .debug_frame   0x00002814       0x20 D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.debug_loclists
+                0x00000000     0x3db3
+ .debug_loclists
+                0x00000000       0x15 Obj/10N20_radar_adc_printf_app_isr.o
+ .debug_loclists
+                0x00000015      0x350 Obj/10N20_radar_adc_printf_app_2g4.o
+ .debug_loclists
+                0x00000365       0x2a Obj/10N20_radar_adc_printf_event.o
+ .debug_loclists
+                0x0000038f      0x201 Obj/10N20_radar_adc_printf_logic.o
+ .debug_loclists
+                0x00000590      0x264 Obj/10N20_radar_adc_printf_param.o
+ .debug_loclists
+                0x000007f4      0x12a Obj/dev_iic.o
+ .debug_loclists
+                0x0000091e      0x1a5 Obj/ir_receiver.o
+ .debug_loclists
+                0x00000ac3       0x67 Obj/dev_light.o
+ .debug_loclists
+                0x00000b2a      0x11a Obj/dev_ls.o
+ .debug_loclists
+                0x00000c44      0x498 Obj/dev_radar.o
+ .debug_loclists
+                0x000010dc      0x472 Obj/driver_driver_clkcal.o
+ .debug_loclists
+                0x0000154e      0xad8 Obj/driver_driver_flash.o
+ .debug_loclists
+                0x00002026      0xb32 Obj/driver_driver_gpadc.o
+ .debug_loclists
+                0x00002b58      0x2c8 Obj/driver_driver_gpio.o
+ .debug_loclists
+                0x00002e20      0x5d3 Obj/driver_driver_timer.o
+ .debug_loclists
+                0x000033f3      0x38c Obj/driver_driver_uart.o
+ .debug_loclists
+                0x0000377f       0x4d Obj/driver_driver_wdt.o
+ .debug_loclists
+                0x000037cc      0x3ae Obj/misc_log_dbg.o
+ .debug_loclists
+                0x00003b7a       0x51 Obj/hal_clock_hal_clock.o
+ .debug_loclists
+                0x00003bcb       0xfc ../../../../components/libraries\libstartlib.a(E902_startup.o)
+ .debug_loclists
+                0x00003cc7       0x81 ../../../../components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_loclists
+                0x00003d48       0x6b D:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a(_ashrdi3.o)
+
+.debug_loc      0x00000000     0x22d8
+ .debug_loc     0x00000000      0xd46 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_loc     0x00000d46      0x1f7 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_loc     0x00000f3d     0x112e ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_loc     0x0000206b      0x26d ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+
+.debug_ranges   0x00000000      0x5e0
+ .debug_ranges  0x00000000      0x260 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_ranges  0x00000260       0x58 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_ranges  0x000002b8      0x1b0 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_ranges  0x00000468       0x58 ../../../../components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_ranges  0x000004c0      0x120 ../../../../components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)

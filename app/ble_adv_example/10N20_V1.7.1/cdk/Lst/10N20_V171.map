@@ -1,0 +1,1581 @@
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           RISC-V
+  Version:                           0x1
+  Entry point address:               0x10000000
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          455300 (bytes into file)
+  Flags:                             0x9, RVC, RVE, soft-float ABI
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         5
+  Size of section headers:           40 (bytes)
+  Number of section headers:         24
+  Section header string table index: 23
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] .text             PROGBITS        10000000 001000 0073ac 00  AX  0   0 64
+  [ 2] .copy.table       PROGBITS        100073ac 0083ac 00000c 00  WA  0   0  1
+  [ 3] .zero.table       PROGBITS        100073b8 0083b8 000008 00  WA  0   0  1
+  [ 4] .data             PROGBITS        20000000 009000 001cd4 00 WAX  0   0 64
+  [ 5] .bss              NOBITS          20001cd4 00acd4 0009ec 00  WA  0   0  4
+  [ 6] .heap             PROGBITS        200026c0 00acd4 000000 00   W  0   0  1
+  [ 7] .stack            PROGBITS        20003c00 00acd4 000400 00   W  0   0  1
+  [ 8] .debug_info       PROGBITS        00000000 00b0d4 02c3ed 00      0   0  1
+  [ 9] .debug_abbrev     PROGBITS        00000000 0374c1 004b30 00      0   0  1
+  [10] .debug_loclists   PROGBITS        00000000 03bff1 003f61 00      0   0  1
+  [11] .debug_aranges    PROGBITS        00000000 03ff58 000660 00      0   0  8
+  [12] .debug_rnglists   PROGBITS        00000000 0405b8 000d2f 00      0   0  1
+  [13] .debug_line       PROGBITS        00000000 0412e7 0153aa 00      0   0  1
+  [14] .debug_str        PROGBITS        00000000 056691 00bc10 01  MS  0   0  1
+  [15] .debug_line_str   PROGBITS        00000000 0622a1 000848 01  MS  0   0  1
+  [16] .comment          PROGBITS        00000000 062ae9 0000d8 01  MS  0   0  1
+  [17] .riscv.attributes RISCV_ATTRIBUTE 00000000 062bc1 000068 00      0   0  1
+  [18] .debug_frame      PROGBITS        00000000 062c2c 001c60 00      0   0  4
+  [19] .debug_loc        PROGBITS        00000000 06488c 0022d8 00      0   0  1
+  [20] .debug_ranges     PROGBITS        00000000 066b64 0005e0 00      0   0  1
+  [21] .symtab           SYMTAB          00000000 067144 006020 10     22 1316  4
+  [22] .strtab           STRTAB          00000000 06d164 00201c 00      0   0  1
+  [23] .shstrtab         STRTAB          00000000 06f180 000102 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), p (processor specific)
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  RISCV_ATTRIBUT 0x062bc1 0x00000000 0x00000000 0x00068 0x00000 R   0x1
+  LOAD           0x001000 0x10000000 0x10000000 0x073c0 0x073c0 RWE 0x1000
+  LOAD           0x009000 0x20000000 0x100073c0 0x01cd4 0x01cd4 RWE 0x1000
+  LOAD           0x000cd4 0x20001cd4 0x20001cd4 0x00000 0x009ec RW  0x1000
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .riscv.attributes 
+   01     .text .copy.table .zero.table 
+   02     .data 
+   03     .bss 
+   04     
+======================================================================
+Archive member included to satisfy reference by file (symbol)
+
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_context_switch.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                              (--whole-archive)
+D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+                              (--whole-archive)
+d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+                              D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o) (memcpy)
+d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+                              D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o) (memset)
+d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcmp.o)
+                              C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o (memcmp)
+
+Discarded input sections
+
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccfpxtFf.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccfpxtFf.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccUurXMo.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccUurXMo.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccRjUx3w.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccRjUx3w.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccY5AZCF.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccY5AZCF.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccNWMXMN.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccNWMXMN.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\cccU8JSU.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\cccU8JSU.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccJTDti2.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccJTDti2.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccqgskVd.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccqgskVd.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccXX9qFo.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccXX9qFo.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccibtrNz.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccibtrNz.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccXgZASJ.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccXgZASJ.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\cc2zJxfU.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\cc2zJxfU.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccRe5p63.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccRe5p63.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccEOOXRh.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccEOOXRh.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccPyviVv.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccPyviVv.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccsFqKPI.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccsFqKPI.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\cct0akfW.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\cct0akfW.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\cc2YqoB8.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\cc2YqoB8.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccFNiHvk.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccFNiHvk.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccy6xUHw.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccy6xUHw.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccdYEqBM.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccdYEqBM.debug.temp.o
+ .debug_info    0x00000000      0xf29 C:\Users\ntkim\AppData\Local\Temp\cccujWV2.debug.temp.o
+ .debug_abbrev  0x00000000      0x1cb C:\Users\ntkim\AppData\Local\Temp\cccujWV2.debug.temp.o
+ .debug_line    0x00000000       0x5f C:\Users\ntkim\AppData\Local\Temp\cccujWV2.debug.temp.o
+ .debug_str     0x00000000      0xb74 C:\Users\ntkim\AppData\Local\Temp\cccujWV2.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1ab C:\Users\ntkim\AppData\Local\Temp\cccujWV2.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\cccujWV2.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\cccujWV2.debug.temp.o
+ .debug_info    0x00000000     0x2117 C:\Users\ntkim\AppData\Local\Temp\ccb0Xrgj.debug.temp.o
+ .debug_abbrev  0x00000000      0x30a C:\Users\ntkim\AppData\Local\Temp\ccb0Xrgj.debug.temp.o
+ .debug_line    0x00000000       0x69 C:\Users\ntkim\AppData\Local\Temp\ccb0Xrgj.debug.temp.o
+ .debug_str     0x00000000     0x1cdf C:\Users\ntkim\AppData\Local\Temp\ccb0Xrgj.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1c0 C:\Users\ntkim\AppData\Local\Temp\ccb0Xrgj.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccb0Xrgj.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccb0Xrgj.debug.temp.o
+ .debug_info    0x00000000     0x1834 C:\Users\ntkim\AppData\Local\Temp\ccAx6x8x.debug.temp.o
+ .debug_abbrev  0x00000000      0x1e7 C:\Users\ntkim\AppData\Local\Temp\ccAx6x8x.debug.temp.o
+ .debug_line    0x00000000       0x5a C:\Users\ntkim\AppData\Local\Temp\ccAx6x8x.debug.temp.o
+ .debug_str     0x00000000      0xf89 C:\Users\ntkim\AppData\Local\Temp\ccAx6x8x.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1a0 C:\Users\ntkim\AppData\Local\Temp\ccAx6x8x.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccAx6x8x.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccAx6x8x.debug.temp.o
+ .debug_info    0x00000000     0x1744 C:\Users\ntkim\AppData\Local\Temp\ccTNvQkN.debug.temp.o
+ .debug_abbrev  0x00000000      0x1e7 C:\Users\ntkim\AppData\Local\Temp\ccTNvQkN.debug.temp.o
+ .debug_line    0x00000000       0x5a C:\Users\ntkim\AppData\Local\Temp\ccTNvQkN.debug.temp.o
+ .debug_str     0x00000000      0xf39 C:\Users\ntkim\AppData\Local\Temp\ccTNvQkN.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1a0 C:\Users\ntkim\AppData\Local\Temp\ccTNvQkN.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccTNvQkN.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccTNvQkN.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccwq9IT1.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccwq9IT1.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccry256j.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccry256j.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccolUtCC.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccolUtCC.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccZa15eU.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccZa15eU.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccCZkd8b.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccCZkd8b.debug.temp.o
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccpPo7Dt.debug.temp.o
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccpPo7Dt.debug.temp.o
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_context_switch.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_context_switch.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_context_switch.o)
+ .context_switch
+                0x00000000       0x82 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_context_switch.o)
+ .riscv.attributes
+                0x00000000       0x5f D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_context_switch.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .text.PMU_OnChip_Init
+                0x00000000        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .text.rand     0x00000000       0x26 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .text.srand    0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .data.next     0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_delayus
+                0x00000000       0x2a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_delayms
+                0x00000000       0x22 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_reset
+                0x00000000       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_init
+                0x00000000       0x4e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_deinit
+                0x00000000       0x1e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_enable
+                0x00000000       0x24 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_calpol
+                0x00000000       0x38 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_calint
+                0x00000000       0x26 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_rc24m_calibration
+                0x00000000      0x136 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text.omw_clkcal_rc32k_calibration
+                0x00000000       0xf8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_info    0x00000000     0x1f84 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_abbrev  0x00000000      0x25e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_loc     0x00000000      0x74d D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_aranges
+                0x00000000       0x68 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_ranges  0x00000000       0x58 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_line    0x00000000      0xa07 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_str     0x00000000     0x105a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .comment       0x00000000       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .debug_frame   0x00000000      0x110 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .riscv.attributes
+                0x00000000       0x32 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(drv_omw_clkcal.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_Init_Desc
+                0x00000000       0x56 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_set_msb_first
+                0x00000000       0x1e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_get_whitening_buff
+                0x00000000       0x6e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_UpdateDesc_RxCommon
+                0x00000000       0x20 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetPreambleLen
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAccessCode
+                0x00000000       0x5c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAccessCodeLen
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetWhiteEn
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetWhiteInit
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetCrcEn
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetCrcEn
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetCrcLen
+                0x00000000       0x1a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetCrcInit
+                0x00000000       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetCrcPoly
+                0x00000000       0x1a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAutoLenSize
+                0x00000000       0x1a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAutoMaxAllowRxBits
+                0x00000000       0x14 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetChannel
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetRxTimeout
+                0x00000000       0x14 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetPhyMode
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetAutoHeaderSign
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetAutoHeaderSign
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetTxData
+                0x00000000       0x36 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_get_fifo
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetFifoLength
+                0x00000000       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetFifoLength
+                0x00000000       0x14 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetFifoOffset
+                0x00000000       0x16 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_SetFifoOffset
+                0x00000000       0x14 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_get_param
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_send
+                0x00000000       0x52 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_receive
+                0x00000000       0x4c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_PrintInfo
+                0x00000000        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_svc_2g4_wait_idle
+                0x00000000       0x32 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.RF_2G4_GetVPOAK
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_rf_get_sync_ok
+                0x00000000        0xc D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text.omw_rf_get_crc_error
+                0x00000000        0xc D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_GIO_Control
+                0x00000000       0x28 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_GIO_Control_Desc
+                0x00000000       0x4a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_GIO_Init_Desc
+                0x00000000       0x58 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_GIO_Init
+                0x00000000       0x34 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_DescInit_CodedRecal
+                0x00000000       0x2c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_StartDma
+                0x00000000        0xc D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.RADIO_StopDma
+                0x00000000       0x1a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text.omw_rf_get_rssi
+                0x00000000       0x36 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss.rf_common_desc_rxon
+                0x00000000       0x30 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss.rf_common_desc_txon
+                0x00000000       0x30 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss.rf_common_desc_white_crc_rx
+                0x00000000       0x30 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .bss.rf_common_desc_white_crc_tx
+                0x00000000       0x30 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data.rf_common_desc_empty
+                0x00000000        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data.rf_common_desc_err_timestamp
+                0x00000000       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data.rf_common_desc_mdm_txon
+                0x00000000        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .data.rf_common_desc_pll_delay
+                0x00000000        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_set_tx_pwr_lvl_cgm
+                0x00000000       0x22 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_set_high_perf
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_wb_sat_th
+                0x00000000        0xa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_start_carrier_mode_with_bandwidth
+                0x00000000       0x86 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_start_carrier_mode
+                0x00000000       0x2e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_xtal_stup_tm
+                0x00000000       0x1a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_rf_stop_carrier_mode
+                0x00000000       0x1a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_xtal_ctune
+                0x00000000       0x42 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_xtal_ctune_fine
+                0x00000000       0x30 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_xtal_gm
+                0x00000000       0x2c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_dynamic_agc_mode
+                0x00000000        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .data.rf_desc_carrier_tx_off
+                0x00000000       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .data.rf_desc_carrier_tx_on
+                0x00000000       0x20 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .rodata.RF_PWR_LVL_MAP_1_OFSET
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .text.omw_clkcal_poll_corner
+                0x00000000       0x9c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .text.get_corner_offset
+                0x00000000       0x78 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .text.omw_rf_cal_apply_all
+                0x00000000        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text.start_adc_cap
+                0x00000000       0x7a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text.get_dc_info_iq
+                0x00000000      0x100 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text.rf_dcoc_calib_iq_bq
+                0x00000000      0x118 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text.omw_rf_dcoc_cal
+                0x00000000       0xdc D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .data.rf_desc_dcoc_calib_rx_off
+                0x00000000       0x18 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .data.rf_desc_dcoc_calib_rx_on
+                0x00000000       0x38 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_info    0x00000000      0x877 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_abbrev  0x00000000      0x35c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_loc     0x00000000      0x624 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_aranges
+                0x00000000       0x38 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_ranges  0x00000000       0x88 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_line    0x00000000      0x936 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_str     0x00000000      0x58b D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .comment       0x00000000       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .debug_frame   0x00000000       0x98 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .riscv.attributes
+                0x00000000       0x32 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_dcoc_calib.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .ram_code_section
+                0x00000000      0x2c6 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss.g_save_buf
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss.has_flash
+                0x00000000        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss.has_otp   0x00000000        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .bss.slp_tm_rtc_cyls
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .data.cr_regs_addr_list
+                0x00000000       0x58 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .data.gpio_vdd_pin1
+                0x00000000        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .data.gpio_vdd_pin2
+                0x00000000        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_info    0x00000000     0x289e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_abbrev  0x00000000      0x344 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_loc     0x00000000       0xd8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_aranges
+                0x00000000       0x40 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_ranges  0x00000000       0x30 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_line    0x00000000      0x678 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_str     0x00000000     0x177c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .comment       0x00000000       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .debug_frame   0x00000000       0x78 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .riscv.attributes
+                0x00000000       0x32 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_sleep_cr_2g4.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_private_2g4_tx_data_prim
+                0x00000000       0xaa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.adv_idx_trans_phy_idx
+                0x00000000        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.adv_channel_idx_to_channel_num
+                0x00000000       0x4a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_private_2g4_rx_data_prim
+                0x00000000       0xb6 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_tx_data
+                0x00000000       0xb8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_tx_data_switch_chl
+                0x00000000       0x82 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_rx_data
+                0x00000000       0xf2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_rx_start
+                0x00000000       0x34 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_rx_handler
+                0x00000000        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_sync_ok
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_crc_error
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_set_dynamic_agc_mode
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_rssi
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_2g4_fifo
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_get_2g4_param
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_set_rx_timeout_val
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_2g4_init
+                0x00000000      0x132 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_start_carrier_mode
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_start_carrier_mode_with_bandwidth
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text.rf_stop_carrier_mode
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .bss.rf_last_power
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .data.adv_channel_idx
+                0x00000000        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .data.rx_data_ptr
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .data.whiten_chl
+                0x00000000        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .text          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .data          0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss           0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.t1001_sleep_restore_uart_reg_info
+                0x00000000       0x70 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .ram_code_section
+                0x00000000      0x12e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.tmp_gpio_set_func
+                0x00000000       0x2e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.t1001_cfg_wakeup_gpio
+                0x00000000       0x58 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.T1001_InternalSleep
+                0x00000000      0x132 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.force_sleep_wakeup_check
+                0x00000000        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.omw_sleep_clr_wkup_rec
+                0x00000000       0x36 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.enter_sleep_mode
+                0x00000000       0xe2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.config_sleep_duation
+                0x00000000       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.sleep_wakeup_handler
+                0x00000000        0x6 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .text.enter_sleep_mode_with_wakeup_callback
+                0x00000000      0x122 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.g_save_buf
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.sleep_wakeup_callback
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.sleep_wakeup_reason
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.uart0_save_buf
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .bss.unused_gpio_mask_when_sleep
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .data.otp_init
+                0x00000000        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .data.uart_addr_idx_list
+                0x00000000        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .rodata.addr_list
+                0x00000000       0x40 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_info    0x00000000      0x2c2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_abbrev  0x00000000      0x147 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_aranges
+                0x00000000       0x90 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_ranges  0x00000000       0xc8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_line    0x00000000      0x926 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_str     0x00000000      0x377 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .comment       0x00000000       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .debug_frame   0x00000000      0x184 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .riscv.attributes
+                0x00000000       0x36 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_sleep_wakeup.o)
+ .data          0x00000000        0x0 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+ .bss           0x00000000        0x0 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+ .data          0x00000000        0x0 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+ .bss           0x00000000        0x0 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+ .text          0x00000000        0x0 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcmp.o)
+ .data          0x00000000        0x0 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcmp.o)
+ .bss           0x00000000        0x0 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcmp.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x10000000         0x00040000         xr
+RAM              0x20000000         0x00004000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD Obj/10N20_V1.7.1_main.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccfpxtFf.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccUurXMo.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccRjUx3w.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccY5AZCF.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccNWMXMN.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\cccU8JSU.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccJTDti2.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccqgskVd.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccXX9qFo.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccibtrNz.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccXgZASJ.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\cc2zJxfU.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccRe5p63.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccEOOXRh.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccPyviVv.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccsFqKPI.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\cct0akfW.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\cc2YqoB8.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccFNiHvk.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccy6xUHw.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccdYEqBM.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\cccujWV2.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccb0Xrgj.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccAx6x8x.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccTNvQkN.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccwq9IT1.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccry256j.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccolUtCC.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccZa15eU.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccCZkd8b.debug.temp.o
+LOAD C:\Users\ntkim\AppData\Local\Temp\ccpPo7Dt.debug.temp.o
+LOAD Obj/10N20_V1.7.1_app_isr.o
+LOAD Obj/10N20_V1.7.1_settings.o
+LOAD Obj/10N20_V1.7.1_lamp.o
+LOAD Obj/10N20_V1.7.1_remote.o
+LOAD Obj/10N20_V1.7.1_group.o
+LOAD Obj/10N20_V1.7.1_chase.o
+LOAD Obj/10N20_V1.7.1_detect.o
+LOAD Obj/10N20_V1.7.1_ble_auth.o
+LOAD Obj/10N20_V1.7.1_ble_app.o
+LOAD Obj/dev_radar.o
+LOAD Obj/dev_at10.o
+LOAD Obj/dev_iic.o
+LOAD Obj/dev_light.o
+LOAD Obj/dev_ls.o
+LOAD Obj/dev_wdt.o
+LOAD Obj/ir_receiver.o
+LOAD Obj/driver_driver_clkcal.o
+LOAD Obj/driver_driver_flash.o
+LOAD Obj/driver_driver_gpadc.o
+LOAD Obj/driver_driver_gpio.o
+LOAD Obj/driver_driver_iic.o
+LOAD Obj/driver_driver_ledc.o
+LOAD Obj/driver_driver_spim.o
+LOAD Obj/driver_driver_spis.o
+LOAD Obj/driver_driver_sys.o
+LOAD Obj/driver_driver_timer.o
+LOAD Obj/driver_driver_uart.o
+LOAD Obj/driver_driver_wdt.o
+LOAD Obj/misc_log_dbg.o
+LOAD Obj/hal_clock_hal_clock.o
+LOAD D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a
+LOAD D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a
+LOAD D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a
+LOAD d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a
+LOAD d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a
+LOAD d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a
+START GROUP
+LOAD d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/rv32emc/ilp32e\libgcc.a
+LOAD d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a
+LOAD d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libgloss_nano.a
+END GROUP
+                0x10000000                        __ROM_BASE = 0x10000000
+                0x00040000                        __ROM_SIZE = 0x40000
+                0x20000000                        __RAM_BASE = 0x20000000
+                0x00004000                        __RAM_SIZE = 0x4000
+                0x00000400                        __STACK_SIZE = 0x400
+                0x00000000                        __HEAP_SIZE = 0x0
+
+.text           0x10000000     0x73ac
+ *crt0*.o(.text .text.*)
+ .text.init     0x10000000       0xb4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+                0x10000000                reset_handler
+                0x10000080                trap_handler
+ *(EXCLUDE_FILE(*t1001_flash.o) .text*)
+ .text          0x100000b4     0x2cfa C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+                0x10002b56                TIMER1_Handler
+                0x10002cfe                TIMER0_Handler
+                0x10002d12                TIMER2_Handler
+                0x10002d54                UART1_Handler
+                0x10002d58                WDT_Handler
+                0x10002d5c                TIMER3_Handler
+                0x10002d60                TIMER4_Handler
+                0x10002d64                TIMER5_Handler
+                0x10002d68                TIMER6_Handler
+                0x10002d6c                TIMER7_Handler
+                0x10002d70                strlen
+                0x10002d84                puts
+ .text.startup  0x10002dae     0x20c0 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+                0x10002dae                main
+ .text.Default_Handler
+                0x10004e6e        0xe D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                0x10004e6e                SPIM1_Handler
+                0x10004e6e                CLKCAL_Handler
+                0x10004e6e                I2C0_Handler
+                0x10004e6e                SysTick_Handler
+                0x10004e6e                QDEC_Handler
+                0x10004e6e                RTC_Handler
+                0x10004e6e                SPIM0_Handler
+                0x10004e6e                LEDC_Handler
+                0x10004e6e                SPIS0_Handler
+                0x10004e6e                CAPTURE_Handler
+                0x10004e6e                USB_Handler
+                0x10004e6e                Interrupt4_Handler
+                0x10004e6e                Default_Handler
+                0x10004e6e                Interrupt23_Handler
+                0x10004e6e                GPADC_Handler
+                0x10004e6e                ExtIrq_Handler
+                0x10004e6e                KEYSCAN_Handler
+                0x10004e6e                SDMA_Handler
+                0x10004e6e                SoftIrq_Handler
+                0x10004e6e                Interrupt13_Handler
+                0x10004e6e                UART0_Handler
+                0x10004e6e                Interrupt1_Handler
+                0x10004e6e                RADIO_TICK_Handler
+                0x10004e6e                AES_Handler
+ .text.clic_init
+                0x10004e7c       0x38 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                0x10004e7c                clic_init
+ .text.t1100_rom_init
+                0x10004eb4        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                0x10004eb4                t1100_rom_init
+ .text.ram_init
+                0x10004eb6       0x94 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                0x10004eb6                ram_init
+ .text.sys_entry
+                0x10004f4a       0xba D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                0x10004f4a                sys_entry
+ .text.otp_load_cfg
+                0x10005004      0x3e0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+                0x10005004                otp_load_cfg
+ .text.otp_apply_cfg
+                0x100053e4       0x86 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+                0x100053e4                otp_apply_cfg
+ .text.cal_autolen_pkt_desc_offset
+                0x1000546a       0x50 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x1000546a                cal_autolen_pkt_desc_offset
+ .text.RF_2G4_DescInit_Mode
+                0x100054ba       0xc8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x100054ba                RF_2G4_DescInit_Mode
+ .text.RF_2G4_UpdateDesc_TxCommon
+                0x10005582       0x42 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x10005582                RF_2G4_UpdateDesc_TxCommon
+ .text.RF_2G4_UpdateDesc_TxPkt
+                0x100055c4      0x13c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x100055c4                RF_2G4_UpdateDesc_TxPkt
+ .text.reverse8
+                0x10005700       0x2e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x10005700                reverse8
+ .text.omw_svc_2g4_set_phy_divisor
+                0x1000572e       0x78 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x1000572e                omw_svc_2g4_set_phy_divisor
+ .text.RF_2G4_PrepareStart
+                0x100057a6      0x114 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x100057a6                RF_2G4_PrepareStart
+ .text.RF_2G4_UpdateDesc_RxPkt
+                0x100058ba      0x146 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x100058ba                RF_2G4_UpdateDesc_RxPkt
+ .text.omw_svc_2g4_init
+                0x10005a00       0x38 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x10005a00                omw_svc_2g4_init
+ .text.omw_rf_init
+                0x10005a38       0x92 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x10005a38                omw_rf_init
+ .text.rf_get_ad_pll_counter
+                0x10005aca       0x44 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .text.omw_set_gpadc_busy
+                0x10005b0e       0xaa D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10005b0e                omw_set_gpadc_busy
+ .text.omw_rf_set_tx_pwr_lvl
+                0x10005bb8       0xf6 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10005bb8                omw_rf_set_tx_pwr_lvl
+ .text.PMU_OnChip_Init
+                0x10005cae       0x4e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10005cae                PMU_OnChip_Init
+ .text.Radio_OnChip_Set_Freq_Sw
+                0x10005cfc       0x30 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10005cfc                Radio_OnChip_Set_Freq_Sw
+ .text.RF_OnChip_Init
+                0x10005d2c      0x3a6 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x10005d2c                RF_OnChip_Init
+ .text.disable_gpadc
+                0x100060d2       0x1e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x100060d2                disable_gpadc
+ .text.get_vtrim
+                0x100060f0       0x2a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x100060f0                get_vtrim
+ .text.omw_rf_cal
+                0x1000611a      0x166 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x1000611a                omw_rf_cal
+ .text.rf_private_2g4_channel_width
+                0x10006280       0x22 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10006280                rf_private_2g4_channel_width
+ .text.rf_private_2g4_white_init
+                0x100062a2       0xb4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100062a2                rf_private_2g4_white_init
+ .text.rf_private_2g4_tx_data
+                0x10006356       0xcc D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10006356                rf_private_2g4_tx_data
+ .text.rf_2g4_set_idle
+                0x10006422       0x1a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10006422                rf_2g4_set_idle
+ .text.rf_private_2g4_rx_data
+                0x1000643c       0xf6 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x1000643c                rf_private_2g4_rx_data
+ .text.rf_private2g4_rx_start
+                0x10006532       0x2e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10006532                rf_private2g4_rx_start
+ .text.rf_2g4_txrx_is_idle
+                0x10006560       0x12 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10006560                rf_2g4_txrx_is_idle
+ .text.rf_2g4_set_tx_power
+                0x10006572       0x2a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x10006572                rf_2g4_set_tx_power
+ .text.is_gpadc_ilde
+                0x1000659c       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x1000659c                is_gpadc_ilde
+ .text.set_gpadc_idle
+                0x100065ac       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100065ac                set_gpadc_idle
+ .text.omw_svc_2g4_en_whiten_tx
+                0x100065bc        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100065bc                omw_svc_2g4_en_whiten_tx
+ .text.omw_svc_2g4_en_whiten_rx
+                0x100065be        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100065be                omw_svc_2g4_en_whiten_rx
+ .text.rf_private_2g4_init
+                0x100065c0       0xa8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x100065c0                rf_private_2g4_init
+ .text          0x10006668       0x16 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+                0x10006668                memcpy
+ *fill*         0x1000667e        0x2 
+ .text          0x10006680       0x12 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+                0x10006680                memset
+ .text.memcmp   0x10006692       0x26 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcmp.o)
+                0x10006692                memcmp
+ *(.init)
+ *(.fini)
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+ *(.rodata*)
+ *fill*         0x100066b8        0x0 
+ .rodata        0x100066b8      0x580 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .rodata.str1.4
+                0x10006c38      0x75a C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+                                0x762 (size before relaxing)
+ *fill*         0x10007392        0x2 
+ .rodata.freq_ratios
+                0x10007394        0xb D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x1000739f        0x1 
+ .rodata.rssi_thresholds
+                0x100073a0        0xc D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x100073a0                rssi_thresholds
+ *(.eh_frame*)
+                0x100073ac                        __exidx_end = .
+
+.rela.dyn       0x100073ac        0x0
+ .rela.text.init
+                0x100073ac        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .rela.text.ram_init
+                0x100073ac        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .rela.data.__VECTOR_TABLE
+                0x100073ac        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .rela.text.startup
+                0x100073ac        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+
+.copy.table     0x100073ac        0xc
+                0x100073ac                        . = ALIGN (0x4)
+                0x100073ac                        __copy_table_start__ = .
+                0x100073ac        0x4 LONG 0x100073c0 __etext
+                0x100073b0        0x4 LONG 0x20000000 __data_start__
+                0x100073b4        0x4 LONG 0x735 ((__data_end__ - __data_start__) / 0x4)
+                0x100073b8                        __copy_table_end__ = .
+
+.zero.table     0x100073b8        0x8
+                0x100073b8                        . = ALIGN (0x4)
+                0x100073b8                        __zero_table_start__ = .
+                0x100073b8        0x4 LONG 0x20001cd4 __bss_start__
+                0x100073bc        0x4 LONG 0x27b ((__bss_end__ - __bss_start__) / 0x4)
+                0x100073c0                        __zero_table_end__ = .
+                0x100073c0                        __etext = ALIGN (0x4)
+
+.data           0x20000000     0x1cd4 load address 0x100073c0
+                0x20000000                        __data_start__ = .
+ *(.data.__VECTOR_TABLE)
+ .data.__VECTOR_TABLE
+                0x20000000       0xc0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                0x20000000                __VECTOR_TABLE
+ *(vtable)
+ *(.data)
+ .data          0x200000c0       0x68 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ *(.data.*)
+ .data.sha_k    0x20000128      0x100 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .data.is_rx    0x20000228        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x20000229        0x3 
+ .data.reversed_access
+                0x2000022c        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x2000022c                reversed_access
+ .data.rf_2g4_call_desc_list_rx
+                0x20000230       0x18 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20000230                rf_2g4_call_desc_list_rx
+ .data.rf_2g4_call_desc_list_tx
+                0x20000248       0x18 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20000248                rf_2g4_call_desc_list_tx
+ .data.rf_2g4_common_desc_pll_delay
+                0x20000260        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .data.rf_call_desc_list_rx_process
+                0x20000268       0x50 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000268                rf_call_desc_list_rx_process
+ .data.rf_call_desc_list_tx_process
+                0x200002b8       0x70 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x200002b8                rf_call_desc_list_tx_process
+ .data.rf_common_desc_coded_recal
+                0x20000328       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000328                rf_common_desc_coded_recal
+ .data.rf_common_desc_mdm_off
+                0x20000338        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000338                rf_common_desc_mdm_off
+ .data.rf_common_desc_mdm_rxon
+                0x20000340        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000340                rf_common_desc_mdm_rxon
+ .data.rf_common_desc_mdm_txoff
+                0x20000348        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000348                rf_common_desc_mdm_txoff
+ .data.rf_common_desc_resetmdm
+                0x20000350        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000350                rf_common_desc_resetmdm
+ .data.rf_common_desc_rf_off
+                0x20000358        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000358                rf_common_desc_rf_off
+ .data.rf_common_desc_rf_rxon
+                0x20000360        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000360                rf_common_desc_rf_rxon
+ .data.rf_common_desc_rf_tx_dac_off
+                0x20000368       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000368                rf_common_desc_rf_tx_dac_off
+ .data.rf_common_desc_rf_tx_dac_on
+                0x20000378        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000378                rf_common_desc_rf_tx_dac_on
+ .data.rf_common_desc_rf_tx_pa_off
+                0x20000380        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000380                rf_common_desc_rf_tx_pa_off
+ .data.rf_common_desc_rf_tx_pa_on
+                0x20000388        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000388                rf_common_desc_rf_tx_pa_on
+ .data.rf_common_desc_setfreq
+                0x20000390       0x18 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20000390                rf_common_desc_setfreq
+ .data.rf_common_desc_tx_carrier
+                0x200003a8        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x200003a8                rf_common_desc_tx_carrier
+ .data.rf_common_desc_tx_end_delay
+                0x200003b0        0x8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x200003b0                rf_common_desc_tx_end_delay
+ .data.g_lp     0x200003b8        0x3 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200003b8                g_lp
+ *fill*         0x200003bb        0x1 
+ .data.rf_common_desc_mdm_txon_ext
+                0x200003bc       0x18 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200003bc                rf_common_desc_mdm_txon_ext
+ .data.rf_common_desc_pll_on_3
+                0x200003d4       0x50 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200003d4                rf_common_desc_pll_on_3
+ .data.rf_common_desc_rfpll_off
+                0x20000424       0x38 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000424                rf_common_desc_rfpll_off
+ .data.rf_common_desc_rfrx_off
+                0x2000045c       0x20 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x2000045c                rf_common_desc_rfrx_off
+ .data.rf_common_desc_rfrx_on
+                0x2000047c       0x20 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x2000047c                rf_common_desc_rfrx_on
+ .data.rf_common_desc_rftx_off
+                0x2000049c       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x2000049c                rf_common_desc_rftx_off
+ .data.rf_common_desc_rftx_on
+                0x200004ac       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200004ac                rf_common_desc_rftx_on
+ .data.rf_common_desc_rx_setfreq
+                0x200004bc       0x90 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200004bc                rf_common_desc_rx_setfreq
+ .data.rf_common_desc_tx_setfreq
+                0x2000054c       0x98 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x2000054c                rf_common_desc_tx_setfreq
+ .data.rf_pwr_lvl_map_0
+                0x200005e4       0x4a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x200005e4                rf_pwr_lvl_map_0
+ *fill*         0x2000062e        0x2 
+ .data.rf_pwr_lvl_map_1
+                0x20000630        0x6 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20000630                rf_pwr_lvl_map_1
+ .data.rf_wb_sat_th
+                0x20000636        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ *fill*         0x20000637        0x1 
+ .data.rf_2g4_rx_data_length
+                0x20000638        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x20000638                rf_2g4_rx_data_length
+                0x2000063c                        . = ALIGN (0x4)
+ *fill*         0x2000063a        0x2 
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+                0x2000063c                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+                [!provide]                        PROVIDE (__init_array_end = .)
+                0x2000063c                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+ *(.jcr*)
+ *(.ram_code_section .ram_code_section.*)
+ .ram_code_section
+                0x2000063c      0x9f0 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+                0x20000e4c                RADIO_DMA_Handler
+                0x20000e82                GPIO_Handler
+                0x20000ed6                rf_2g4_rx_handler
+ .ram_code_section
+                0x2000102c       0x98 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                0x2000102c                poweron_unused_gpio_mask_parse_and_set
+                0x20001090                delay_us
+                0x200010b0                delay_ms
+ .ram_code_section
+                0x200010c4      0x578 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x200010c4                omw_svc_2g4_update_rx_to
+                0x200010da                omw_svc_2g4_set_access_word
+                0x2000118a                omw_svc_2g4_get_sync_time
+                0x20001192                omw_svc_2g4_get_pend_time
+                0x2000119a                omw_svc_24g_is_txrx_idle
+                0x200011a8                omw_svc_24g_sync_end
+                0x200011aa                RF_2G4_RADIO_Handler
+                0x200013b0                omw_svc_2g4_rx_data
+                0x20001442                omw_svc_2g4_tx_data
+                0x200014de                omw_svc_2g4_set_idle
+                0x2000151e                RADIO_DescInit_Freq
+ .ram_code_section
+                0x2000163c        0xe D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x2000163c                RADIO_CommonDescInit_SetFreq
+ .ram_code_section
+                0x2000164a      0x55a D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20001780                _rf_kvco_read_y
+                0x200017d0                trigger_gpadc_temp_sampling
+                0x2000181c                start_await_dma
+                0x20001848                calc_hp_offset_at_curr_temp
+                0x20001936                RF_OnChip_Cfg_KVCO_Cal_val
+                0x20001aaa                RF_OnChip_Corner_Cal_Cfg
+                0x20001ab6                RF_OnChip_DCOC_Cal_Bw_Cfg
+                0x20001acc                RF_OnChip_DCOC_Cal_Cfg
+                0x20001ad8                RF_OnChip_RC_Cal_Cfg
+                0x20001ada                RF_OnChip_KVCO_Cal_Cfg
+                0x20001adc                RF_OnChip_Base_Init
+                0x20001b96                RF_OnChip_Cali_Cfg
+ .ram_code_section
+                0x20001ba4       0x82 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x20001ba4                omw_rf_cal_apply_core
+ .ram_code_section
+                0x20001c26       0xae D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x20001c26                omw_svc_24g_tx_end
+                0x20001c3a                omw_svc_24g_rx_end
+ *(.context_switch .context_switch.*)
+                0x20001cd4                        . = ALIGN (0x4)
+ *fill*         0x20001cd4        0x0 
+                0x20001cd4                        __data_end__ = .
+
+.bss            0x20001cd4      0x9ec
+                0x20001cd4                        . = ALIGN (0x4)
+                0x20001cd4                        __bss_start__ = .
+ *(.bss)
+ .bss           0x20001cd4      0x7fd C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ *(.bss.*)
+ *fill*         0x200024d1        0x3 
+ .bss.g_otp_cfg
+                0x200024d4       0x48 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+                0x200024d4                g_otp_cfg
+ .bss.autolen_pkt_desc_offset
+                0x2000251c        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x2000251c                autolen_pkt_desc_offset
+ .bss.is_sync   0x2000251d        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x2000251e        0x2 
+ .bss.rf_2g4_fifo
+                0x20002520        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20002520                rf_2g4_fifo
+ .bss.rf_2g4_mgr
+                0x20002524       0x3b D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20002524                rf_2g4_mgr
+ *fill*         0x2000255f        0x1 
+ .bss.rf_2g4_preamble
+                0x20002560       0x10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .bss.rf_2g4_rx_pkt_desc
+                0x20002570       0x40 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20002570                rf_2g4_rx_pkt_desc
+ .bss.rf_2g4_thld
+                0x200025b0        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x200025b0                rf_2g4_thld
+ .bss.rf_2g4_trans_len
+                0x200025b4        0x2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x200025b6        0x2 
+ .bss.rf_2g4_tx_pkt_desc
+                0x200025b8       0x40 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x200025b8                rf_2g4_tx_pkt_desc
+ .bss.rf_2g4_wait_ack
+                0x200025f8        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ *fill*         0x200025f9        0x3 
+ .bss.rf_stop_desc
+                0x200025fc        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x200025fc                rf_stop_desc
+ .bss.rssi      0x20002600        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20002600                rssi
+ .bss.rx_gain   0x20002604        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+                0x20002604                rx_gain
+ .bss.rf_common_desc_modem_rx
+                0x20002608       0x18 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20002608                rf_common_desc_modem_rx
+ .bss.rf_common_desc_modem_tx
+                0x20002620       0x18 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+                0x20002620                rf_common_desc_modem_tx
+ .bss.rf_tx_carrier
+                0x20002638        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ *fill*         0x20002639        0x3 
+ .bss.aon_tick.0
+                0x2000263c        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .bss.bk_0x40080104
+                0x20002640        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20002640                bk_0x40080104
+ .bss.bk_0x42002004
+                0x20002644        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20002644                bk_0x42002004
+ .bss.bk_0x42002008
+                0x20002648        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20002648                bk_0x42002008
+ .bss.cur_bw    0x2000264c        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x2000264c                cur_bw
+ *fill*         0x2000264d        0x3 
+ .bss.g_hp      0x20002650        0x9 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20002650                g_hp
+ *fill*         0x20002659        0x3 
+ .bss.g_hp_offset
+                0x2000265c        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x2000265c                g_hp_offset
+ .bss.is_add_rf_aon_adda_vc
+                0x20002660        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .bss.is_high_perf
+                0x20002661        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+                0x20002661                is_high_perf
+ *fill*         0x20002662        0x2 
+ .bss.g_rf_cfg  0x20002664       0x20 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+                0x20002664                g_rf_cfg
+ .bss.current_2g_4chl
+                0x20002684        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x20002684                current_2g_4chl
+ .bss.current_tx_rx_switch_flag
+                0x20002685        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x20002685                current_tx_rx_switch_flag
+ *fill*         0x20002686        0x2 
+ .bss.ptr_rx_data
+                0x20002688        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x20002688                ptr_rx_data
+ .bss.rf_2g4_para
+                0x2000268c        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x2000268c                rf_2g4_para
+ .bss.rf_2g4_rx_data_buf
+                0x20002690       0x27 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x20002690                rf_2g4_rx_data_buf
+ *fill*         0x200026b7        0x1 
+ .bss.rf_current_power
+                0x200026b8        0x4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200026b8                rf_current_power
+ .bss.rx_restart_flag
+                0x200026bc        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200026bc                rx_restart_flag
+ .bss.tx_restart_flag
+                0x200026bd        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200026bd                tx_restart_flag
+ .bss.tx_rx_cfg_mode
+                0x200026be        0x1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+                0x200026be                tx_rx_cfg_mode
+ *(COMMON)
+                0x200026c0                        . = ALIGN (0x4)
+ *fill*         0x200026bf        0x1 
+                0x200026c0                        __bss_end__ = .
+
+.heap           0x200026c0        0x0
+                0x200026c0                        . = ALIGN (0x8)
+ *fill*         0x200026c0        0x0 
+                0x200026c0                        __end__ = .
+                [!provide]                        PROVIDE (end = .)
+                0x200026c0                        . = (. + __HEAP_SIZE)
+                0x200026c0                        . = ALIGN (0x8)
+                0x200026c0                        __HeapLimit = .
+
+.stack          0x20003c00      0x400
+                0x20003c00                        . = ALIGN (0x8)
+                0x20003c00                        __StackLimit = .
+                0x20004000                        . = (. + __STACK_SIZE)
+ *fill*         0x20003c00      0x400 
+                0x20004000                        . = ALIGN (0x8)
+                0x20004000                        __StackTop = .
+                [!provide]                        PROVIDE (__stack = __StackTop)
+                0x00000001                        ASSERT ((__StackLimit >= __HeapLimit), region RAM overflowed with stack)
+OUTPUT(Obj/10N20_V171.elf elf32-littleriscv)
+
+.debug_info     0x00000000    0x2c3ed
+ .debug_info    0x00000000     0x76fd C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .debug_info    0x000076fd      0x2ef C:\Users\ntkim\AppData\Local\Temp\ccfpxtFf.debug.temp.o
+                0x000076fd                main.c.0279d1b3
+ .debug_info    0x000079ec      0x310 C:\Users\ntkim\AppData\Local\Temp\ccUurXMo.debug.temp.o
+                0x000079ec                app_isr.c.0ae39e53
+ .debug_info    0x00007cfc      0x3f4 C:\Users\ntkim\AppData\Local\Temp\ccRjUx3w.debug.temp.o
+                0x00007cfc                settings.c.6d3ed1a6
+ .debug_info    0x000080f0      0x93f C:\Users\ntkim\AppData\Local\Temp\ccY5AZCF.debug.temp.o
+                0x000080f0                lamp.c.529b4077
+ .debug_info    0x00008a2f      0x81a C:\Users\ntkim\AppData\Local\Temp\ccNWMXMN.debug.temp.o
+                0x00008a2f                remote.c.ab7e3d17
+ .debug_info    0x00009249      0xfe5 C:\Users\ntkim\AppData\Local\Temp\cccU8JSU.debug.temp.o
+                0x00009249                group.c.51d00fb9
+ .debug_info    0x0000a22e      0x4f3 C:\Users\ntkim\AppData\Local\Temp\ccJTDti2.debug.temp.o
+                0x0000a22e                chase.c.98812988
+ .debug_info    0x0000a721      0x64b C:\Users\ntkim\AppData\Local\Temp\ccqgskVd.debug.temp.o
+                0x0000a721                detect.c.da105d08
+ .debug_info    0x0000ad6c      0x50f C:\Users\ntkim\AppData\Local\Temp\ccXX9qFo.debug.temp.o
+                0x0000ad6c                ble_auth.c.108edf95
+ .debug_info    0x0000b27b      0xbba C:\Users\ntkim\AppData\Local\Temp\ccibtrNz.debug.temp.o
+                0x0000b27b                ble_app.c.b7feea1d
+ .debug_info    0x0000be35      0x78a C:\Users\ntkim\AppData\Local\Temp\ccXgZASJ.debug.temp.o
+                0x0000be35                dev_radar.c.e357da4d
+ .debug_info    0x0000c5bf      0x2b1 C:\Users\ntkim\AppData\Local\Temp\cc2zJxfU.debug.temp.o
+                0x0000c5bf                dev_at10.c.6b65d676
+ .debug_info    0x0000c870      0x4cc C:\Users\ntkim\AppData\Local\Temp\ccRe5p63.debug.temp.o
+                0x0000c870                dev_iic.c.b14086a6
+ .debug_info    0x0000cd3c      0x4db C:\Users\ntkim\AppData\Local\Temp\ccEOOXRh.debug.temp.o
+                0x0000cd3c                dev_light.c.0eb8ade0
+ .debug_info    0x0000d217      0x47a C:\Users\ntkim\AppData\Local\Temp\ccPyviVv.debug.temp.o
+                0x0000d217                dev_ls.c.76ce1367
+ .debug_info    0x0000d691      0x188 C:\Users\ntkim\AppData\Local\Temp\ccsFqKPI.debug.temp.o
+                0x0000d691                dev_wdt.c.2e350fd7
+ .debug_info    0x0000d819      0x525 C:\Users\ntkim\AppData\Local\Temp\cct0akfW.debug.temp.o
+                0x0000d819                ir_receiver.c.896f9fa0
+ .debug_info    0x0000dd3e     0x221b C:\Users\ntkim\AppData\Local\Temp\cc2YqoB8.debug.temp.o
+                0x0000dd3e                driver_clkcal.c.db9fd763
+ .debug_info    0x0000ff59      0xde1 C:\Users\ntkim\AppData\Local\Temp\ccFNiHvk.debug.temp.o
+                0x0000ff59                driver_flash.c.bd69ea04
+ .debug_info    0x00010d3a      0xfc4 C:\Users\ntkim\AppData\Local\Temp\ccy6xUHw.debug.temp.o
+                0x00010d3a                driver_gpadc.c.27be5dff
+ .debug_info    0x00011cfe     0x1d61 C:\Users\ntkim\AppData\Local\Temp\ccdYEqBM.debug.temp.o
+                0x00011cfe                driver_gpio.c.1312add3
+ .debug_info    0x00013a5f     0x217c C:\Users\ntkim\AppData\Local\Temp\ccwq9IT1.debug.temp.o
+                0x00013a5f                driver_sys.c.e70df84e
+ .debug_info    0x00015bdb     0x1f12 C:\Users\ntkim\AppData\Local\Temp\ccry256j.debug.temp.o
+                0x00015bdb                driver_timer.c.10c71926
+ .debug_info    0x00017aed     0x1d2d C:\Users\ntkim\AppData\Local\Temp\ccolUtCC.debug.temp.o
+                0x00017aed                driver_uart.c.7aef86d3
+ .debug_info    0x0001981a     0x230b C:\Users\ntkim\AppData\Local\Temp\ccZa15eU.debug.temp.o
+                0x0001981a                driver_wdt.c.bc5530b2
+ .debug_info    0x0001bb25      0xc9b C:\Users\ntkim\AppData\Local\Temp\ccCZkd8b.debug.temp.o
+                0x0001bb25                log_dbg.c.056c97ac
+ .debug_info    0x0001c7c0      0x2cf C:\Users\ntkim\AppData\Local\Temp\ccpPo7Dt.debug.temp.o
+                0x0001c7c0                hal_clock.c.08a0a252
+ .debug_info    0x0001ca8f       0x35 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .debug_info    0x0001cac4      0xd6d D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .debug_info    0x0001d831      0xa71 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_info    0x0001e2a2     0x3483 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_info    0x00021725     0x32f2 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_info    0x00024a17     0x565f D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_info    0x0002a076     0x1efe D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_info    0x0002bf74      0x479 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+
+.debug_abbrev   0x00000000     0x4b30
+ .debug_abbrev  0x00000000      0x239 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .debug_abbrev  0x00000239      0x131 C:\Users\ntkim\AppData\Local\Temp\ccfpxtFf.debug.temp.o
+ .debug_abbrev  0x0000036a      0x116 C:\Users\ntkim\AppData\Local\Temp\ccUurXMo.debug.temp.o
+ .debug_abbrev  0x00000480      0x159 C:\Users\ntkim\AppData\Local\Temp\ccRjUx3w.debug.temp.o
+ .debug_abbrev  0x000005d9      0x2d3 C:\Users\ntkim\AppData\Local\Temp\ccY5AZCF.debug.temp.o
+ .debug_abbrev  0x000008ac      0x239 C:\Users\ntkim\AppData\Local\Temp\ccNWMXMN.debug.temp.o
+ .debug_abbrev  0x00000ae5      0x2f2 C:\Users\ntkim\AppData\Local\Temp\cccU8JSU.debug.temp.o
+ .debug_abbrev  0x00000dd7      0x1ae C:\Users\ntkim\AppData\Local\Temp\ccJTDti2.debug.temp.o
+ .debug_abbrev  0x00000f85      0x1d9 C:\Users\ntkim\AppData\Local\Temp\ccqgskVd.debug.temp.o
+ .debug_abbrev  0x0000115e      0x117 C:\Users\ntkim\AppData\Local\Temp\ccXX9qFo.debug.temp.o
+ .debug_abbrev  0x00001275      0x2ab C:\Users\ntkim\AppData\Local\Temp\ccibtrNz.debug.temp.o
+ .debug_abbrev  0x00001520      0x1f2 C:\Users\ntkim\AppData\Local\Temp\ccXgZASJ.debug.temp.o
+ .debug_abbrev  0x00001712      0x158 C:\Users\ntkim\AppData\Local\Temp\cc2zJxfU.debug.temp.o
+ .debug_abbrev  0x0000186a      0x145 C:\Users\ntkim\AppData\Local\Temp\ccRe5p63.debug.temp.o
+ .debug_abbrev  0x000019af      0x115 C:\Users\ntkim\AppData\Local\Temp\ccEOOXRh.debug.temp.o
+ .debug_abbrev  0x00001ac4      0x18a C:\Users\ntkim\AppData\Local\Temp\ccPyviVv.debug.temp.o
+ .debug_abbrev  0x00001c4e       0xdb C:\Users\ntkim\AppData\Local\Temp\ccsFqKPI.debug.temp.o
+ .debug_abbrev  0x00001d29      0x194 C:\Users\ntkim\AppData\Local\Temp\cct0akfW.debug.temp.o
+ .debug_abbrev  0x00001ebd      0x21c C:\Users\ntkim\AppData\Local\Temp\cc2YqoB8.debug.temp.o
+ .debug_abbrev  0x000020d9      0x244 C:\Users\ntkim\AppData\Local\Temp\ccFNiHvk.debug.temp.o
+ .debug_abbrev  0x0000231d      0x2cf C:\Users\ntkim\AppData\Local\Temp\ccy6xUHw.debug.temp.o
+ .debug_abbrev  0x000025ec      0x29b C:\Users\ntkim\AppData\Local\Temp\ccdYEqBM.debug.temp.o
+ .debug_abbrev  0x00002887      0x240 C:\Users\ntkim\AppData\Local\Temp\ccwq9IT1.debug.temp.o
+ .debug_abbrev  0x00002ac7      0x284 C:\Users\ntkim\AppData\Local\Temp\ccry256j.debug.temp.o
+ .debug_abbrev  0x00002d4b      0x2dc C:\Users\ntkim\AppData\Local\Temp\ccolUtCC.debug.temp.o
+ .debug_abbrev  0x00003027      0x210 C:\Users\ntkim\AppData\Local\Temp\ccZa15eU.debug.temp.o
+ .debug_abbrev  0x00003237      0x1a0 C:\Users\ntkim\AppData\Local\Temp\ccCZkd8b.debug.temp.o
+ .debug_abbrev  0x000033d7       0xdc C:\Users\ntkim\AppData\Local\Temp\ccpPo7Dt.debug.temp.o
+ .debug_abbrev  0x000034b3       0x21 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .debug_abbrev  0x000034d4      0x363 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .debug_abbrev  0x00003837      0x15c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_abbrev  0x00003993      0x42b D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_abbrev  0x00003dbe      0x38e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_abbrev  0x0000414c      0x4cb D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_abbrev  0x00004617      0x3dd D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_abbrev  0x000049f4      0x13c D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+
+.debug_loclists
+                0x00000000     0x3f61
+ .debug_loclists
+                0x00000000     0x3de4 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .debug_loclists
+                0x00003de4       0xfc D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .debug_loclists
+                0x00003ee0       0x81 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+
+.debug_aranges  0x00000000      0x660
+ .debug_aranges
+                0x00000000       0xd8 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .debug_aranges
+                0x000000d8       0x20 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .debug_aranges
+                0x000000f8       0x70 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .debug_aranges
+                0x00000168       0x28 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_aranges
+                0x00000190      0x1e0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_aranges
+                0x00000370       0x68 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_aranges
+                0x000003d8      0x108 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_aranges
+                0x000004e0       0x50 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_aranges
+                0x00000530      0x130 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+
+.debug_rnglists
+                0x00000000      0xd2f
+ .debug_rnglists
+                0x00000000      0xc93 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .debug_rnglists
+                0x00000c93       0x81 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .debug_rnglists
+                0x00000d14       0x1b D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+
+.debug_line     0x00000000    0x153aa
+ .debug_line    0x00000000     0xe266 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .debug_line    0x0000e266       0xa8 C:\Users\ntkim\AppData\Local\Temp\ccfpxtFf.debug.temp.o
+ .debug_line    0x0000e30e       0x6e C:\Users\ntkim\AppData\Local\Temp\ccUurXMo.debug.temp.o
+ .debug_line    0x0000e37c       0x6c C:\Users\ntkim\AppData\Local\Temp\ccRjUx3w.debug.temp.o
+ .debug_line    0x0000e3e8       0x8e C:\Users\ntkim\AppData\Local\Temp\ccY5AZCF.debug.temp.o
+ .debug_line    0x0000e476       0x85 C:\Users\ntkim\AppData\Local\Temp\ccNWMXMN.debug.temp.o
+ .debug_line    0x0000e4fb       0xa0 C:\Users\ntkim\AppData\Local\Temp\cccU8JSU.debug.temp.o
+ .debug_line    0x0000e59b       0x6d C:\Users\ntkim\AppData\Local\Temp\ccJTDti2.debug.temp.o
+ .debug_line    0x0000e608       0x98 C:\Users\ntkim\AppData\Local\Temp\ccqgskVd.debug.temp.o
+ .debug_line    0x0000e6a0       0x5e C:\Users\ntkim\AppData\Local\Temp\ccXX9qFo.debug.temp.o
+ .debug_line    0x0000e6fe       0x9b C:\Users\ntkim\AppData\Local\Temp\ccibtrNz.debug.temp.o
+ .debug_line    0x0000e799       0x89 C:\Users\ntkim\AppData\Local\Temp\ccXgZASJ.debug.temp.o
+ .debug_line    0x0000e822       0x64 C:\Users\ntkim\AppData\Local\Temp\cc2zJxfU.debug.temp.o
+ .debug_line    0x0000e886       0x63 C:\Users\ntkim\AppData\Local\Temp\ccRe5p63.debug.temp.o
+ .debug_line    0x0000e8e9       0x63 C:\Users\ntkim\AppData\Local\Temp\ccEOOXRh.debug.temp.o
+ .debug_line    0x0000e94c       0x5f C:\Users\ntkim\AppData\Local\Temp\ccPyviVv.debug.temp.o
+ .debug_line    0x0000e9ab       0x63 C:\Users\ntkim\AppData\Local\Temp\ccsFqKPI.debug.temp.o
+ .debug_line    0x0000ea0e       0x68 C:\Users\ntkim\AppData\Local\Temp\cct0akfW.debug.temp.o
+ .debug_line    0x0000ea76       0x55 C:\Users\ntkim\AppData\Local\Temp\cc2YqoB8.debug.temp.o
+ .debug_line    0x0000eacb       0x68 C:\Users\ntkim\AppData\Local\Temp\ccFNiHvk.debug.temp.o
+ .debug_line    0x0000eb33       0x5f C:\Users\ntkim\AppData\Local\Temp\ccy6xUHw.debug.temp.o
+ .debug_line    0x0000eb92       0x64 C:\Users\ntkim\AppData\Local\Temp\ccdYEqBM.debug.temp.o
+ .debug_line    0x0000ebf6       0x5a C:\Users\ntkim\AppData\Local\Temp\ccwq9IT1.debug.temp.o
+ .debug_line    0x0000ec50       0x69 C:\Users\ntkim\AppData\Local\Temp\ccry256j.debug.temp.o
+ .debug_line    0x0000ecb9       0x69 C:\Users\ntkim\AppData\Local\Temp\ccolUtCC.debug.temp.o
+ .debug_line    0x0000ed22       0x5f C:\Users\ntkim\AppData\Local\Temp\ccZa15eU.debug.temp.o
+ .debug_line    0x0000ed81       0x71 C:\Users\ntkim\AppData\Local\Temp\ccCZkd8b.debug.temp.o
+ .debug_line    0x0000edf2       0x55 C:\Users\ntkim\AppData\Local\Temp\ccpPo7Dt.debug.temp.o
+ .debug_line    0x0000ee47       0xf7 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .debug_line    0x0000ef3e      0x72d D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .debug_line    0x0000f66b      0x5bb D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_line    0x0000fc26     0x1fdd D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_line    0x00011c03      0x6b4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_line    0x000122b7     0x1bd1 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_line    0x00013e88      0x827 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_line    0x000146af      0xcfb D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+
+.debug_str      0x00000000     0xbc10
+ .debug_str     0x00000000      0x172 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .debug_str     0x00000000      0x39f C:\Users\ntkim\AppData\Local\Temp\ccfpxtFf.debug.temp.o
+ .debug_str     0x00000000      0x474 C:\Users\ntkim\AppData\Local\Temp\ccUurXMo.debug.temp.o
+ .debug_str     0x00000000      0xab2 C:\Users\ntkim\AppData\Local\Temp\ccRjUx3w.debug.temp.o
+ .debug_str     0x00000000      0xf28 C:\Users\ntkim\AppData\Local\Temp\ccY5AZCF.debug.temp.o
+ .debug_str     0x00000000      0xd70 C:\Users\ntkim\AppData\Local\Temp\ccNWMXMN.debug.temp.o
+ .debug_str     0x00000000     0x114e C:\Users\ntkim\AppData\Local\Temp\cccU8JSU.debug.temp.o
+ .debug_str     0x00000000      0xbb6 C:\Users\ntkim\AppData\Local\Temp\ccJTDti2.debug.temp.o
+ .debug_str     0x00000000      0xd95 C:\Users\ntkim\AppData\Local\Temp\ccqgskVd.debug.temp.o
+ .debug_str     0x00000000      0xa1e C:\Users\ntkim\AppData\Local\Temp\ccXX9qFo.debug.temp.o
+ .debug_str     0x00000000      0xe7c C:\Users\ntkim\AppData\Local\Temp\ccibtrNz.debug.temp.o
+ .debug_str     0x00000000      0xdad C:\Users\ntkim\AppData\Local\Temp\ccXgZASJ.debug.temp.o
+ .debug_str     0x00000000      0x251 C:\Users\ntkim\AppData\Local\Temp\cc2zJxfU.debug.temp.o
+ .debug_str     0x00000000      0xc88 C:\Users\ntkim\AppData\Local\Temp\ccRe5p63.debug.temp.o
+ .debug_str     0x00000000      0xcda C:\Users\ntkim\AppData\Local\Temp\ccEOOXRh.debug.temp.o
+ .debug_str     0x00000000      0xc0f C:\Users\ntkim\AppData\Local\Temp\ccPyviVv.debug.temp.o
+ .debug_str     0x00000000      0x218 C:\Users\ntkim\AppData\Local\Temp\ccsFqKPI.debug.temp.o
+ .debug_str     0x00000000      0xc56 C:\Users\ntkim\AppData\Local\Temp\cct0akfW.debug.temp.o
+ .debug_str     0x00000000     0x158a C:\Users\ntkim\AppData\Local\Temp\cc2YqoB8.debug.temp.o
+ .debug_str     0x00000000      0xfa0 C:\Users\ntkim\AppData\Local\Temp\ccFNiHvk.debug.temp.o
+ .debug_str     0x00000000     0x13bb C:\Users\ntkim\AppData\Local\Temp\ccy6xUHw.debug.temp.o
+ .debug_str     0x00000000     0x14f2 C:\Users\ntkim\AppData\Local\Temp\ccdYEqBM.debug.temp.o
+ .debug_str     0x00000000     0x165a C:\Users\ntkim\AppData\Local\Temp\ccwq9IT1.debug.temp.o
+ .debug_str     0x00000000     0x1beb C:\Users\ntkim\AppData\Local\Temp\ccry256j.debug.temp.o
+ .debug_str     0x00000000     0x12cb C:\Users\ntkim\AppData\Local\Temp\ccolUtCC.debug.temp.o
+ .debug_str     0x00000000     0x1dec C:\Users\ntkim\AppData\Local\Temp\ccZa15eU.debug.temp.o
+ .debug_str     0x00000000     0x1a53 C:\Users\ntkim\AppData\Local\Temp\ccCZkd8b.debug.temp.o
+ .debug_str     0x00000000      0xa22 C:\Users\ntkim\AppData\Local\Temp\ccpPo7Dt.debug.temp.o
+ .debug_str     0x00000000     0xbc10 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+                                 0x93 (size before relaxing)
+ .debug_str     0x0000bc10      0xf21 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .debug_str     0x0000bc10      0xb67 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_str     0x0000bc10     0x199b D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_str     0x0000bc10     0x1c43 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_str     0x0000bc10     0x2e60 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_str     0x0000bc10      0xf59 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_str     0x0000bc10      0x4d5 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+
+.debug_line_str
+                0x00000000      0x848
+ .debug_line_str
+                0x00000000      0x288 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .debug_line_str
+                0x00000000      0x221 C:\Users\ntkim\AppData\Local\Temp\ccfpxtFf.debug.temp.o
+ .debug_line_str
+                0x00000000      0x191 C:\Users\ntkim\AppData\Local\Temp\ccUurXMo.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1de C:\Users\ntkim\AppData\Local\Temp\ccRjUx3w.debug.temp.o
+ .debug_line_str
+                0x00000000      0x204 C:\Users\ntkim\AppData\Local\Temp\ccY5AZCF.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1d4 C:\Users\ntkim\AppData\Local\Temp\ccNWMXMN.debug.temp.o
+ .debug_line_str
+                0x00000000      0x285 C:\Users\ntkim\AppData\Local\Temp\cccU8JSU.debug.temp.o
+ .debug_line_str
+                0x00000000      0x18c C:\Users\ntkim\AppData\Local\Temp\ccJTDti2.debug.temp.o
+ .debug_line_str
+                0x00000000      0x210 C:\Users\ntkim\AppData\Local\Temp\ccqgskVd.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1a6 C:\Users\ntkim\AppData\Local\Temp\ccXX9qFo.debug.temp.o
+ .debug_line_str
+                0x00000000      0x281 C:\Users\ntkim\AppData\Local\Temp\ccibtrNz.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1fc C:\Users\ntkim\AppData\Local\Temp\ccXgZASJ.debug.temp.o
+ .debug_line_str
+                0x00000000      0x180 C:\Users\ntkim\AppData\Local\Temp\cc2zJxfU.debug.temp.o
+ .debug_line_str
+                0x00000000      0x18e C:\Users\ntkim\AppData\Local\Temp\ccRe5p63.debug.temp.o
+ .debug_line_str
+                0x00000000      0x191 C:\Users\ntkim\AppData\Local\Temp\ccEOOXRh.debug.temp.o
+ .debug_line_str
+                0x00000000      0x171 C:\Users\ntkim\AppData\Local\Temp\ccPyviVv.debug.temp.o
+ .debug_line_str
+                0x00000000      0x18d C:\Users\ntkim\AppData\Local\Temp\ccsFqKPI.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1a0 C:\Users\ntkim\AppData\Local\Temp\cct0akfW.debug.temp.o
+ .debug_line_str
+                0x00000000      0x196 C:\Users\ntkim\AppData\Local\Temp\cc2YqoB8.debug.temp.o
+ .debug_line_str
+                0x00000000      0x201 C:\Users\ntkim\AppData\Local\Temp\ccFNiHvk.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1a9 C:\Users\ntkim\AppData\Local\Temp\ccy6xUHw.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1b2 C:\Users\ntkim\AppData\Local\Temp\ccdYEqBM.debug.temp.o
+ .debug_line_str
+                0x00000000      0x19d C:\Users\ntkim\AppData\Local\Temp\ccwq9IT1.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1c3 C:\Users\ntkim\AppData\Local\Temp\ccry256j.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1c0 C:\Users\ntkim\AppData\Local\Temp\ccolUtCC.debug.temp.o
+ .debug_line_str
+                0x00000000      0x1a3 C:\Users\ntkim\AppData\Local\Temp\ccZa15eU.debug.temp.o
+ .debug_line_str
+                0x00000000      0x25c C:\Users\ntkim\AppData\Local\Temp\ccCZkd8b.debug.temp.o
+ .debug_line_str
+                0x00000000      0x186 C:\Users\ntkim\AppData\Local\Temp\ccpPo7Dt.debug.temp.o
+ .debug_line_str
+                0x00000000      0x848 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                                0x27b (size before relaxing)
+ .debug_line_str
+                0x00000848      0x201 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+
+.comment        0x00000000       0xd8
+ .comment       0x00000000       0x46 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .comment       0x00000000       0xd8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+                                 0x4f (size before relaxing)
+ .comment       0x000000d8       0x4f D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .comment       0x000000d8       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .comment       0x000000d8       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .comment       0x000000d8       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .comment       0x000000d8       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .comment       0x000000d8       0x46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .comment       0x000000d8       0x46 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcmp.o)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .note.GNU-stack
+                0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .note.GNU-stack
+                0x00000000        0x0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .note.GNU-stack
+                0x00000000        0x0 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcmp.o)
+
+.riscv.attributes
+                0x00000000       0x68
+ .riscv.attributes
+                0x00000000       0x68 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .riscv.attributes
+                0x00000068       0x5f D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_crt0.o)
+ .riscv.attributes
+                0x000000c7       0x61 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .riscv.attributes
+                0x00000128       0x5d D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .riscv.attributes
+                0x00000185       0x36 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .riscv.attributes
+                0x000001bb       0x32 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .riscv.attributes
+                0x000001ed       0x32 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .riscv.attributes
+                0x0000021f       0x32 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .riscv.attributes
+                0x00000251       0x36 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+ .riscv.attributes
+                0x00000287       0x34 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcpy-asm.o)
+ .riscv.attributes
+                0x000002bb       0x34 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memset.o)
+ .riscv.attributes
+                0x000002ef       0x36 d:/C-Sky/CDKRepo/Toolchain/XTGccElfNewlib/V3.4.0/R/bin/../lib/gcc/riscv64-unknown-elf/14.3.0/../../../../riscv64-unknown-elf/lib/rv32emc/ilp32e\libc_nano.a(lib_a-memcmp.o)
+
+.debug_frame    0x00000000     0x1c60
+ .debug_frame   0x00000000      0xdf4 C:\Users\ntkim\AppData\Local\Temp\ccQgv1qD.ltrans0.ltrans.o
+ .debug_frame   0x00000df4      0x100 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_startup.o)
+ .debug_frame   0x00000ef4       0x30 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries\libstartlib.a(E902_otp_cfg.o)
+ .debug_frame   0x00000f24      0x4e0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_frame   0x00001404       0xe0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_frame   0x000014e4      0x2c4 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_frame   0x000017a8       0xc0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_frame   0x00001868      0x3f8 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)
+
+.debug_loc      0x00000000     0x22d8
+ .debug_loc     0x00000000      0xd46 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_loc     0x00000d46      0x1f7 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_loc     0x00000f3d     0x112e D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_loc     0x0000206b      0x26d D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+
+.debug_ranges   0x00000000      0x5e0
+ .debug_ranges  0x00000000      0x260 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4.o)
+ .debug_ranges  0x00000260       0x58 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1001_2g4_radio.o)
+ .debug_ranges  0x000002b8      0x1b0 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_chip_radio.o)
+ .debug_ranges  0x00000468       0x58 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\lib2g4_base.a(t1001_t1002_rf_cal.o)
+ .debug_ranges  0x000004c0      0x120 D:/Firmware/Sensor/10N20/SDK_CP800X/components/libraries/24g\librf2g4.a(24g_comp_api_rf_2g4.o)

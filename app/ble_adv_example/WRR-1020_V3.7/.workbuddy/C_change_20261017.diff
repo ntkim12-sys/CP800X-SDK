@@ -1,0 +1,224 @@
+10N20_V3.3_ai  C 改动 diff  (2026-10-17)
+C: 去重键由「仅 ID」改为「(事件类型, ID)」；并修正去重表维护逻辑
+   1. id_map 改为按事件类型分位（1 id 占 8 bit 中的 1 位），O(1) 查重仍保留
+   2. history_item_t 增加 ev 字段（并重排字段顺序，条目 12B -> 8B）
+   3. MAX_HISTORY_NUM 20 -> 48（原容量下多灯雷达不到 3s 就把表挤满，TTL 形同虚设）
+   4. queue_pop_oldest() 出队时补上清除去重位（原来漏清 -> id_map 残留 -> 同ID帧被永久误判为重复）
+   5. clean_expired_data_id() 改为从队头按时间顺序弹出（原实现边遍历边 pop，cur/loop_cnt/i 三个游标互相错位）
+   6. create_unique_id() 改为判断 id_map[id] == 0（任一类型都未占用才算空闲）
+基线: A+B 之后的状态（.workbuddy/backup_20261017_beforeC/）
+--- a/app_2g4.c
++++ b/app_2g4.c
+@@ -1,7 +1,8 @@
+ #include "app_2g4.h"
+ 
+-#define MAX_HISTORY_NUM    20    // 最多保存最近20条数据ID（根据内存调）
++#define MAX_HISTORY_NUM    48    // 最多保存最近48条数据（原20条在多灯雷达刷新下不到3s就被挤掉）
+ #define DATA_TTL_MS        3000  // 数据存活时间 3 秒（超时自动删）
++#define DEDUP_TYPE_BIT(ev) ((uint8_t)(1u << ((ev) & 0x07)))   // 事件类型0~7 -> bit0~bit7
+ 
+ // 防重队列
+ history_item_t data_history[MAX_HISTORY_NUM];
+@@ -9,7 +10,7 @@
+ uint8_t q_tail = 0;
+ uint8_t q_cnt  = 0;
+ 
+-// ID哈希映射：id 0~255，记录该ID是否存在，O(1)查重
++// 去重映射：id 0~255，每个 bit 表示一种事件类型，O(1) 按 (事件类型, ID) 查重
+ uint8_t id_map[256] = {0};
+ 
+ // BLE广播数据缓冲区定义
+@@ -217,7 +218,7 @@
+ 	//{
+ 		//create_time = hal_clock_get_system_tick();
+ 		uint8_t id = create_unique_id();
+-		add_data_id(id);
++		add_data_id(EVENT_RADAR, id);
+ 		
+ 		adv_tx_data_buf[15] = param_get_group();
+ 		adv_tx_data_buf[16] = id;
+@@ -249,11 +250,11 @@
+ 		return 0;
+ 	}
+ 
+-	if (is_data_id_exist(id))		//查询id是否存在，是否需要转发
++	if (is_data_id_exist(ev, id))		//查询 (事件类型,ID) 是否存在，是否需要转发
+ 	{
+ 		return 0;
+ 	}
+-	add_data_id(id);
++	add_data_id(ev, id);
+ 
+ 	adv_tx_data_buf[15] = group;
+ 	adv_tx_data_buf[16] = id;
+@@ -284,11 +285,11 @@
+ 		return 0;
+ 	}
+ 
+-	if (is_data_id_exist(id))		//查询id是否存在，是否需要转发
++	if (is_data_id_exist(EVENT_IR, id))		//查询 (事件类型,ID) 是否存在，是否需要转发
+ 	{
+ 		return 0;
+ 	}
+-	add_data_id(id);
++	add_data_id(EVENT_IR, id);
+ 
+ 	adv_tx_buf_ir[15] = group;
+ 	adv_tx_buf_ir[16] = id;
+@@ -346,7 +347,7 @@
+ void rf_2g4_send_ir(uint32_t ir_code, uint8_t press_status)
+ {
+ 	uint8_t id = create_unique_id();
+-	add_data_id(id);
++	add_data_id(EVENT_IR, id);
+ 	adv_tx_buf_ir[15] = param_get_group();
+ 	adv_tx_buf_ir[16] = id;
+ 	adv_tx_buf_ir[17] = EVENT_IR;
+@@ -383,63 +384,59 @@
+ 
+ /**
+  * @brief 消息队列数据是否存在判定函数
+- * @param 无
+- * @return uint8_t 1不转发	0需转发
+- * @note 主要用于判定消息是否需要转发
+- */
+-uint8_t is_data_id_exist(uint8_t id)
+-{
+-    return id_map[id];
++ * @param ev 帧内事件类型（去重键第一维）
++ * @param id 数据ID（去重键第二维）
++ * @return uint8_t 1已存在(不转发)	0不存在(需转发)
++ * @note 按 (事件类型, ID) 去重：雷达帧和遥控帧即使ID相同也不会互相误判
++ */
++uint8_t is_data_id_exist(uint8_t ev, uint8_t id)
++{
++    return (id_map[id] & DEDUP_TYPE_BIT(ev)) ? 1 : 0;
+ }
+ 
+ /**
+  * @brief 添加数据
+- * @param 无
+- * @return 无
+- * @note 在队列中的空余地加入数据
+- */
+-void add_data_id(uint8_t id)
++ * @param ev 帧内事件类型（去重键第一维）
++ * @param id 数据ID（去重键第二维）
++ * @return 无
++ * @note 在队列中的空余地加入数据；淘汰最旧条目时同步清掉它的去重位
++ */
++void add_data_id(uint8_t ev, uint8_t id)
+ {
+     if(queue_is_full())
+     {
+-        // 淘汰最旧ID，清除映射
+-        uint8_t old_id = data_history[q_head].data_id;
+-        id_map[old_id] = 0;
+-        queue_pop_oldest();
++        queue_pop_oldest();         // 淘汰最旧ID，queue_pop_oldest 内部已清对应去重位
+     }
+     history_item_t new_item = {
+         .data_id = id,
++        .ev = ev,
+         .timestamp = hal_clock_get_system_tick(),
+         .valid = 1
+     };
+     queue_push(new_item);
+-    id_map[id] = 1; // 标记该ID已存在
++    id_map[id] |= DEDUP_TYPE_BIT(ev);   // 标记 (事件类型,ID) 已存在
+ }
+ 
+ /**
+  * @brief 清除超时数据
+  * @param 无
+  * @return 无
+- * @note 遍历整个数组清除超时数据
++ * @note 队列按入队顺序，时间戳单调递增，超时条目一定在队头，从队头逐个弹出即可
+  */
+ void clean_expired_data_id(void)
+ {
+     uint32_t now = hal_clock_get_system_tick();
+-    uint8_t cur = q_head;
+-    uint8_t loop_cnt = q_cnt;
+-    for(uint8_t i = 0; i < loop_cnt; i++)
++
++    while (q_cnt > 0)
+     {
+-        if(data_history[cur].valid)
++        if ((now - data_history[q_head].timestamp) > DATA_TTL_MS * 1000)
+         {
+-            if(now - data_history[cur].timestamp > DATA_TTL_MS * 1000)
+-            {
+-                uint8_t old_id = data_history[cur].data_id;
+-                id_map[old_id] = 0; // 清除ID映射
+-                queue_pop_oldest();
+-                i--; loop_cnt--;
+-            }
++            queue_pop_oldest();     // 内部会清掉该条目的去重位
+         }
+-        cur = (cur + 1) % MAX_HISTORY_NUM;
++        else
++        {
++            break;
++        }
+     }
+ }
+ 
+@@ -453,7 +450,7 @@
+ {
+     // 从 1~255 遍历，找一个不在队列里的ID
+     for (uint8_t id = 1; id < 255; id++) {
+-        if (!is_data_id_exist(id)) { 
++        if (id_map[id] == 0) { 
+             return id;  // 找到 → 直接用
+         }
+     }
+@@ -469,7 +466,12 @@
+ 
+ static inline void queue_pop_oldest(void)
+ {
+-    // 弹出最旧一条（队头）
++    // 弹出最旧一条（队头），同时清掉它的去重位
++    if (q_cnt == 0)
++    {
++        return;
++    }
++    id_map[data_history[q_head].data_id] &= (uint8_t)~DEDUP_TYPE_BIT(data_history[q_head].ev);
+     data_history[q_head].valid = 0;
+     q_head = (q_head + 1) % MAX_HISTORY_NUM;
+     q_cnt--;
+@@ -496,7 +498,7 @@
+ void rf_2g4_sync_init(uint32_t data)
+ {
+ 	uint8_t id = create_unique_id();
+-	add_data_id(id);
++	add_data_id(EVENT_BLE_SYNC, id);
+ 	adv_tx_sync_data[15] = param_get_group();
+ 	adv_tx_sync_data[16] = id;
+ 	adv_tx_sync_data[17] = EVENT_BLE_SYNC;
+
+--- a/app_2g4.h
++++ b/app_2g4.h
+@@ -5,8 +5,9 @@
+ 
+ // 历史数据条目
+ typedef struct {
++    uint32_t timestamp;    // 接收时间戳
+     uint8_t data_id;      // 数据唯一编号
+-    uint32_t timestamp;    // 接收时间戳
++    uint8_t ev;           // 帧内事件类型（去重键的第一维）
+     uint8_t  valid;        // 有效标记
+ } history_item_t;
+ 
+@@ -22,8 +23,8 @@
+ void rf_2g4_process(void);
+ void rf_2g4_send_data(void);
+ void rf_2g4_recv_data(void);
+-uint8_t is_data_id_exist(uint8_t id);
+-void add_data_id(uint8_t id);
++uint8_t is_data_id_exist(uint8_t ev, uint8_t id);
++void add_data_id(uint8_t ev, uint8_t id);
+ void clean_expired_data_id(void);
+ uint8_t create_unique_id(void);
+ void rf_2g4_creatAndSend_data(void);
+

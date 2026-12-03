@@ -1,0 +1,372 @@
+10N20_V3.3_ai  A+B 改动 diff  (2026-10-12)
+A: 红外转发与雷达广播 收发缓冲/重发状态 隔离 + 红外重发优先
+B: 2.4G 接收事件携带整帧快照，主循环不再回读共享接收缓冲
+基线: 改动前的 app_2g4.c/h logic.c/h event.c/h (见 .workbuddy/backup_20261012/)
+--- a/app_2g4.c
++++ b/app_2g4.c
+@@ -54,6 +54,14 @@
+ 
+     // 自定义数据
+     0x1B, 0x03, 0x00, 0x01       // 0x1B: 长度; 0x03: 自定义数据类型; 后续字节为自定义数据内容
++};
++
++// 红外转发专用发送缓冲：与雷达广播缓冲分开，避免雷达触发时互相覆盖
++uint8_t adv_tx_buf_ir[MAX_RF_LENGTH] = {
++	0x00,0x00,0x42, 0x25,                     // BLE广播头部 (ADV Header)
++	0x11, 0x22, 0x33, 0x44, 0x55, 0x66,       // 设备MAC地址，小端格式
++	0x02, 0x01, 0x06,                         // 广播数据载荷
++	0x1B, 0x03, 0x00, 0x01                    // 自定义数据（15/16/17由发送前填充）
+ };
+ 
+ rf_2g4_param_t rf_cfg = {
+@@ -114,8 +122,11 @@
+ //	}
+ 
+ 	memcpy(adv_rx_data_buf,rx_data,39);
+-	uint32_t data = rx_data[18] << 24 | rx_data[19] << 16 | rx_data[20] << 8 | rx_data[21];
+-	event_send(EVENT_BLE, data);
++	// 整帧关键字段随事件一起快照给主循环，主循环不再回读共享接收缓冲
++	event_send_ble(rx_data[15], rx_data[17], rx_data[16],
++	               ((uint32_t)rx_data[18] << 24) | ((uint32_t)rx_data[19] << 16) |
++	               ((uint32_t)rx_data[20] << 8)  |  (uint32_t)rx_data[21],
++	               rx_data[22]);
+ }
+ 
+ /**
+@@ -185,6 +196,7 @@
+         // 一行memcpy替代6行赋值，简洁
+         memcpy(&adv_tx_data_buf[4], MAC_ADDR, 6);
+ 		memcpy(&adv_tx_bugger_buf[4], MAC_ADDR, 6);
++		memcpy(&adv_tx_buf_ir[4], MAC_ADDR, 6);
+     }
+ 	rf_private_2g4_init(&rf_cfg);          // 初始化私有2.4G协议
+ 	rf_2g4_set_tx_power(10);                   // 设置发射功率为10db
+@@ -222,40 +234,73 @@
+ }
+ 
+ /**
+- * @brief 2.4G转发数据
+- * @param 无
+- * @return 对于自身雷达是否需要亮灯
+- * @note 主要在转发消息使用
+- */
+-uint8_t rf_2g4_reward_data(void)
+-{
+-	if ((adv_rx_data_buf[15] != 0xff))// 同一组发送事件
++ * @brief 2.4G转发数据（雷达帧/同步帧，使用雷达发送缓冲）
++ * @param group 组号
++ * @param ev 帧内事件类型
++ * @param id 数据ID
++ * @param payload 载荷
++ * @return uint8_t 非0 已转发（值为帧类型，需要重发）  0 不转发
++ * @note 帧内容由事件快照传入，不再回读共享接收缓冲
++ */
++uint8_t rf_2g4_reward_data(uint8_t group, uint8_t ev, uint8_t id, uint32_t payload)
++{
++	if (group == 0xff)// 废包，不转发
+ 	{
+-		if (!is_data_id_exist(adv_rx_data_buf[16]))		//查询id是否存在，是否需要转发
+-		{
+-			add_data_id(adv_rx_data_buf[16]);
+-			// 转发数据
+-			adv_tx_data_buf[15] = adv_rx_data_buf[15];
+-			adv_tx_data_buf[16] = adv_rx_data_buf[16];
+-			adv_tx_data_buf[17] = adv_rx_data_buf[17];
+-			adv_tx_data_buf[18] = adv_rx_data_buf[18];
+-			adv_tx_data_buf[19] = adv_rx_data_buf[19];
+-			adv_tx_data_buf[20] = adv_rx_data_buf[20];
+-			adv_tx_data_buf[21] = adv_rx_data_buf[21];
+-			adv_tx_data_buf[22] = adv_rx_data_buf[22];
+-			//log_printf("reward\n");
+-		#if 0
+-			for(int i=0;i<39;i++)
+-			{
+-				log_printf("%x ",adv_tx_data_buf[i]);
+-			}
+-		#endif
+-			rf_2g4_send_data();
+-			return adv_tx_data_buf[17];
+-		}
+-		//log_printf("rx_tx_id:%d\r\n", rx_data[16]);
++		return 0;
+ 	}
+-	return 0;
++
++	if (is_data_id_exist(id))		//查询id是否存在，是否需要转发
++	{
++		return 0;
++	}
++	add_data_id(id);
++
++	adv_tx_data_buf[15] = group;
++	adv_tx_data_buf[16] = id;
++	adv_tx_data_buf[17] = ev;
++	adv_tx_data_buf[18] = (payload >> 24) & 0xFF;
++	adv_tx_data_buf[19] = (payload >> 16) & 0xFF;
++	adv_tx_data_buf[20] = (payload >> 8) & 0xFF;
++	adv_tx_data_buf[21] = (payload) & 0xFF;
++	adv_tx_data_buf[22] = 0;
++
++	rf_2g4_send_data();
++	return ev;
++}
++
++/**
++ * @brief 2.4G红外转发数据（独立发送缓冲，与雷达广播隔离）
++ * @param group 组号
++ * @param id 数据ID
++ * @param ircode 红外码值
++ * @param press_status 按键状态
++ * @return uint8_t 1 已转发需要重发  0 重复帧不转发
++ * @note 使用 adv_tx_buf_ir，雷达触发不会覆盖该帧
++ */
++uint8_t rf_2g4_reward_data_ir(uint8_t group, uint8_t id, uint32_t ircode, uint8_t press_status)
++{
++	if (group == 0xff)// 废包，不转发
++	{
++		return 0;
++	}
++
++	if (is_data_id_exist(id))		//查询id是否存在，是否需要转发
++	{
++		return 0;
++	}
++	add_data_id(id);
++
++	adv_tx_buf_ir[15] = group;
++	adv_tx_buf_ir[16] = id;
++	adv_tx_buf_ir[17] = EVENT_IR;
++	adv_tx_buf_ir[18] = (ircode >> 24) & 0xFF;
++	adv_tx_buf_ir[19] = (ircode >> 16) & 0xFF;
++	adv_tx_buf_ir[20] = (ircode >> 8) & 0xFF;
++	adv_tx_buf_ir[21] = (ircode) & 0xFF;
++	adv_tx_buf_ir[22] = press_status;
++
++	rf_2g4_send_data_ir();
++	return 1;
+ }
+ 
+ /**
+@@ -267,6 +312,17 @@
+ void rf_2g4_send_data(void)
+ {
+ 	rf_private_2g4_tx_data(adv_tx_data_buf,39, rf_cfg.channel);  // 发送数据
++}
++
++/**
++ * @brief 2.4G红外帧发送（独立缓冲）
++ * @param 无
++ * @return 无
++ * @note 发送 adv_tx_buf_ir 中的红外转发帧
++ */
++void rf_2g4_send_data_ir(void)
++{
++	rf_private_2g4_tx_data(adv_tx_buf_ir,39, rf_cfg.channel);  // 发送数据
+ }
+ 
+ /**
+@@ -291,15 +347,15 @@
+ {
+ 	uint8_t id = create_unique_id();
+ 	add_data_id(id);
+-	adv_tx_data_buf[15] = param_get_group();
+-	adv_tx_data_buf[16] = id;
+-	adv_tx_data_buf[17] = EVENT_IR;
+-	adv_tx_data_buf[18] = (ir_code >> 24) & 0xFF;
+-	adv_tx_data_buf[19] = (ir_code >> 16) & 0xFF;
+-	adv_tx_data_buf[20] = (ir_code >> 8) & 0xFF;
+-	adv_tx_data_buf[21] = (ir_code) & 0xFF;
+-	adv_tx_data_buf[22] = press_status;
+-	rf_private_2g4_tx_data(adv_tx_data_buf,39, rf_cfg.channel);  // 发送数据
++	adv_tx_buf_ir[15] = param_get_group();
++	adv_tx_buf_ir[16] = id;
++	adv_tx_buf_ir[17] = EVENT_IR;
++	adv_tx_buf_ir[18] = (ir_code >> 24) & 0xFF;
++	adv_tx_buf_ir[19] = (ir_code >> 16) & 0xFF;
++	adv_tx_buf_ir[20] = (ir_code >> 8) & 0xFF;
++	adv_tx_buf_ir[21] = (ir_code) & 0xFF;
++	adv_tx_buf_ir[22] = press_status;
++	rf_private_2g4_tx_data(adv_tx_buf_ir,39, rf_cfg.channel);  // 发送数据
+ }
+ 
+ /**
+
+--- a/app_2g4.h
++++ b/app_2g4.h
+@@ -27,7 +27,9 @@
+ void clean_expired_data_id(void);
+ uint8_t create_unique_id(void);
+ void rf_2g4_creatAndSend_data(void);
+-uint8_t rf_2g4_reward_data(void);
++uint8_t rf_2g4_reward_data(uint8_t group, uint8_t ev, uint8_t id, uint32_t payload);
++uint8_t rf_2g4_reward_data_ir(uint8_t group, uint8_t id, uint32_t ircode, uint8_t press_status);
++void rf_2g4_send_data_ir(void);
+ void rf_2g4_send_bugger(void);
+ void rf_2g4_send_ir(uint32_t ir_code, uint8_t press_status);
+ static inline uint8_t queue_is_full(void);
+
+--- a/logic.c
++++ b/logic.c
+@@ -11,6 +11,12 @@
+ uint32_t tick_send_2g4 = 0;
+ uint32_t tick_ir_key_lock = 0;
+ uint8_t random_count = 0;
++
++// 红外转发独立重发状态：与雷达广播分开，避免雷达触发把它顶掉
++uint8_t send_flag_ir_2g4 = 0;
++uint8_t send_times_ir_2g4 = 0;
++uint32_t tick_send_ir_2g4 = 0;
++uint8_t random_count_ir = 0;
+ 
+ uint8_t is_sync_flag = 0;
+ uint32_t tick_sync = 0;
+@@ -134,7 +140,6 @@
+ void app_process_events(void)
+ {
+ 	event_msg_t msg;
+-	uint8_t event = 0;
+ 	
+ 	while (event_available())
+ 	{
+@@ -150,35 +155,49 @@
+ 			{
+ 				is_sync_flag = 1;
+ 				tick_sync = hal_clock_get_system_tick();
+-				send_flag_2g4 = 1;
+-				send_times_2g4 = 0;
+-				tick_send_2g4 = hal_clock_get_system_tick();
+-				random_count = 10 + (tick_send_2g4 % 40);
++				send_flag_ir_2g4 = 1;
++				send_times_ir_2g4 = 0;
++				tick_send_ir_2g4 = hal_clock_get_system_tick();
++				random_count_ir = 10 + (tick_send_ir_2g4 % 20);
+ 			}
+ 			//log_printf("ir_code:%08X\n", msg.data);
+ 			//log_printf("event_ir\n"); 
+ 			break;
+ 			
+ 			case EVENT_BLE:
+-				event = rf_2g4_reward_data();
+-				if (event)
++				// 用事件携带的整帧快照判断，不再回读共享接收缓冲
++				if (msg.ev == EVENT_IR)
++				{
++					// 遥控转发：走独立红外缓冲与独立重发，与雷达广播隔离
++					if (rf_2g4_reward_data_ir(msg.group, msg.id, msg.data, msg.press))
++					{
++						send_flag_ir_2g4 = 1;
++						send_times_ir_2g4 = 0;
++						tick_send_ir_2g4 = hal_clock_get_system_tick();
++						random_count_ir = 10 + (tick_send_ir_2g4 % 20);
++						
++						if (msg.group == param_get_group())
++						{
++							ir_event_handle(msg.data, 0, msg.press);
++						}
++					}
++				}
++				else if (rf_2g4_reward_data(msg.group, msg.ev, msg.id, msg.data))
+ 				{
+ 					send_flag_2g4 = 1;
+ 					send_times_2g4 = 0;
+ 					tick_send_2g4 = hal_clock_get_system_tick();
+ 					random_count = 10 + (tick_send_2g4 % 40);
+ 					
+-					if (rf_2g4_get_group() == param_get_group())
++					if (msg.group == param_get_group())
+ 					{
+-						if (event == EVENT_RADAR)	//是否满足亮灯条件
++						if (msg.ev == EVENT_RADAR)	//是否满足亮灯条件
+ 						{
+ 							if (radar_event_condition())
+ 							{
+ 								radar_light_on();
+ 							}
+-						} else if (event == EVENT_IR){
+-							ir_event_handle(msg.data, 0, adv_rx_data_buf[22]);
+-						} else if (event == EVENT_BLE_SYNC)
++						} else if (msg.ev == EVENT_BLE_SYNC)
+ 						{
+ 							ble_sync_handle(msg.data);
+ 						}
+@@ -253,7 +272,23 @@
+ void eliminate_dithering_run(void)
+ {
+ 	static uint32_t run_tick = 0;
+-	if ((send_flag_2g4 == 1) && hal_clock_time_exceed(tick_send_2g4, random_count * 1000))
++
++	// 遥控转发重发优先：独立计数；红外在重发期间不启动雷达重发，避免抢占信道
++	if ((send_flag_ir_2g4 == 1) && hal_clock_time_exceed(tick_send_ir_2g4, random_count_ir * 1000))
++	{
++		if (send_times_ir_2g4++ > 20)
++		{
++			send_flag_ir_2g4 = 0;
++			send_times_ir_2g4 = 0;
++		} else
++		{
++			rf_2g4_send_data_ir();
++			tick_send_ir_2g4 = hal_clock_get_system_tick();
++			random_count_ir = 10 + (tick_send_ir_2g4 % 20);
++		}
++	}
++
++	if ((send_flag_2g4 == 1) && (send_flag_ir_2g4 == 0) && hal_clock_time_exceed(tick_send_2g4, random_count * 1000))
+ 	{
+ 		if (send_times_2g4++ > 15)
+ 		{
+
+--- a/event.c
++++ b/event.c
+@@ -28,6 +28,32 @@
+ {
+ 	event_queue[write_idx].type = type;
+ 	event_queue[write_idx].data = data;
++	event_queue[write_idx].group = 0;
++	event_queue[write_idx].ev = 0;
++	event_queue[write_idx].id = 0;
++	event_queue[write_idx].press = 0;
++	write_idx = (write_idx + 1) % EVENT_QUEUE_MAX;
++}
++
++/**
++ * @brief 2.4G接收事件发送（携带整帧快照）
++ * @param group 组号
++ * @param ev 帧内事件类型
++ * @param id 数据ID
++ * @param payload 载荷（红外码/同步数据）
++ * @param press 按键状态
++ * @return 无
++ * @note 在射频接收中断里调用；把整帧关键字段随事件传给主循环，
++ *       主循环不必再回读共享接收缓冲，避免被随后收到的雷达帧覆盖
++ */
++void event_send_ble(uint8_t group, uint8_t ev, uint8_t id, uint32_t payload, uint8_t press)
++{
++	event_queue[write_idx].type = EVENT_BLE;
++	event_queue[write_idx].data = payload;
++	event_queue[write_idx].group = group;
++	event_queue[write_idx].ev = ev;
++	event_queue[write_idx].id = id;
++	event_queue[write_idx].press = press;
+ 	write_idx = (write_idx + 1) % EVENT_QUEUE_MAX;
+ }
+ 
+
+--- a/event.h
++++ b/event.h
+@@ -15,10 +15,15 @@
+ typedef struct {
+ 	uint8_t type;	//事件类型
+ 	uint32_t data;	//事件数据
++	uint8_t group;	//2.4G帧：组号
++	uint8_t ev;		//2.4G帧：帧内事件类型
++	uint8_t id;		//2.4G帧：数据ID
++	uint8_t press;	//2.4G帧：按键状态
+ } event_msg_t;
+ 
+ void event_init(void);
+ void event_send(uint8_t type, uint32_t data);
++void event_send_ble(uint8_t group, uint8_t ev, uint8_t id, uint32_t payload, uint8_t press);
+ uint8_t event_get(event_msg_t *msg);
+ uint8_t event_available(void);
+ 
+
