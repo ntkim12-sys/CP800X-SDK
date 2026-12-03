@@ -1,2 +1,4 @@
 # CP800X-SDK
 2.4GHz BLE SDK
+10.5GHz microwave Sensor + CP1801 BLE
+CHIP-PUMP
